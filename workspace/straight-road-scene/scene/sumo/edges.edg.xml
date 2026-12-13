@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<edges>
+  <edge from="W" to="E" id="east" numLanes="1" width="3.5" speed="5" spreadType="right" />
+  <edge from="E" to="W" id="west" numLanes="1" width="3.5" speed="5" spreadType="right" />
+</edges>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-20 19:52:07 by Eclipse SUMO netconvert Version 1.18.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="/workspace/straight-road-scene/scene/sumo/nodes.nod.xml"/>
+        <edge-files value="/workspace/straight-road-scene/scene/sumo/edges.edg.xml"/>
+    </input>
+
+    <output>
+        <output-file value="/workspace/straight-road-scene/scene/sumo/map.net.xml"/>
+    </output>
+
+    <processing>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+</configuration>
+-->
+
+<net version="1.16" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="-30.00,0.00,90.00,0.00" origBoundary="-30.00,0.00,90.00,0.00" projParameter="!"/>
+
+    <edge id="east" from="W" to="E" priority="-1">
+        <lane id="east_0" index="0" speed="5.00" length="120.00" width="3.50" shape="-30.00,-1.75 90.00,-1.75"/>
+    </edge>
+    <edge id="west" from="E" to="W" priority="-1">
+        <lane id="west_0" index="0" speed="5.00" length="120.00" width="3.50" shape="90.00,1.75 -30.00,1.75"/>
+    </edge>
+
+    <junction id="E" type="dead_end" x="90.00" y="0.00" incLanes="east_0" intLanes="" shape="90.00,0.00 90.00,-3.50 90.00,0.00"/>
+    <junction id="W" type="dead_end" x="-30.00" y="0.00" incLanes="west_0" intLanes="" shape="-30.00,0.00 -30.00,3.50 -30.00,0.00"/>
+
+</net>

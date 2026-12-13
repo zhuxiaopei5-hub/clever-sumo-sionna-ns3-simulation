@@ -1,0 +1,105 @@
+{
+  "profile": {
+    "prep_ms": 2.8705555,
+    "submit_us": 31.53143274853801,
+    "service_us": 243.7342869692533,
+    "decode_ms": 1.4579345,
+    "recovery_ms": 169.949926
+  },
+  "training": [
+    {
+      "session": 5,
+      "archive_complete": false,
+      "file": "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test5/pi26-8/e2e_switch_static_test5_node1_e2e_airtime.csv.gz",
+      "prep_ms": 2.763334,
+      "submit_us": 32.646198830409354
+    },
+    {
+      "session": 5,
+      "archive_complete": false,
+      "file": "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test5/pi26-8/e2e_switch_static_test5_node1_e2e_airtime.csv.gz",
+      "prep_ms": 2.84863,
+      "submit_us": 31.09795321637427
+    },
+    {
+      "session": 7,
+      "archive_complete": false,
+      "file": "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test7/pi26-8/e2e_switch_static_test7_node1_e2e_airtime.csv.gz",
+      "prep_ms": 2.892481,
+      "submit_us": 31.964912280701753
+    },
+    {
+      "session": 7,
+      "archive_complete": false,
+      "file": "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test7/pi26-8/e2e_switch_static_test7_node1_e2e_airtime.csv.gz",
+      "prep_ms": 3.162167,
+      "submit_us": 30.747076023391813
+    }
+  ],
+  "holdout": [
+    {
+      "session": 8,
+      "archive_complete": false,
+      "file": "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test8/pi26-8/e2e_switch_static_test8_node1_e2e_airtime.csv.gz",
+      "prep_ms": 2.977945,
+      "submit_us": 31.19298245614035
+    },
+    {
+      "session": 8,
+      "archive_complete": false,
+      "file": "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test8/pi26-8/e2e_switch_static_test8_node1_e2e_airtime.csv.gz",
+      "prep_ms": 3.173333,
+      "submit_us": 31.318713450292396
+    }
+  ],
+  "rx_training": [
+    {
+      "session": 5,
+      "file": "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test5/pi26-7/e2e_switch_static_test5_vehicle1_e2e_chunk.csv.gz",
+      "chunk": "0",
+      "service_us": 243.25679209370426,
+      "decode_ms": 1.585055,
+      "first_last_ms": 166.144389,
+      "loss": 0.0
+    },
+    {
+      "session": 7,
+      "file": "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test7/pi26-7/e2e_switch_static_test7_vehicle1_e2e_chunk.csv.gz",
+      "chunk": "0",
+      "service_us": 243.7342869692533,
+      "decode_ms": 1.330814,
+      "first_last_ms": 166.470518,
+      "loss": 0.0
+    },
+    {
+      "session": 7,
+      "file": "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test7/pi26-7/e2e_switch_static_test7_vehicle1_e2e_chunk.csv.gz",
+      "chunk": "1",
+      "service_us": 249.38060703812315,
+      "decode_ms": 169.949926,
+      "first_last_ms": 170.077574,
+      "loss": 0.0014619883040936088
+    }
+  ],
+  "rx_holdout": [
+    {
+      "session": 8,
+      "file": "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test8/pi26-7/e2e_switch_static_test8_vehicle1_e2e_chunk.csv.gz",
+      "chunk": "0",
+      "service_us": 240.47519970631424,
+      "decode_ms": 170.231241,
+      "first_last_ms": 163.763611,
+      "loss": 0.0029239766081871066
+    },
+    {
+      "session": 8,
+      "file": "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test8/pi26-7/e2e_switch_static_test8_vehicle1_e2e_chunk.csv.gz",
+      "chunk": "1",
+      "service_us": 242.75502928257686,
+      "decode_ms": 1.905222,
+      "first_last_ms": 165.801685,
+      "loss": 0.0
+    }
+  ],
+  "assumptions": "effective service from within-receiver inter-arrival; overlap MAC service; proportional decode cost for partial final block"
+}

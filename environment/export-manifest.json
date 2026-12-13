@@ -1,0 +1,1068 @@
+{
+  "source_project_date": "2026-11-15",
+  "export_date": "2026-12-13",
+  "files": {
+    "workspace/straight-road-scene/mobility.xml": {
+      "source": "workspace/straight-road-scene/mobility.xml",
+      "source_sha256": "1358cf0400c2e716f45cb2eb07bbd472fffe931e8c7ebef3ecc4e4ac6bb6d45e",
+      "packaged_sha256": "1358cf0400c2e716f45cb2eb07bbd472fffe931e8c7ebef3ecc4e4ac6bb6d45e",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/build_scene.py": {
+      "source": "workspace/straight-road-scene/build_scene.py",
+      "source_sha256": "68a75fcd7c803d8dba75dccdb1e0a09674a9e3828fa9867f617cbf7253c26735",
+      "packaged_sha256": "01a695ea4ccab2ef390106ab571a2b0a91c64218f1a170459060776822207894",
+      "portable_changes": true
+    },
+    "workspace/straight-road-scene/tripinfo.xml": {
+      "source": "workspace/straight-road-scene/tripinfo.xml",
+      "source_sha256": "450236e061d62937b850a00bccd9fc986796ba6f230e61109dc4f3fc8066830e",
+      "packaged_sha256": "450236e061d62937b850a00bccd9fc986796ba6f230e61109dc4f3fc8066830e",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/render_validate.py": {
+      "source": "workspace/straight-road-scene/render_validate.py",
+      "source_sha256": "0cb63684c96dcca3e9926cefd2604a79c75c13c450a8788555e3bd73c004fad9",
+      "packaged_sha256": "0cb63684c96dcca3e9926cefd2604a79c75c13c450a8788555e3bd73c004fad9",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/validation.json": {
+      "source": "workspace/straight-road-scene/validation.json",
+      "source_sha256": "46de6236f6745546ce3436b31aa7aebf44d0370f7e7bdd4bbc001b94f9e61af1",
+      "packaged_sha256": "46de6236f6745546ce3436b31aa7aebf44d0370f7e7bdd4bbc001b94f9e61af1",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/wifi-config-change.json": {
+      "source": "workspace/straight-road-reception/wifi-config-change.json",
+      "source_sha256": "0565e14f074276b2afb8395e7e53c54ff1ce30650bd74ab395aa662503848428",
+      "packaged_sha256": "0565e14f074276b2afb8395e7e53c54ff1ce30650bd74ab395aa662503848428",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/radio-topology.h": {
+      "source": "workspace/straight-road-reception/radio-topology.h",
+      "source_sha256": "88c0207399f8020cc6d1e124c7e4e647d91013ccac463d7d76c93d57a6f0109c",
+      "packaged_sha256": "88c0207399f8020cc6d1e124c7e4e647d91013ccac463d7d76c93d57a6f0109c",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/run.py": {
+      "source": "workspace/straight-road-reception/run.py",
+      "source_sha256": "77f6024e3f0e166b6bf306430c7446b8cdf565fd677c2a6ba73127983324ba78",
+      "packaged_sha256": "77f6024e3f0e166b6bf306430c7446b8cdf565fd677c2a6ba73127983324ba78",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/build.py": {
+      "source": "workspace/straight-road-reception/build.py",
+      "source_sha256": "f2bffcf888f5fcf49709494fa56bb7c8ce9da1ae5611269967afdc6c5fb0afd2",
+      "packaged_sha256": "f2bffcf888f5fcf49709494fa56bb7c8ce9da1ae5611269967afdc6c5fb0afd2",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/直路联合仿真_首轮结果.md": {
+      "source": "workspace/straight-road-reception/直路联合仿真_首轮结果.md",
+      "source_sha256": "c197207fa3af8bcf1afae7bba8815b955eee85fc91e455b8109290a0cd3fcfc8",
+      "packaged_sha256": "c197207fa3af8bcf1afae7bba8815b955eee85fc91e455b8109290a0cd3fcfc8",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/prepare_inputs.py": {
+      "source": "workspace/straight-road-reception/prepare_inputs.py",
+      "source_sha256": "247f06dd8ce93d4eeba6e2533d75d4c10edbca1b1093c64424b1223dbce933e8",
+      "packaged_sha256": "4a72d1901dafaabf6b9943ee2bb602713d1b1c19403edbed3e0172fb7974fa4e",
+      "portable_changes": true
+    },
+    "workspace/straight-road-reception/analyze_straight.py": {
+      "source": "workspace/straight-road-reception/analyze_straight.py",
+      "source_sha256": "f550c816f72b21ffa9bec40a89b94c8195e6dfeb3b2b2f6559e744ee62a9e0a9",
+      "packaged_sha256": "f550c816f72b21ffa9bec40a89b94c8195e6dfeb3b2b2f6559e744ee62a9e0a9",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/replay-channel.h": {
+      "source": "workspace/straight-road-reception/replay-channel.h",
+      "source_sha256": "8e9eecac3e1309d3224e3cadad2bf5b78742a02ceb6dfd14c944320a5cdc9831",
+      "packaged_sha256": "8e9eecac3e1309d3224e3cadad2bf5b78742a02ceb6dfd14c944320a5cdc9831",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/crossroad-reception.cc": {
+      "source": "workspace/straight-road-reception/crossroad-reception.cc",
+      "source_sha256": "8ee039bdac3f86bfa5d4e6cb5c1eee9f2513a1849d756beac972f14bc1d843a1",
+      "packaged_sha256": "8ee039bdac3f86bfa5d4e6cb5c1eee9f2513a1849d756beac972f14bc1d843a1",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/summarize.py": {
+      "source": "workspace/straight-road-monitor-v2/summarize.py",
+      "source_sha256": "775f2c4f4840156d3b168e691e3b70e475bbd8d3fd1140bbc83aaf0f6a202d28",
+      "packaged_sha256": "bc892a6c84a0f813c5a0de15e7a20b6332e126df381f2379433e7d605fc906f5",
+      "portable_changes": true
+    },
+    "workspace/straight-road-monitor-v2/发送流程与Monitor注入模型.md": {
+      "source": "workspace/straight-road-monitor-v2/发送流程与Monitor注入模型.md",
+      "source_sha256": "332db30c36028dff1f86d86d724024a499d726ecb322481ecca29e6c2e5ddc7b",
+      "packaged_sha256": "332db30c36028dff1f86d86d724024a499d726ecb322481ecca29e6c2e5ddc7b",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/calibrate.py": {
+      "source": "workspace/straight-road-monitor-v2/calibrate.py",
+      "source_sha256": "0f3b0a99aad3b55a879c7e15af3b1fbd7c099b150c223e5a963a945282a0446b",
+      "packaged_sha256": "0f3b0a99aad3b55a879c7e15af3b1fbd7c099b150c223e5a963a945282a0446b",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/radio-topology.h": {
+      "source": "workspace/straight-road-monitor-v2/radio-topology.h",
+      "source_sha256": "88c0207399f8020cc6d1e124c7e4e647d91013ccac463d7d76c93d57a6f0109c",
+      "packaged_sha256": "88c0207399f8020cc6d1e124c7e4e647d91013ccac463d7d76c93d57a6f0109c",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/run.py": {
+      "source": "workspace/straight-road-monitor-v2/run.py",
+      "source_sha256": "0f0f2c1760342fe40a49e5bdfc87c38e702d6f72903564ec1024a2d5fafdaa7e",
+      "packaged_sha256": "0f0f2c1760342fe40a49e5bdfc87c38e702d6f72903564ec1024a2d5fafdaa7e",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/results.json": {
+      "source": "workspace/straight-road-monitor-v2/results.json",
+      "source_sha256": "ec6642f21314e755f817241b2b3bef03fe098c3bd5768ef119ffa5e823f00f01",
+      "packaged_sha256": "ec6642f21314e755f817241b2b3bef03fe098c3bd5768ef119ffa5e823f00f01",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/build.py": {
+      "source": "workspace/straight-road-monitor-v2/build.py",
+      "source_sha256": "f2bffcf888f5fcf49709494fa56bb7c8ce9da1ae5611269967afdc6c5fb0afd2",
+      "packaged_sha256": "f2bffcf888f5fcf49709494fa56bb7c8ce9da1ae5611269967afdc6c5fb0afd2",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/calibration.json": {
+      "source": "workspace/straight-road-monitor-v2/calibration.json",
+      "source_sha256": "0cad1b7e2126274d90ac0206358d87093f39202048d0469f5dfd268454443395",
+      "packaged_sha256": "4088539345839e8f506b6529ead9f758e456aaf13118a12af82a2ad6cf623f50",
+      "portable_changes": true
+    },
+    "workspace/straight-road-monitor-v2/replay-channel.h": {
+      "source": "workspace/straight-road-monitor-v2/replay-channel.h",
+      "source_sha256": "8e9eecac3e1309d3224e3cadad2bf5b78742a02ceb6dfd14c944320a5cdc9831",
+      "packaged_sha256": "8e9eecac3e1309d3224e3cadad2bf5b78742a02ceb6dfd14c944320a5cdc9831",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/crossroad-reception.cc": {
+      "source": "workspace/straight-road-monitor-v2/crossroad-reception.cc",
+      "source_sha256": "fd5db408860bae83f742373e4f7335463d35f2663b77abe5e182229e7621767c",
+      "packaged_sha256": "fd5db408860bae83f742373e4f7335463d35f2663b77abe5e182229e7621767c",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/calibration.h": {
+      "source": "workspace/straight-road-monitor-v2/calibration.h",
+      "source_sha256": "04e1c7a7b09396060e3d10a9177a52721bc818c72c0a447cf95a8a1147f75ad6",
+      "packaged_sha256": "04e1c7a7b09396060e3d10a9177a52721bc818c72c0a447cf95a8a1147f75ad6",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/compare.py": {
+      "source": "workspace/straight-road-monitor-v2/compare.py",
+      "source_sha256": "675961fc63a596dbc9aed93981491389967bc2b0bf6202568b2d6031c9758a54",
+      "packaged_sha256": "4e5e89376248509186cbc77047bdc3e215c9de5bd4fd6c5c686e79d41a79b65b",
+      "portable_changes": true
+    },
+    "workspace/straight-road-monitor-v2/plot_statistics.py": {
+      "source": "workspace/straight-road-monitor-v2/plot_statistics.py",
+      "source_sha256": "055cbe36abca2a252749d5890cd811e192cfb95e3b58cd5ef4ab35d56cd637cf",
+      "packaged_sha256": "055cbe36abca2a252749d5890cd811e192cfb95e3b58cd5ef4ab35d56cd637cf",
+      "portable_changes": false
+    },
+    "workspace/straight-road-handover-comparison/paired_runs.py": {
+      "source": "workspace/straight-road-handover-comparison/paired_runs.py",
+      "source_sha256": "c9aa46234b4323d933447dc32f7cb1141a9726247fea8bacd8c0ea6a307fb726",
+      "packaged_sha256": "85075cb59aa82598982a8c02e67ad0c411ff87ed6727b3b03ff228d087add662",
+      "portable_changes": true
+    },
+    "workspace/straight-road-handover-comparison/radio-topology.h": {
+      "source": "workspace/straight-road-handover-comparison/radio-topology.h",
+      "source_sha256": "88c0207399f8020cc6d1e124c7e4e647d91013ccac463d7d76c93d57a6f0109c",
+      "packaged_sha256": "88c0207399f8020cc6d1e124c7e4e647d91013ccac463d7d76c93d57a6f0109c",
+      "portable_changes": false
+    },
+    "workspace/straight-road-handover-comparison/run.py": {
+      "source": "workspace/straight-road-handover-comparison/run.py",
+      "source_sha256": "8594dac4d01252eaa3b1c34f6ab512b47e4a8d57ec9b5e88a824b6772eebb554",
+      "packaged_sha256": "8594dac4d01252eaa3b1c34f6ab512b47e4a8d57ec9b5e88a824b6772eebb554",
+      "portable_changes": false
+    },
+    "workspace/straight-road-handover-comparison/build.py": {
+      "source": "workspace/straight-road-handover-comparison/build.py",
+      "source_sha256": "f2bffcf888f5fcf49709494fa56bb7c8ce9da1ae5611269967afdc6c5fb0afd2",
+      "packaged_sha256": "f2bffcf888f5fcf49709494fa56bb7c8ce9da1ae5611269967afdc6c5fb0afd2",
+      "portable_changes": false
+    },
+    "workspace/straight-road-handover-comparison/summarize_pairs.py": {
+      "source": "workspace/straight-road-handover-comparison/summarize_pairs.py",
+      "source_sha256": "f19eb3f694214d2ad85ab16fea9dcf01dd2a686245ff014e9e39cad3d8cde22c",
+      "packaged_sha256": "d3722d4087ab16b82f7080ad4f8c4fbe3572f423d396310fed93bf47aa6e4176",
+      "portable_changes": true
+    },
+    "workspace/straight-road-handover-comparison/replay-channel.h": {
+      "source": "workspace/straight-road-handover-comparison/replay-channel.h",
+      "source_sha256": "8e9eecac3e1309d3224e3cadad2bf5b78742a02ceb6dfd14c944320a5cdc9831",
+      "packaged_sha256": "8e9eecac3e1309d3224e3cadad2bf5b78742a02ceb6dfd14c944320a5cdc9831",
+      "portable_changes": false
+    },
+    "workspace/straight-road-handover-comparison/crossroad-reception.cc": {
+      "source": "workspace/straight-road-handover-comparison/crossroad-reception.cc",
+      "source_sha256": "040536bf9e57a883aa3e0134f34a593527eb2f37b4da4eb08c9418e3bedb852f",
+      "packaged_sha256": "040536bf9e57a883aa3e0134f34a593527eb2f37b4da4eb08c9418e3bedb852f",
+      "portable_changes": false
+    },
+    "workspace/straight-road-handover-comparison/calibration.h": {
+      "source": "workspace/straight-road-handover-comparison/calibration.h",
+      "source_sha256": "04e1c7a7b09396060e3d10a9177a52721bc818c72c0a447cf95a8a1147f75ad6",
+      "packaged_sha256": "04e1c7a7b09396060e3d10a9177a52721bc818c72c0a447cf95a8a1147f75ad6",
+      "portable_changes": false
+    },
+    "workspace/straight-road-handover-comparison/paired-results.csv": {
+      "source": "workspace/straight-road-handover-comparison/paired-results.csv",
+      "source_sha256": "937ef35ffc479d4e4d856d85125bac148437a016f0bd7688dff020a7c63bf0b2",
+      "packaged_sha256": "937ef35ffc479d4e4d856d85125bac148437a016f0bd7688dff020a7c63bf0b2",
+      "portable_changes": false
+    },
+    "workspace/business-animation-20261210/frame-plan.json": {
+      "source": "workspace/business-animation-20261210/frame-plan.json",
+      "source_sha256": "1595638ada780f1a0e96add9b1b14e856b3df90ffb1751632bfaaf982f4274c6",
+      "packaged_sha256": "1595638ada780f1a0e96add9b1b14e856b3df90ffb1751632bfaaf982f4274c6",
+      "portable_changes": false
+    },
+    "workspace/business-animation-20261210/animation-receipt.json": {
+      "source": "workspace/business-animation-20261210/animation-receipt.json",
+      "source_sha256": "1d6e334fcee4c47ca27425d5e99c68b1330a02846fd08badf68bfff2c27dee5c",
+      "packaged_sha256": "1d6e334fcee4c47ca27425d5e99c68b1330a02846fd08badf68bfff2c27dee5c",
+      "portable_changes": false
+    },
+    "workspace/business-animation-20261210/build_business_animation.py": {
+      "source": "workspace/business-animation-20261210/build_business_animation.py",
+      "source_sha256": "c193f04585bea240f8ad58bd1d99822ca588e14f22fa2d06e39a6f3631c44eb4",
+      "packaged_sha256": "c193f04585bea240f8ad58bd1d99822ca588e14f22fa2d06e39a6f3631c44eb4",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/layout.json": {
+      "source": "workspace/straight-road-scene/scene/layout.json",
+      "source_sha256": "de83910e12092c4d1c1b5093afd6171b3a737a80fd47e4d85ab0619c54f2a572",
+      "packaged_sha256": "de83910e12092c4d1c1b5093afd6171b3a737a80fd47e4d85ab0619c54f2a572",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sumo/nodes.nod.xml": {
+      "source": "workspace/straight-road-scene/scene/sumo/nodes.nod.xml",
+      "source_sha256": "b25ee88f02cc48137f2549f75c4a97a7b08ac3ce56a5ad3691d6e53e4302edcd",
+      "packaged_sha256": "b25ee88f02cc48137f2549f75c4a97a7b08ac3ce56a5ad3691d6e53e4302edcd",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sumo/devices.add.xml": {
+      "source": "workspace/straight-road-scene/scene/sumo/devices.add.xml",
+      "source_sha256": "19da56efd7d5806e4865aaa2ca75fc71d533dbaa265d9e9b86c597b6709f94b3",
+      "packaged_sha256": "19da56efd7d5806e4865aaa2ca75fc71d533dbaa265d9e9b86c597b6709f94b3",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sumo/cars.rou.xml": {
+      "source": "workspace/straight-road-scene/scene/sumo/cars.rou.xml",
+      "source_sha256": "fd015508061f6893d7fb2580b7169add8801cc8485a866990c10d05f479fc450",
+      "packaged_sha256": "fd015508061f6893d7fb2580b7169add8801cc8485a866990c10d05f479fc450",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sumo/map.net.xml": {
+      "source": "workspace/straight-road-scene/scene/sumo/map.net.xml",
+      "source_sha256": "e9c68d050c31a735c67655806ba0ddaf5dd20d457a3703442a57502affd2cfc1",
+      "packaged_sha256": "e9c68d050c31a735c67655806ba0ddaf5dd20d457a3703442a57502affd2cfc1",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sumo/edges.edg.xml": {
+      "source": "workspace/straight-road-scene/scene/sumo/edges.edg.xml",
+      "source_sha256": "a1ec987356ffb3b90d1ddaea551068e9cec87a1a87a746a8fcc823f5bd64f8fc",
+      "packaged_sha256": "a1ec987356ffb3b90d1ddaea551068e9cec87a1a87a746a8fcc823f5bd64f8fc",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sumo/map.sumocfg": {
+      "source": "workspace/straight-road-scene/scene/sumo/map.sumocfg",
+      "source_sha256": "1c33b1815de9c9cb50300a6ad5c68aee0de77109f5129581e3b705cd2426cbcf",
+      "packaged_sha256": "1c33b1815de9c9cb50300a6ad5c68aee0de77109f5129581e3b705cd2426cbcf",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/scene.xml": {
+      "source": "workspace/straight-road-scene/scene/sionna/scene.xml",
+      "source_sha256": "b60bc95b5d90a4534003efdfeac7624e149a018cf37a3b7884d25ae1b5dd881c",
+      "packaged_sha256": "b60bc95b5d90a4534003efdfeac7624e149a018cf37a3b7884d25ae1b5dd881c",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/pc5-rsu_compute.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/pc5-rsu_compute.ply",
+      "source_sha256": "ceec63e0eca18f0f242741745e846f480dc8332d9a9dcdb9c48086e156a8e236",
+      "packaged_sha256": "ceec63e0eca18f0f242741745e846f480dc8332d9a9dcdb9c48086e156a8e236",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi2_radio.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi2_radio.ply",
+      "source_sha256": "61593b8aa311aa827668889ca0c07a0b2c71e86b1fe0f2255228991c6a2051df",
+      "packaged_sha256": "61593b8aa311aa827668889ca0c07a0b2c71e86b1fe0f2255228991c6a2051df",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi5_pole.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi5_pole.ply",
+      "source_sha256": "ee754b10d40a5c0588a8fc4443c05b8c886ebfb137a448a9e72000e5649b65e5",
+      "packaged_sha256": "ee754b10d40a5c0588a8fc4443c05b8c886ebfb137a448a9e72000e5649b65e5",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi3_antenna.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi3_antenna.ply",
+      "source_sha256": "10081e40e6e6c53c81364d551ae9b425c4d2553e2e0847d8eb2a0b92c0538f05",
+      "packaged_sha256": "10081e40e6e6c53c81364d551ae9b425c4d2553e2e0847d8eb2a0b92c0538f05",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi1_compute.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi1_compute.ply",
+      "source_sha256": "b7cafac30d233460468c416d4144118274cf63d2abfaeecb53652ff1458c1c44",
+      "packaged_sha256": "b7cafac30d233460468c416d4144118274cf63d2abfaeecb53652ff1458c1c44",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi1_radio.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi1_radio.ply",
+      "source_sha256": "868629396367c9f28ca574e8b15de4a4d9ab8c869c49d91ba75bcc01f7071913",
+      "packaged_sha256": "868629396367c9f28ca574e8b15de4a4d9ab8c869c49d91ba75bcc01f7071913",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi4_radio.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi4_radio.ply",
+      "source_sha256": "3215ac40cd763515af15be49b6e45d3f3f7f803bb599cae1245d779775650eff",
+      "packaged_sha256": "3215ac40cd763515af15be49b6e45d3f3f7f803bb599cae1245d779775650eff",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi3_radio.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi3_radio.ply",
+      "source_sha256": "3e282177cddbe7c478e066edf8169bd73632920436f59ac8fd0ca658f5c0348a",
+      "packaged_sha256": "3e282177cddbe7c478e066edf8169bd73632920436f59ac8fd0ca658f5c0348a",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/sidewalk_4.75.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/sidewalk_4.75.ply",
+      "source_sha256": "a531792cc41849744712faa57511f971d464a003eae4f9d3c53a87d2f716b523",
+      "packaged_sha256": "a531792cc41849744712faa57511f971d464a003eae4f9d3c53a87d2f716b523",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/pc5-rsu_antenna.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/pc5-rsu_antenna.ply",
+      "source_sha256": "b02eb0e3ec1eac1a9a652f3a42b6846c48a57f09630bf7354021d2ffe8f99c50",
+      "packaged_sha256": "b02eb0e3ec1eac1a9a652f3a42b6846c48a57f09630bf7354021d2ffe8f99c50",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/road.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/road.ply",
+      "source_sha256": "fe6c76254327beb8dbf3d2cb4c07e3baa8295786ca1ee8eec0caf387feb684f8",
+      "packaged_sha256": "fe6c76254327beb8dbf3d2cb4c07e3baa8295786ca1ee8eec0caf387feb684f8",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/sidewalk_-4.75.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/sidewalk_-4.75.ply",
+      "source_sha256": "13b25ae48063519c65c4ad8bb5c0b9820ab02a80ab600c7239447e5cf9b533c3",
+      "packaged_sha256": "13b25ae48063519c65c4ad8bb5c0b9820ab02a80ab600c7239447e5cf9b533c3",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/ground.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/ground.ply",
+      "source_sha256": "95b997a68e2edee4d076a3774f2ca1c67921bfd8663a87141a564e68d80cc731",
+      "packaged_sha256": "95b997a68e2edee4d076a3774f2ca1c67921bfd8663a87141a564e68d80cc731",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi4_pole.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi4_pole.ply",
+      "source_sha256": "571f8cf2a729f4884432f2f3944732cef2b02c5d67ed78cfef83d115f7a64388",
+      "packaged_sha256": "571f8cf2a729f4884432f2f3944732cef2b02c5d67ed78cfef83d115f7a64388",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi4_antenna.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi4_antenna.ply",
+      "source_sha256": "fdcaac7db75e85b206c53b0e9cfce2a69849f16c174473bbfa406efc97154c88",
+      "packaged_sha256": "fdcaac7db75e85b206c53b0e9cfce2a69849f16c174473bbfa406efc97154c88",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi1_pole.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi1_pole.ply",
+      "source_sha256": "28d14c93039bb0983215d42d3154b4255dd2b9c264284a208d985590509ceb86",
+      "packaged_sha256": "28d14c93039bb0983215d42d3154b4255dd2b9c264284a208d985590509ceb86",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi5_antenna.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi5_antenna.ply",
+      "source_sha256": "83750c0641dbd01b585f10ccd39bd40fe8a43837dd204c05cc683ab2da421146",
+      "packaged_sha256": "83750c0641dbd01b585f10ccd39bd40fe8a43837dd204c05cc683ab2da421146",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi3_pole.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi3_pole.ply",
+      "source_sha256": "e6c78ff18460bc409c3b1ce406db9507f15d2fdedfcbae28e9acbfce0aa50a29",
+      "packaged_sha256": "e6c78ff18460bc409c3b1ce406db9507f15d2fdedfcbae28e9acbfce0aa50a29",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/pc5-rsu_radio.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/pc5-rsu_radio.ply",
+      "source_sha256": "2e2c0872e99e88060c12c7e671d0d3b3a29cd4c7a538af4a3d325310b0fb4fbe",
+      "packaged_sha256": "2e2c0872e99e88060c12c7e671d0d3b3a29cd4c7a538af4a3d325310b0fb4fbe",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi2_antenna.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi2_antenna.ply",
+      "source_sha256": "2bc0591b7c14bd740c57c9b17e5b3d3935a756adad44c264a4363c3510d9ad77",
+      "packaged_sha256": "2bc0591b7c14bd740c57c9b17e5b3d3935a756adad44c264a4363c3510d9ad77",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/pc5-rsu_pole.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/pc5-rsu_pole.ply",
+      "source_sha256": "263135270b74a88be6f7fe5f0f127d0c845aae861bfd88e711f20a584fb9ebb7",
+      "packaged_sha256": "263135270b74a88be6f7fe5f0f127d0c845aae861bfd88e711f20a584fb9ebb7",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi5_radio.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi5_radio.ply",
+      "source_sha256": "ea964f11da09a8b7ece1733b8bb8e0b9b18337fb53676e564d4b9a2604d9870c",
+      "packaged_sha256": "ea964f11da09a8b7ece1733b8bb8e0b9b18337fb53676e564d4b9a2604d9870c",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi4_compute.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi4_compute.ply",
+      "source_sha256": "4a9fef9ac28bfe0fe561393916e72c4708130b93463b8868a2e324e315d15aa9",
+      "packaged_sha256": "4a9fef9ac28bfe0fe561393916e72c4708130b93463b8868a2e324e315d15aa9",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi3_compute.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi3_compute.ply",
+      "source_sha256": "c25da516c4582b3033998cc133270cd1128e8d190de1d23ba26cc97d044b1542",
+      "packaged_sha256": "c25da516c4582b3033998cc133270cd1128e8d190de1d23ba26cc97d044b1542",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi2_pole.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi2_pole.ply",
+      "source_sha256": "a76f801382feaac2102d18f360137b5604b22950ec6ecfee615d410cea6300f8",
+      "packaged_sha256": "a76f801382feaac2102d18f360137b5604b22950ec6ecfee615d410cea6300f8",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/car_body.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/car_body.ply",
+      "source_sha256": "e284bac798ec3e77587af4df2d916df927922a7dff7af4fdf4fccc2e3bcd9223",
+      "packaged_sha256": "e284bac798ec3e77587af4df2d916df927922a7dff7af4fdf4fccc2e3bcd9223",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi2_compute.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi2_compute.ply",
+      "source_sha256": "e6b51187df6205151434d1484751e4e8c782b618b6f1dd70e56d0f0cf69ad256",
+      "packaged_sha256": "e6b51187df6205151434d1484751e4e8c782b618b6f1dd70e56d0f0cf69ad256",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi1_antenna.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi1_antenna.ply",
+      "source_sha256": "a179dab0b668faf5c82a9522ab73efa5b6151cfb236a45a105105bb8fae0eb5f",
+      "packaged_sha256": "a179dab0b668faf5c82a9522ab73efa5b6151cfb236a45a105105bb8fae0eb5f",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/scene/sionna/meshes/wifi5_compute.ply": {
+      "source": "workspace/straight-road-scene/scene/sionna/meshes/wifi5_compute.ply",
+      "source_sha256": "65babbf480ff240e2da8e19f6efae1d73d739538aca3977c88cd8872f4c68a69",
+      "packaged_sha256": "65babbf480ff240e2da8e19f6efae1d73d739538aca3977c88cd8872f4c68a69",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/figures/sionna-scene.png": {
+      "source": "workspace/straight-road-scene/figures/sionna-scene.png",
+      "source_sha256": "c43945956954cb228dc7128fc10fa45a068d3b6a3d7bb73bcac4b54abb72e047",
+      "packaged_sha256": "c43945956954cb228dc7128fc10fa45a068d3b6a3d7bb73bcac4b54abb72e047",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/figures/sumo-layout.svg": {
+      "source": "workspace/straight-road-scene/figures/sumo-layout.svg",
+      "source_sha256": "f01781f94b9d45f769f1119d2849d8a097526dac969cbd6eadcc3e2c84db2121",
+      "packaged_sha256": "f01781f94b9d45f769f1119d2849d8a097526dac969cbd6eadcc3e2c84db2121",
+      "portable_changes": false
+    },
+    "workspace/straight-road-scene/figures/sumo-layout.png": {
+      "source": "workspace/straight-road-scene/figures/sumo-layout.png",
+      "source_sha256": "252f0f6366bee6ae2bde4ed0574d81691e6ad89036da452a85921352dddc8b86",
+      "packaged_sha256": "252f0f6366bee6ae2bde4ed0574d81691e6ad89036da452a85921352dddc8b86",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/inputs/straight-24s/READY": {
+      "source": "workspace/straight-road-reception/inputs/straight-24s/READY",
+      "source_sha256": "37a40f08d8548dba289b9b0bb35bcf63b359f6d37ee86044ebc6b6da080b9ec1",
+      "packaged_sha256": "37a40f08d8548dba289b9b0bb35bcf63b359f6d37ee86044ebc6b6da080b9ec1",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/inputs/straight-24s/endpoints.csv": {
+      "source": "workspace/straight-road-reception/inputs/straight-24s/endpoints.csv",
+      "source_sha256": "3731a71073c6f8b7e6c2f64e2309457ef3429c4e5faba9e42a33ba2c49c8833c",
+      "packaged_sha256": "3731a71073c6f8b7e6c2f64e2309457ef3429c4e5faba9e42a33ba2c49c8833c",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/inputs/straight-24s/mobility.csv": {
+      "source": "workspace/straight-road-reception/inputs/straight-24s/mobility.csv",
+      "source_sha256": "2bad306ace83802186d3ad43c2d9d8249aad94bf8d0bfeb66bc58f2fb1051a85",
+      "packaged_sha256": "2bad306ace83802186d3ad43c2d9d8249aad94bf8d0bfeb66bc58f2fb1051a85",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/inputs/straight-24s/input-config.json": {
+      "source": "workspace/straight-road-reception/inputs/straight-24s/input-config.json",
+      "source_sha256": "1fa653efb4f524b839b423b050e801aeb985466c87f75614c4a4032e3a791495",
+      "packaged_sha256": "1fa653efb4f524b839b423b050e801aeb985466c87f75614c4a4032e3a791495",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/inputs/straight-24s/channels.csv": {
+      "source": "workspace/straight-road-reception/inputs/straight-24s/channels.csv",
+      "source_sha256": "5ce794eeae215224175b77e259176c62a20da590c07a6fa346224f93f9912b0b",
+      "packaged_sha256": "5ce794eeae215224175b77e259176c62a20da590c07a6fa346224f93f9912b0b",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/analysis/transfer-results.svg": {
+      "source": "workspace/straight-road-reception/analysis/transfer-results.svg",
+      "source_sha256": "799f7b2223ab19acc351d74a4ebf34005a76ff500ddd6f402327eccc211a6a69",
+      "packaged_sha256": "799f7b2223ab19acc351d74a4ebf34005a76ff500ddd6f402327eccc211a6a69",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/analysis/metrics.json": {
+      "source": "workspace/straight-road-reception/analysis/metrics.json",
+      "source_sha256": "8357b2bc9b524194d1ab0ea5ede6b3363bffaec67d5e06a4a712c263dc8044f9",
+      "packaged_sha256": "8357b2bc9b524194d1ab0ea5ede6b3363bffaec67d5e06a4a712c263dc8044f9",
+      "portable_changes": false
+    },
+    "workspace/straight-road-reception/analysis/transfer-results.png": {
+      "source": "workspace/straight-road-reception/analysis/transfer-results.png",
+      "source_sha256": "e80af964f74213babf5c2775d44ff2fdb3409114159efbb1c078bfa219c39a93",
+      "packaged_sha256": "e80af964f74213babf5c2775d44ff2fdb3409114159efbb1c078bfa219c39a93",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/figures/04-handover.svg": {
+      "source": "workspace/straight-road-monitor-v2/figures/04-handover.svg",
+      "source_sha256": "156676ba5f91fb82c2af77e05e682e206ba717b1a3a6b8d5a05d21345e33447f",
+      "packaged_sha256": "156676ba5f91fb82c2af77e05e682e206ba717b1a3a6b8d5a05d21345e33447f",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/figures/02-calibration.svg": {
+      "source": "workspace/straight-road-monitor-v2/figures/02-calibration.svg",
+      "source_sha256": "5252aabc212068f8f835472c726f9364cb4f897dc7b75f11d5cb79cf506cda06",
+      "packaged_sha256": "5252aabc212068f8f835472c726f9364cb4f897dc7b75f11d5cb79cf506cda06",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/figures/01-transfer.svg": {
+      "source": "workspace/straight-road-monitor-v2/figures/01-transfer.svg",
+      "source_sha256": "c0563927cf65d6658c1c8828ee5befc537ee2d0b8b9a534da059138fc25e83a3",
+      "packaged_sha256": "c0563927cf65d6658c1c8828ee5befc537ee2d0b8b9a534da059138fc25e83a3",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/figures/01-transfer.png": {
+      "source": "workspace/straight-road-monitor-v2/figures/01-transfer.png",
+      "source_sha256": "acc01b3af84078467f4eb39c5408fe3b446405c0f408f7cb3741f4a1aa847a6c",
+      "packaged_sha256": "acc01b3af84078467f4eb39c5408fe3b446405c0f408f7cb3741f4a1aa847a6c",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/figures/03-queue.png": {
+      "source": "workspace/straight-road-monitor-v2/figures/03-queue.png",
+      "source_sha256": "35ba02c5cb23a7b667f109a841c2ed9fd5cf11255b1a35f631c353314236b52c",
+      "packaged_sha256": "35ba02c5cb23a7b667f109a841c2ed9fd5cf11255b1a35f631c353314236b52c",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/figures/04-handover.png": {
+      "source": "workspace/straight-road-monitor-v2/figures/04-handover.png",
+      "source_sha256": "5de63514e245f5474465e0fac904e1b55ebd9f10d25ef05b3b216d2d61d6ae62",
+      "packaged_sha256": "5de63514e245f5474465e0fac904e1b55ebd9f10d25ef05b3b216d2d61d6ae62",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/figures/03-queue.svg": {
+      "source": "workspace/straight-road-monitor-v2/figures/03-queue.svg",
+      "source_sha256": "fd843fd1f72d9f39848999c00352b636f2ff9a0e503eb8f7ba0b117c1e5b5a1f",
+      "packaged_sha256": "fd843fd1f72d9f39848999c00352b636f2ff9a0e503eb8f7ba0b117c1e5b5a1f",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/figures/02-calibration.png": {
+      "source": "workspace/straight-road-monitor-v2/figures/02-calibration.png",
+      "source_sha256": "dad4bc380d78113beb66a3d739338805bbb584b08a4758c12507c4fdb8e55d10",
+      "packaged_sha256": "dad4bc380d78113beb66a3d739338805bbb584b08a4758c12507c4fdb8e55d10",
+      "portable_changes": false
+    },
+    "workspace/crossroad/build_scene.py": {
+      "source": "workspace/crossroad/build_scene.py",
+      "source_sha256": "a9c7fd4639a8831d2ba1264681f219031470b789dcca5d3e21ad87301ff6dc69",
+      "packaged_sha256": "a9c7fd4639a8831d2ba1264681f219031470b789dcca5d3e21ad87301ff6dc69",
+      "portable_changes": false
+    },
+    "tools/check_markdown_images.py": {
+      "source": "tools/check_markdown_images.py",
+      "source_sha256": "30e268d950eb786d0890c197234a4b9b9f4ca8a234297e9eb1b93ca6c3497faf",
+      "packaged_sha256": "30e268d950eb786d0890c197234a4b9b9f4ca8a234297e9eb1b93ca6c3497faf",
+      "portable_changes": false
+    },
+    "environment/original-environment.json": {
+      "source": "workspace/crossroad/environment-snapshot.json",
+      "source_sha256": "3218293d9403f96084e275817f97889b60b3e5cd42e6763add4ed935e8e0a6e1",
+      "packaged_sha256": "3218293d9403f96084e275817f97889b60b3e5cd42e6763add4ed935e8e0a6e1",
+      "portable_changes": false
+    },
+    "environment/legacy-build-recipe.json": {
+      "source": "workspace/clever-minimal/build-report.json",
+      "source_sha256": "f5b1f28f55dbd8b4046883bbbef4f31fa20743d70a077f8b99bf61416c21845f",
+      "packaged_sha256": "f5b1f28f55dbd8b4046883bbbef4f31fa20743d70a077f8b99bf61416c21845f",
+      "portable_changes": false
+    },
+    "reports/straight-road-monitor/直路车辆通信联合仿真实验报告.md": {
+      "source": "reports/straight-road-monitor/直路车辆通信联合仿真实验报告.md",
+      "source_sha256": "ddfa2382c4231c97523776a1cdb36f724ab59e22626fd6c4e888f794912dc805",
+      "packaged_sha256": "ddfa2382c4231c97523776a1cdb36f724ab59e22626fd6c4e888f794912dc805",
+      "portable_changes": false
+    },
+    "reports/straight-road-monitor/直路车辆通信联合仿真实验汇报_时延图顺序调整版.pptx": {
+      "source": "reports/straight-road-monitor/直路车辆通信联合仿真实验汇报_时延图顺序调整版.pptx",
+      "source_sha256": "7b85a57bf69c442673b626b1f4886aeaf81073015cc5045f465cce53e1305e71",
+      "packaged_sha256": "7b85a57bf69c442673b626b1f4886aeaf81073015cc5045f465cce53e1305e71",
+      "portable_changes": false
+    },
+    "reports/straight-road-monitor/outputs/车辆通信业务过程_实验回放版_20261210.gif": {
+      "source": "reports/straight-road-monitor/outputs/车辆通信业务过程_实验回放版_20261210.gif",
+      "source_sha256": "9b277c9092b06f4df58379adcab2a96981813ed61150b3f0d09013c0d4f6c349",
+      "packaged_sha256": "9b277c9092b06f4df58379adcab2a96981813ed61150b3f0d09013c0d4f6c349",
+      "portable_changes": false
+    },
+    "reports/straight-road-monitor/outputs/车辆通信业务过程_关键帧_20261210.png": {
+      "source": "reports/straight-road-monitor/outputs/车辆通信业务过程_关键帧_20261210.png",
+      "source_sha256": "e4e97fea798b319c28683793b183535d4ef1ad7c17fde2e87fee4429b1467373",
+      "packaged_sha256": "e4e97fea798b319c28683793b183535d4ef1ad7c17fde2e87fee4429b1467373",
+      "portable_changes": false
+    },
+    "reports/straight-road-monitor/assets/monitor/sionna-scene.png": {
+      "source": "reports/straight-road-monitor/assets/monitor/sionna-scene.png",
+      "source_sha256": "c43945956954cb228dc7128fc10fa45a068d3b6a3d7bb73bcac4b54abb72e047",
+      "packaged_sha256": "c43945956954cb228dc7128fc10fa45a068d3b6a3d7bb73bcac4b54abb72e047",
+      "portable_changes": false
+    },
+    "reports/straight-road-monitor/assets/monitor/latency.png": {
+      "source": "reports/straight-road-monitor/assets/monitor/latency.png",
+      "source_sha256": "8993990b176e55c832bcf8dd79fb7dc63a3133c6b0a08b090386f5c503f13bd3",
+      "packaged_sha256": "8993990b176e55c832bcf8dd79fb7dc63a3133c6b0a08b090386f5c503f13bd3",
+      "portable_changes": false
+    },
+    "reports/straight-road-monitor/assets/monitor/01-transfer.png": {
+      "source": "reports/straight-road-monitor/assets/monitor/01-transfer.png",
+      "source_sha256": "acc01b3af84078467f4eb39c5408fe3b446405c0f408f7cb3741f4a1aa847a6c",
+      "packaged_sha256": "acc01b3af84078467f4eb39c5408fe3b446405c0f408f7cb3741f4a1aa847a6c",
+      "portable_changes": false
+    },
+    "reports/straight-road-monitor/assets/monitor/architecture.png": {
+      "source": "reports/straight-road-monitor/assets/monitor/architecture.png",
+      "source_sha256": "9d3e65f763d41109beee5557a8811d9061a7e07ad1a25eb748ee1b3983e6c576",
+      "packaged_sha256": "9d3e65f763d41109beee5557a8811d9061a7e07ad1a25eb748ee1b3983e6c576",
+      "portable_changes": false
+    },
+    "reports/straight-road-monitor/assets/monitor/03-queue.png": {
+      "source": "reports/straight-road-monitor/assets/monitor/03-queue.png",
+      "source_sha256": "35ba02c5cb23a7b667f109a841c2ed9fd5cf11255b1a35f631c353314236b52c",
+      "packaged_sha256": "35ba02c5cb23a7b667f109a841c2ed9fd5cf11255b1a35f631c353314236b52c",
+      "portable_changes": false
+    },
+    "reports/straight-road-monitor/assets/monitor/04-handover.png": {
+      "source": "reports/straight-road-monitor/assets/monitor/04-handover.png",
+      "source_sha256": "5de63514e245f5474465e0fac904e1b55ebd9f10d25ef05b3b216d2d61d6ae62",
+      "packaged_sha256": "5de63514e245f5474465e0fac904e1b55ebd9f10d25ef05b3b216d2d61d6ae62",
+      "portable_changes": false
+    },
+    "reports/straight-road-monitor/assets/monitor/sumo-layout.png": {
+      "source": "reports/straight-road-monitor/assets/monitor/sumo-layout.png",
+      "source_sha256": "252f0f6366bee6ae2bde4ed0574d81691e6ad89036da452a85921352dddc8b86",
+      "packaged_sha256": "252f0f6366bee6ae2bde4ed0574d81691e6ad89036da452a85921352dddc8b86",
+      "portable_changes": false
+    },
+    "reports/straight-road-monitor/assets/monitor/02-calibration.png": {
+      "source": "reports/straight-road-monitor/assets/monitor/02-calibration.png",
+      "source_sha256": "dad4bc380d78113beb66a3d739338805bbb584b08a4758c12507c4fdb8e55d10",
+      "packaged_sha256": "dad4bc380d78113beb66a3d739338805bbb584b08a4758c12507c4fdb8e55d10",
+      "portable_changes": false
+    },
+    "reports/straight-road-monitor/assets/monitor/channel.png": {
+      "source": "reports/straight-road-monitor/assets/monitor/channel.png",
+      "source_sha256": "50d25276e34badabf6af70c3afde0702920d008bc8112af560eab3882918b754",
+      "packaged_sha256": "50d25276e34badabf6af70c3afde0702920d008bc8112af560eab3882918b754",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test5/pi26-8/e2e_switch_static_test5_node1_e2e_airtime.csv.gz": {
+      "source": "calibration-archive/monitor_exp/results/pulled_e2e_switch_static_test5/pi26-8/e2e_switch_static_test5_node1_e2e_airtime.csv.gz",
+      "source_sha256": "7e45026eaea46cd38bd2acc462fa7a9ff36ea14ea70de7703c5dac6761f40d74",
+      "packaged_sha256": "7e45026eaea46cd38bd2acc462fa7a9ff36ea14ea70de7703c5dac6761f40d74",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test7/pi26-8/e2e_switch_static_test7_node1_e2e_airtime.csv.gz": {
+      "source": "calibration-archive/monitor_exp/results/pulled_e2e_switch_static_test7/pi26-8/e2e_switch_static_test7_node1_e2e_airtime.csv.gz",
+      "source_sha256": "c0cfde2911d682ff1582becd8d5360226da21dc35caa726e912d296fce823f01",
+      "packaged_sha256": "c0cfde2911d682ff1582becd8d5360226da21dc35caa726e912d296fce823f01",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test8/pi26-8/e2e_switch_static_test8_node1_e2e_airtime.csv.gz": {
+      "source": "calibration-archive/monitor_exp/results/pulled_e2e_switch_static_test8/pi26-8/e2e_switch_static_test8_node1_e2e_airtime.csv.gz",
+      "source_sha256": "b5425f1196f0af5f84ba4295c5f25ae45d3312f9d33b099993de4da953ceb98d",
+      "packaged_sha256": "b5425f1196f0af5f84ba4295c5f25ae45d3312f9d33b099993de4da953ceb98d",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test5/pi26-7/e2e_switch_static_test5_vehicle1_e2e_chunk.csv.gz": {
+      "source": "calibration-archive/monitor_exp/results/pulled_e2e_switch_static_test5/pi26-7/e2e_switch_static_test5_vehicle1_e2e_chunk.csv.gz",
+      "source_sha256": "9fb1a74948f2ec4f1599fb83818a63e73ef47ab2d0af7a42042edf9c9893f4cf",
+      "packaged_sha256": "9fb1a74948f2ec4f1599fb83818a63e73ef47ab2d0af7a42042edf9c9893f4cf",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test7/pi26-7/e2e_switch_static_test7_vehicle1_e2e_chunk.csv.gz": {
+      "source": "calibration-archive/monitor_exp/results/pulled_e2e_switch_static_test7/pi26-7/e2e_switch_static_test7_vehicle1_e2e_chunk.csv.gz",
+      "source_sha256": "9ec03955d52f55a508cdaab32c290a1ded051b83524a25126013bb8b85e31ef8",
+      "packaged_sha256": "9ec03955d52f55a508cdaab32c290a1ded051b83524a25126013bb8b85e31ef8",
+      "portable_changes": false
+    },
+    "workspace/straight-road-monitor-v2/calibration-data/monitor_exp/results/pulled_e2e_switch_static_test8/pi26-7/e2e_switch_static_test8_vehicle1_e2e_chunk.csv.gz": {
+      "source": "calibration-archive/monitor_exp/results/pulled_e2e_switch_static_test8/pi26-7/e2e_switch_static_test8_vehicle1_e2e_chunk.csv.gz",
+      "source_sha256": "4aeac493836f2eae62d444d11823c58abc90c1126b44781bcd010f6f19fda967",
+      "packaged_sha256": "4aeac493836f2eae62d444d11823c58abc90c1126b44781bcd010f6f19fda967",
+      "portable_changes": false
+    },
+    "third_party/ns-3-dev/CMakeLists.txt": {
+      "source": "SDK export/CMakeLists.txt",
+      "source_sha256": "0e476cd7b45a802682f62189dfc24ab38c1edddb97b0ed0be5c4125cae2ded11",
+      "packaged_sha256": "0e476cd7b45a802682f62189dfc24ab38c1edddb97b0ed0be5c4125cae2ded11",
+      "portable_changes": false
+    },
+    "third_party/ns-3-dev/ns3": {
+      "source": "SDK export/ns3",
+      "source_sha256": "0518f1df8c7b09c869f25826eee5c9981c7baee9d26f0351aa87429f9214e4d9",
+      "packaged_sha256": "0518f1df8c7b09c869f25826eee5c9981c7baee9d26f0351aa87429f9214e4d9",
+      "portable_changes": false
+    },
+    "third_party/ns-3-dev/test.py": {
+      "source": "SDK export/test.py",
+      "source_sha256": "5cdf4889e95b7eaaa460367b2d51058eca040d7b062612c475748fe3df4cbf28",
+      "packaged_sha256": "5cdf4889e95b7eaaa460367b2d51058eca040d7b062612c475748fe3df4cbf28",
+      "portable_changes": false
+    },
+    "third_party/ns-3-dev/VERSION": {
+      "source": "SDK export/VERSION",
+      "source_sha256": "caccfb5087bd2af43966e0392956afcc7e07341f9bcbe5eb459eb9a0aef2e2f5",
+      "packaged_sha256": "caccfb5087bd2af43966e0392956afcc7e07341f9bcbe5eb459eb9a0aef2e2f5",
+      "portable_changes": false
+    },
+    "third_party/ns-3-dev/LICENSE": {
+      "source": "SDK export/LICENSE",
+      "source_sha256": "ab15fd526bd8dd18a9e77ebc139656bf4d33e97fc7238cd11bf60e2b9b8666c6",
+      "packaged_sha256": "ab15fd526bd8dd18a9e77ebc139656bf4d33e97fc7238cd11bf60e2b9b8666c6",
+      "portable_changes": false
+    },
+    "third_party/ns-3-dev/AUTHORS": {
+      "source": "SDK export/AUTHORS",
+      "source_sha256": "d02fdac8ec8efd3a13efafdfe046586fd3728c038ce91a5c6497c45d8915f5fa",
+      "packaged_sha256": "d02fdac8ec8efd3a13efafdfe046586fd3728c038ce91a5c6497c45d8915f5fa",
+      "portable_changes": false
+    },
+    "third_party/ns-3-dev/README.md": {
+      "source": "SDK export/README.md",
+      "source_sha256": "3af5b0b6a5eea8379649b738122d67bb9f8bae93b7a836b4cbb1caa79827e240",
+      "packaged_sha256": "3af5b0b6a5eea8379649b738122d67bb9f8bae93b7a836b4cbb1caa79827e240",
+      "portable_changes": false
+    },
+    "third_party/ns-3-dev/CHANGES.md": {
+      "source": "SDK export/CHANGES.md",
+      "source_sha256": "040398017814feee56ed0a6d012634c931428a672cea9c2432f9b16f1431e861",
+      "packaged_sha256": "040398017814feee56ed0a6d012634c931428a672cea9c2432f9b16f1431e861",
+      "portable_changes": false
+    },
+    "third_party/ns-3-dev/RELEASE_NOTES.md": {
+      "source": "SDK export/RELEASE_NOTES.md",
+      "source_sha256": "7b4d5e3b4fdfb2bca54046c73f1f39005ea7209a59154c67d205c5d10119f382",
+      "packaged_sha256": "7b4d5e3b4fdfb2bca54046c73f1f39005ea7209a59154c67d205c5d10119f382",
+      "portable_changes": false
+    },
+    "environment/header-index.json": {
+      "source": "SDK export/links.json",
+      "source_sha256": "b4ab12aea435046986d920e31f0aacd1068355c959a45af46c1ef2241d498262",
+      "packaged_sha256": "b4ab12aea435046986d920e31f0aacd1068355c959a45af46c1ef2241d498262",
+      "portable_changes": false
+    },
+    "environment/generated-headers/internet-module.h": {
+      "source": "SDK export/internet-module.h",
+      "source_sha256": "ca6357aa85414cbcfb51100bd7ecc8ce58abda7dacd34e2643e99058b78de124",
+      "packaged_sha256": "ca6357aa85414cbcfb51100bd7ecc8ce58abda7dacd34e2643e99058b78de124",
+      "portable_changes": false
+    },
+    "environment/generated-headers/config-store-config.h": {
+      "source": "SDK export/config-store-config.h",
+      "source_sha256": "9d1b2268c7bd8271e84aaa02e9256254a086b9db1034467f8e43832ea2e5b9c7",
+      "packaged_sha256": "9d1b2268c7bd8271e84aaa02e9256254a086b9db1034467f8e43832ea2e5b9c7",
+      "portable_changes": false
+    },
+    "environment/generated-headers/traci-module.h": {
+      "source": "SDK export/traci-module.h",
+      "source_sha256": "58a52b7a06cedd601d83ff31e9e3529d7041cced065945dcce26b16108cf1688",
+      "packaged_sha256": "58a52b7a06cedd601d83ff31e9e3529d7041cced065945dcce26b16108cf1688",
+      "portable_changes": false
+    },
+    "environment/generated-headers/wifi-module.h": {
+      "source": "SDK export/wifi-module.h",
+      "source_sha256": "a6ded6a79abe81033ed1365c5e8fe72d1500f19bb2c66e2b38d97830cd3487e7",
+      "packaged_sha256": "a6ded6a79abe81033ed1365c5e8fe72d1500f19bb2c66e2b38d97830cd3487e7",
+      "portable_changes": false
+    },
+    "environment/generated-headers/propagation-module.h": {
+      "source": "SDK export/propagation-module.h",
+      "source_sha256": "b8cc9640c89b4693dc63a9e431f85e47ce1b845b8ca88ee45ec2e56fdf69803a",
+      "packaged_sha256": "b8cc9640c89b4693dc63a9e431f85e47ce1b845b8ca88ee45ec2e56fdf69803a",
+      "portable_changes": false
+    },
+    "environment/generated-headers/point-to-point-module.h": {
+      "source": "SDK export/point-to-point-module.h",
+      "source_sha256": "7edb1fb82b479537520399aaef263183d19e8f6c059af783953c66a12ca4a599",
+      "packaged_sha256": "7edb1fb82b479537520399aaef263183d19e8f6c059af783953c66a12ca4a599",
+      "portable_changes": false
+    },
+    "environment/generated-headers/stats-module.h": {
+      "source": "SDK export/stats-module.h",
+      "source_sha256": "2ae67d2de0101b91b4cf42537ee5975bed913eb35eacf5aea76a68a8413f28a1",
+      "packaged_sha256": "2ae67d2de0101b91b4cf42537ee5975bed913eb35eacf5aea76a68a8413f28a1",
+      "portable_changes": false
+    },
+    "environment/generated-headers/fd-net-device-module.h": {
+      "source": "SDK export/fd-net-device-module.h",
+      "source_sha256": "fe973da5c5092f2df4f3abefe4741f8fb1b514dc7351291cfd65f1b12f1b229e",
+      "packaged_sha256": "fe973da5c5092f2df4f3abefe4741f8fb1b514dc7351291cfd65f1b12f1b229e",
+      "portable_changes": false
+    },
+    "environment/generated-headers/virtual-net-device-module.h": {
+      "source": "SDK export/virtual-net-device-module.h",
+      "source_sha256": "fc980f599f829aea2de264c7ebe8ae9955e8c5d9c85cce428e0b62c623e68a32",
+      "packaged_sha256": "fc980f599f829aea2de264c7ebe8ae9955e8c5d9c85cce428e0b62c623e68a32",
+      "portable_changes": false
+    },
+    "environment/generated-headers/nr-module.h": {
+      "source": "SDK export/nr-module.h",
+      "source_sha256": "96b495650b3601e250895874087d6b10dd197b5223e12fb6d86ebeb391b5327c",
+      "packaged_sha256": "96b495650b3601e250895874087d6b10dd197b5223e12fb6d86ebeb391b5327c",
+      "portable_changes": false
+    },
+    "environment/generated-headers/network-module.h": {
+      "source": "SDK export/network-module.h",
+      "source_sha256": "2eb581d0620bd6ff270be9781c6df41d8ff0d994d5c12ddad7e3cc9fefc5db3c",
+      "packaged_sha256": "2eb581d0620bd6ff270be9781c6df41d8ff0d994d5c12ddad7e3cc9fefc5db3c",
+      "portable_changes": false
+    },
+    "environment/generated-headers/traffic-control-module.h": {
+      "source": "SDK export/traffic-control-module.h",
+      "source_sha256": "af508edf9b23394498d7fc7a9fbfb7496bc7aa532a44be2d8336ecd5f9a4c2ce",
+      "packaged_sha256": "af508edf9b23394498d7fc7a9fbfb7496bc7aa532a44be2d8336ecd5f9a4c2ce",
+      "portable_changes": false
+    },
+    "environment/generated-headers/dsdv-module.h": {
+      "source": "SDK export/dsdv-module.h",
+      "source_sha256": "2b924864e809bd49659d52932a6b86a6f376214c532cc2154041f2fbc1a22bb2",
+      "packaged_sha256": "2b924864e809bd49659d52932a6b86a6f376214c532cc2154041f2fbc1a22bb2",
+      "portable_changes": false
+    },
+    "environment/generated-headers/olsr-module.h": {
+      "source": "SDK export/olsr-module.h",
+      "source_sha256": "68f2ce26562d5fd36a0626809fd9fa4d11d1f9acc0666ee31d5df163f980e6ae",
+      "packaged_sha256": "68f2ce26562d5fd36a0626809fd9fa4d11d1f9acc0666ee31d5df163f980e6ae",
+      "portable_changes": false
+    },
+    "environment/generated-headers/csma-layout-module.h": {
+      "source": "SDK export/csma-layout-module.h",
+      "source_sha256": "5ce7d1bb3abe17bb0e0cd4a8bc6747a2abd75ead7f65b2561e0e9057451ba918",
+      "packaged_sha256": "5ce7d1bb3abe17bb0e0cd4a8bc6747a2abd75ead7f65b2561e0e9057451ba918",
+      "portable_changes": false
+    },
+    "environment/generated-headers/core-config.h": {
+      "source": "SDK export/core-config.h",
+      "source_sha256": "3e7f9ecd68c36283c3595a7a97aadc2f7f050c659430b42b727df3ad298b28a1",
+      "packaged_sha256": "3e7f9ecd68c36283c3595a7a97aadc2f7f050c659430b42b727df3ad298b28a1",
+      "portable_changes": false
+    },
+    "environment/generated-headers/sionna-module.h": {
+      "source": "SDK export/sionna-module.h",
+      "source_sha256": "74c44fe7f975d16dd5f2595cb03bffd3f6033403ccd5e14f6ff40ba76b167bb5",
+      "packaged_sha256": "74c44fe7f975d16dd5f2595cb03bffd3f6033403ccd5e14f6ff40ba76b167bb5",
+      "portable_changes": false
+    },
+    "environment/generated-headers/mesh-module.h": {
+      "source": "SDK export/mesh-module.h",
+      "source_sha256": "0ce8d214708e9423264cd863ce8f03086b63e560c02ac9231b34d4fe13bcd516",
+      "packaged_sha256": "0ce8d214708e9423264cd863ce8f03086b63e560c02ac9231b34d4fe13bcd516",
+      "portable_changes": false
+    },
+    "environment/generated-headers/lte-module.h": {
+      "source": "SDK export/lte-module.h",
+      "source_sha256": "d6bb2969f449193d806ef4affb70157e0448a1dd9177e4d0562b33f30134376e",
+      "packaged_sha256": "d6bb2969f449193d806ef4affb70157e0448a1dd9177e4d0562b33f30134376e",
+      "portable_changes": false
+    },
+    "environment/generated-headers/point-to-point-layout-module.h": {
+      "source": "SDK export/point-to-point-layout-module.h",
+      "source_sha256": "9ad38ee1e95d2e1b954a141123820ba4aa6b25ae2bcde902cb22a238d28a14cf",
+      "packaged_sha256": "9ad38ee1e95d2e1b954a141123820ba4aa6b25ae2bcde902cb22a238d28a14cf",
+      "portable_changes": false
+    },
+    "environment/generated-headers/bridge-module.h": {
+      "source": "SDK export/bridge-module.h",
+      "source_sha256": "ed6673b541920c105777b5e4e19dd85c15f7306d2f65c5616f8717705c66b6e9",
+      "packaged_sha256": "ed6673b541920c105777b5e4e19dd85c15f7306d2f65c5616f8717705c66b6e9",
+      "portable_changes": false
+    },
+    "environment/generated-headers/config-store-module.h": {
+      "source": "SDK export/config-store-module.h",
+      "source_sha256": "8b44ea8f8bd8a33717fd1c7f9bcabf570df69bc935249caca6f45380f48c9c7b",
+      "packaged_sha256": "8b44ea8f8bd8a33717fd1c7f9bcabf570df69bc935249caca6f45380f48c9c7b",
+      "portable_changes": false
+    },
+    "environment/generated-headers/energy-module.h": {
+      "source": "SDK export/energy-module.h",
+      "source_sha256": "c35e07dfbb449d78b065484bc498626175a79912cdad9123d063e3deeb7548e7",
+      "packaged_sha256": "c35e07dfbb449d78b065484bc498626175a79912cdad9123d063e3deeb7548e7",
+      "portable_changes": false
+    },
+    "environment/generated-headers/vehicle-visualizer-module.h": {
+      "source": "SDK export/vehicle-visualizer-module.h",
+      "source_sha256": "1255c61e09abac6f2c36870eb9332a920f509b9f7df780a4d5853202468bc438",
+      "packaged_sha256": "1255c61e09abac6f2c36870eb9332a920f509b9f7df780a4d5853202468bc438",
+      "portable_changes": false
+    },
+    "environment/generated-headers/aodv-module.h": {
+      "source": "SDK export/aodv-module.h",
+      "source_sha256": "3f72e0b404bae1b270d4aa8bbb81e34d7f5778228ce70021bef321f031438ac1",
+      "packaged_sha256": "3f72e0b404bae1b270d4aa8bbb81e34d7f5778228ce70021bef321f031438ac1",
+      "portable_changes": false
+    },
+    "environment/generated-headers/flow-monitor-module.h": {
+      "source": "SDK export/flow-monitor-module.h",
+      "source_sha256": "0dc41ef0ba05b952a9e327800025a9657080b32a4fc7faddab79c809c75667bd",
+      "packaged_sha256": "0dc41ef0ba05b952a9e327800025a9657080b32a4fc7faddab79c809c75667bd",
+      "portable_changes": false
+    },
+    "environment/generated-headers/mobility-module.h": {
+      "source": "SDK export/mobility-module.h",
+      "source_sha256": "1454a4994da455ff7b1b42fb37b9bb27f5fa1eda56dde1152990bf0e362d205b",
+      "packaged_sha256": "1454a4994da455ff7b1b42fb37b9bb27f5fa1eda56dde1152990bf0e362d205b",
+      "portable_changes": false
+    },
+    "environment/generated-headers/internet-apps-module.h": {
+      "source": "SDK export/internet-apps-module.h",
+      "source_sha256": "3934e630da5f4c380e06a61473266b66e738c3847861ed2fe4abd3bc04f82b8e",
+      "packaged_sha256": "3934e630da5f4c380e06a61473266b66e738c3847861ed2fe4abd3bc04f82b8e",
+      "portable_changes": false
+    },
+    "environment/generated-headers/topology-read-module.h": {
+      "source": "SDK export/topology-read-module.h",
+      "source_sha256": "846ad706695109e2b8b09ddfd25f151afeae9bb110575c687bd4ec8a6f14e57c",
+      "packaged_sha256": "846ad706695109e2b8b09ddfd25f151afeae9bb110575c687bd4ec8a6f14e57c",
+      "portable_changes": false
+    },
+    "environment/generated-headers/carla-module.h": {
+      "source": "SDK export/carla-module.h",
+      "source_sha256": "5ad9f562e25383e1a811afbccdfe46ffe8042f557c88565516e4848d3aee7465",
+      "packaged_sha256": "5ad9f562e25383e1a811afbccdfe46ffe8042f557c88565516e4848d3aee7465",
+      "portable_changes": false
+    },
+    "environment/generated-headers/wimax-module.h": {
+      "source": "SDK export/wimax-module.h",
+      "source_sha256": "56d603e36bee73be0394bd39f2874bedda57cc9e808e05568750e62bba0d0225",
+      "packaged_sha256": "56d603e36bee73be0394bd39f2874bedda57cc9e808e05568750e62bba0d0225",
+      "portable_changes": false
+    },
+    "environment/generated-headers/applications-module.h": {
+      "source": "SDK export/applications-module.h",
+      "source_sha256": "e2371af56190c82c902df2d46623681d0412516f9b02627b275ac1d316e0c651",
+      "packaged_sha256": "e2371af56190c82c902df2d46623681d0412516f9b02627b275ac1d316e0c651",
+      "portable_changes": false
+    },
+    "environment/generated-headers/netanim-module.h": {
+      "source": "SDK export/netanim-module.h",
+      "source_sha256": "add4a32e44fdff98206d0dd013b35396cc508df1ab9786b214dfee3c9f128cf8",
+      "packaged_sha256": "add4a32e44fdff98206d0dd013b35396cc508df1ab9786b214dfee3c9f128cf8",
+      "portable_changes": false
+    },
+    "environment/generated-headers/spectrum-module.h": {
+      "source": "SDK export/spectrum-module.h",
+      "source_sha256": "3b00b38c2af34ab647c1733c5bbfbd8d4de7cdbaa4a5b422a1c8b0a4e2144ebb",
+      "packaged_sha256": "3b00b38c2af34ab647c1733c5bbfbd8d4de7cdbaa4a5b422a1c8b0a4e2144ebb",
+      "portable_changes": false
+    },
+    "environment/generated-headers/wave-module.h": {
+      "source": "SDK export/wave-module.h",
+      "source_sha256": "9a7bf265141b95bc8a23402f3997904bbc2c8a9d87aa29fc0e18c1db17d79fcd",
+      "packaged_sha256": "9a7bf265141b95bc8a23402f3997904bbc2c8a9d87aa29fc0e18c1db17d79fcd",
+      "portable_changes": false
+    },
+    "environment/generated-headers/automotive-module.h": {
+      "source": "SDK export/automotive-module.h",
+      "source_sha256": "5041c7fe1b6d6ea0c9787554cfadf4f581a5f9fd81b7c03e3b54aa92367deb33",
+      "packaged_sha256": "5041c7fe1b6d6ea0c9787554cfadf4f581a5f9fd81b7c03e3b54aa92367deb33",
+      "portable_changes": false
+    },
+    "environment/generated-headers/tap-bridge-module.h": {
+      "source": "SDK export/tap-bridge-module.h",
+      "source_sha256": "ca867d4ee63ca0c8073e6e5245b2758b2ccc2603e994a1fb1d50e3002943b6b0",
+      "packaged_sha256": "ca867d4ee63ca0c8073e6e5245b2758b2ccc2603e994a1fb1d50e3002943b6b0",
+      "portable_changes": false
+    },
+    "environment/generated-headers/sixlowpan-module.h": {
+      "source": "SDK export/sixlowpan-module.h",
+      "source_sha256": "74c3cd92b60b39419a93feec03cce5a47b5e654414719024696c9416a4d88cc5",
+      "packaged_sha256": "74c3cd92b60b39419a93feec03cce5a47b5e654414719024696c9416a4d88cc5",
+      "portable_changes": false
+    },
+    "environment/generated-headers/buildings-module.h": {
+      "source": "SDK export/buildings-module.h",
+      "source_sha256": "88350cb631687bde660f68be425865c21b6d6ea212cded8541ec75b5f9164c4b",
+      "packaged_sha256": "88350cb631687bde660f68be425865c21b6d6ea212cded8541ec75b5f9164c4b",
+      "portable_changes": false
+    },
+    "environment/generated-headers/csma-module.h": {
+      "source": "SDK export/csma-module.h",
+      "source_sha256": "7c87907c1bdd843d0a479db6e3fae8db1d295b1e0fdd0642565662a4469208c6",
+      "packaged_sha256": "7c87907c1bdd843d0a479db6e3fae8db1d295b1e0fdd0642565662a4469208c6",
+      "portable_changes": false
+    },
+    "environment/generated-headers/core-module.h": {
+      "source": "SDK export/core-module.h",
+      "source_sha256": "d431c0c1f4a7c59551483cd471ae5edbd0e7b9082e82fca183a42bbf75c4a0fa",
+      "packaged_sha256": "d431c0c1f4a7c59551483cd471ae5edbd0e7b9082e82fca183a42bbf75c4a0fa",
+      "portable_changes": false
+    },
+    "environment/generated-headers/traci-applications-module.h": {
+      "source": "SDK export/traci-applications-module.h",
+      "source_sha256": "a15af26442acd46b88f20054bd4848d878747b471297b21f28f47f677deacef0",
+      "packaged_sha256": "a15af26442acd46b88f20054bd4848d878747b471297b21f28f47f677deacef0",
+      "portable_changes": false
+    },
+    "environment/generated-headers/lr-wpan-module.h": {
+      "source": "SDK export/lr-wpan-module.h",
+      "source_sha256": "ba1b9fef1320c3e1148cdf3258471e9c55372686075ebec6d508ef77a9dd3e06",
+      "packaged_sha256": "ba1b9fef1320c3e1148cdf3258471e9c55372686075ebec6d508ef77a9dd3e06",
+      "portable_changes": false
+    },
+    "environment/generated-headers/gps-tc-module.h": {
+      "source": "SDK export/gps-tc-module.h",
+      "source_sha256": "eed3cc15a17abfad14fcdd8513742114fbc802c9e3d04dd394a3a23527e09352",
+      "packaged_sha256": "eed3cc15a17abfad14fcdd8513742114fbc802c9e3d04dd394a3a23527e09352",
+      "portable_changes": false
+    },
+    "environment/generated-headers/dsr-module.h": {
+      "source": "SDK export/dsr-module.h",
+      "source_sha256": "987b6a9b93654c4c2b2d47611ed28131de40853da3a199ded7b5caa295c60eca",
+      "packaged_sha256": "987b6a9b93654c4c2b2d47611ed28131de40853da3a199ded7b5caa295c60eca",
+      "portable_changes": false
+    },
+    "environment/generated-headers/nix-vector-routing-module.h": {
+      "source": "SDK export/nix-vector-routing-module.h",
+      "source_sha256": "63f0d4e6393ee5305eebdd7bc802941e03011114f3585fb1b09781a226bf797d",
+      "packaged_sha256": "63f0d4e6393ee5305eebdd7bc802941e03011114f3585fb1b09781a226bf797d",
+      "portable_changes": false
+    },
+    "environment/generated-headers/antenna-module.h": {
+      "source": "SDK export/antenna-module.h",
+      "source_sha256": "f22b5d1a3530978e3e008ff3b1b654a721ba7e9d268da1e73475c4afc0b39698",
+      "packaged_sha256": "f22b5d1a3530978e3e008ff3b1b654a721ba7e9d268da1e73475c4afc0b39698",
+      "portable_changes": false
+    },
+    "environment/generated-headers/uan-module.h": {
+      "source": "SDK export/uan-module.h",
+      "source_sha256": "9bfe7b7bbf9beea94f22f4ce29b5963d8e0bd4fa5c72b34bcc3cd9d63daf8a84",
+      "packaged_sha256": "9bfe7b7bbf9beea94f22f4ce29b5963d8e0bd4fa5c72b34bcc3cd9d63daf8a84",
+      "portable_changes": false
+    },
+    "environment/generated-headers/cv2x-module.h": {
+      "source": "SDK export/cv2x-module.h",
+      "source_sha256": "64fd80540db65b94156a57e28e96f7cf88a4ffd797211c2edbf4a83e0f1ac0c1",
+      "packaged_sha256": "64fd80540db65b94156a57e28e96f7cf88a4ffd797211c2edbf4a83e0f1ac0c1",
+      "portable_changes": false
+    }
+  }
+}

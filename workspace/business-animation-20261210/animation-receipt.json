@@ -1,0 +1,79 @@
+{
+  "output": "/home/zxp/Documents/Codex/2026-11-15/van3twin-crossroad-isolated/reports/straight-road-monitor/outputs/车辆通信业务过程_实验回放版_20261210.gif",
+  "cover": "/home/zxp/Documents/Codex/2026-11-15/van3twin-crossroad-isolated/reports/straight-road-monitor/outputs/车辆通信业务过程_关键帧_20261210.png",
+  "size": [
+    1920,
+    1080
+  ],
+  "frames": 312,
+  "planned_frames": 312,
+  "duration_ms": 37440,
+  "size_bytes": 16728195,
+  "gif_sha256": "9b277c9092b06f4df58379adcab2a96981813ed61150b3f0d09013c0d4f6c349",
+  "repair": {
+    "input": "/home/zxp/Documents/Codex/2026-11-15/van3twin-crossroad-isolated/workspace/straight-road-monitor-v2/validated/repair-check",
+    "forced_drop_seq": 7,
+    "fec": false,
+    "total_frames": 2560,
+    "complete_s": 4.408022912
+  },
+  "mobile": {
+    "input": "/home/zxp/Documents/Codex/2026-11-15/van3twin-crossroad-isolated/workspace/straight-road-handover-comparison/results/run-1/dynamic",
+    "fec": true,
+    "total_frames": 65536,
+    "delivered_frames": 58130,
+    "delivered_pct": 88.6993408203125,
+    "app_stop_s": 22.5,
+    "last_arrival_s": 22.500027687,
+    "handovers": 22,
+    "fec_recovered_frames": 25,
+    "complete": false
+  },
+  "visualization": {
+    "road_and_device_geometry": "schematic, horizontal car position follows the recorded SUMO trace",
+    "packets": "arrows and moving particles illustrate the current business action, not individual PHY transmissions",
+    "chart": "unique source-frame arrivals plus modeled FEC recovery, trailing 0.5-second window",
+    "timing": "chapter 1 slows down key diagnostic events; chapter 2 linearly maps 3.1 to 22.5 simulation seconds"
+  },
+  "inputs": {
+    "workspace/straight-road-monitor-v2/validated/repair-check/packets.csv": "8ee757b664b6e89496ad4b495d2469a7d8ed36bde8d9ef6a7de81454c25650b0",
+    "workspace/straight-road-monitor-v2/validated/repair-check/run-summary.json": "69e228d487b4f94d19671767673c6aa343f6af6ac01b1794488e7cf8d48f833e",
+    "workspace/straight-road-monitor-v2/validated/repair-check/run-manifest.json": "17c8025a09cc569d6dd9140880da12f67578d3cf077589e1341a43acd43f3b3a",
+    "workspace/straight-road-handover-comparison/results/run-1/dynamic/packets.csv": "b1ae993a80b6c855650423946ff676818e09e82ac3cf944116e941a459c4a588",
+    "workspace/straight-road-handover-comparison/results/run-1/dynamic/run-summary.json": "a51d57046e608845c80c34c9c87e66cff00ff0caa484f1a768ac464fe144eb85",
+    "workspace/straight-road-handover-comparison/results/run-1/dynamic/run-manifest.json": "770778610cc5b01bb1ba23ea7909eb049060594ef53710234a251a84c838b729"
+  },
+  "encoded_frame_checks": [
+    {
+      "phase": "ready",
+      "frame": 21,
+      "mean_rgb_error": 1.7550282921810698
+    },
+    {
+      "phase": "gap",
+      "frame": 60,
+      "mean_rgb_error": 1.7759558256172838
+    },
+    {
+      "phase": "repair",
+      "frame": 102,
+      "mean_rgb_error": 1.7855441422325102
+    },
+    {
+      "phase": "switch",
+      "frame": 118,
+      "mean_rgb_error": 1.7534510030864199
+    },
+    {
+      "phase": "mobile",
+      "frame": 236,
+      "mean_rgb_error": 1.7118504050925925
+    },
+    {
+      "phase": "deadline",
+      "frame": 302,
+      "mean_rgb_error": 1.6730074909979422
+    }
+  ],
+  "same_chapter_time_monotonic": true
+}

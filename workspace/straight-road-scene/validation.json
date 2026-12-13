@@ -1,0 +1,30 @@
+{
+  "snapshot_time_s": 10.0,
+  "sumo_front": [
+    25.0,
+    -1.75
+  ],
+  "sionna_body_centre": [
+    22.5,
+    -1.7500000000000002,
+    0.75
+  ],
+  "body_floor_z": 0,
+  "body_roof_z": 1.5,
+  "wifi_endpoint": [
+    23.2,
+    -1.7500000000000002,
+    1.8
+  ],
+  "pc5_endpoint": [
+    21.8,
+    -1.7500000000000002,
+    1.8
+  ],
+  "fixed_nodes": 6,
+  "vehicle_count": 1,
+  "all_snapshots_have_at_most_one_vehicle": true,
+  "wifi_rt_solve": "completed",
+  "path_tensor_shape": "(1, 5, 2)",
+  "scope": "SUMO trajectory and Sionna geometry/RT smoke check only; no ns-3 business execution"
+}

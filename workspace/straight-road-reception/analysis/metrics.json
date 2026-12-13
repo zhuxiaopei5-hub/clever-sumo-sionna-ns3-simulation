@@ -1,0 +1,42 @@
+{
+  "unique_frames": 2560,
+  "synthetic_object_bytes": 5570560,
+  "first_data_s": 3.215832672,
+  "complete_s": 19.03270243,
+  "rsu_confirmed_s": 19.223832381,
+  "transfer_seconds": 15.816869758000001,
+  "transfer_goodput_mbps": 2.817528416294872,
+  "window_goodput_mbps": 2.2971381443298973,
+  "handovers": 17,
+  "per_wifi_frames": {
+    "wifi1": 576,
+    "wifi2": 544,
+    "wifi3": 608,
+    "wifi4": 288,
+    "wifi5": 544
+  },
+  "delivered_packet_latency_ms": {
+    "mean": 0.11055011875000001,
+    "p95": 0.14343994999999995
+  },
+  "replay_coordinate_max_error_m": 2.220446049250313e-16,
+  "alignment": {
+    "active_snapshots": 230,
+    "max_body_coordinate_error_m": 2.220446049250313e-16,
+    "body_in_lane": true,
+    "endpoint_offsets_m": [
+      0.7,
+      -0.7
+    ],
+    "anchor": "SUMO front minus half length",
+    "interpolation": "zero-order hold"
+  },
+  "repair_diagnostic": {
+    "injected_drops": 1,
+    "seq7_tx_count": 2,
+    "pc5_bitmap_and_wired_repair_verified": true,
+    "completed": true
+  },
+  "original_source_hashes_unchanged": true,
+  "monitor_device_calibration": false
+}

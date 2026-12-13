@@ -1,0 +1,5 @@
+{
+  "NS3_ROOT": "/path/to/built/VaN3Twin/ns-3-dev",
+  "NS3_SYSROOT": "/usr",
+  "NS3_COMPAT_LIB_DIR": "/usr/lib/x86_64-linux-gnu"
+}

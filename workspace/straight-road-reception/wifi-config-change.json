@@ -1,0 +1,20 @@
+{
+  "original_source_sha256": {
+    "radio-topology.h": "89648aef731f9e5795058aea99417cc9f571a04173de7b81ba02ce35a2b780f4",
+    "replay-channel.h": "7bf592c363653d4e2872868cb355ce1ff295b2acc20cb0fa404b590a5f3e5cd2",
+    "crossroad-reception.cc": "bf35ce7e0302e6e37f7171e56a6e77542e2feac5254b66f1ae9c6005b029d969",
+    "prepare_inputs.py": "f255ab788e9c4fa44a4c940fea881feac0fa241fa66f1e5be39c7814a9bce944",
+    "build.py": "83c69d352ac479dbd105baf91863b431f18ac7158db6350dd5fe3ea43d7cf12c",
+    "run.py": "e46791ace962fd657cfd6e1f0303dbeb447909e80c5052b0872b2f68a5ce83a5"
+  },
+  "wifi_primary_channel": 64,
+  "wifi_primary_frequency_mhz": 5320,
+  "wifi_center_channel": 58,
+  "wifi_center_frequency_mhz": 5290,
+  "bandwidth_mhz": 80,
+  "nss": 1,
+  "mcs": 7,
+  "gi_ns": 800,
+  "application_payload_bytes": 2176,
+  "status": "straight-road geometry, Sionna traces and ns-3 PC5-controlled selective-repeat baseline executed; see analysis/metrics.json; monitor device calibration pending"
+}

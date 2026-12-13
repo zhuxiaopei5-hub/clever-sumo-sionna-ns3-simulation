@@ -1,0 +1,13 @@
+{
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "packages": {
+    "sionna": "1.0.1",
+    "mitsuba": "3.6.2",
+    "drjit": "1.0.3",
+    "numpy": "1.26.4",
+    "matplotlib": "3.10.9"
+  },
+  "sumo_binary": "/home/sim/venvs/sumo118/bin/sumo",
+  "netconvert_binary": "/home/sim/venvs/sumo118/bin/netconvert",
+  "system_sumo_path_note": "Use the sumo118 path explicitly; /usr/bin/sumo is a different pre-existing version."
+}

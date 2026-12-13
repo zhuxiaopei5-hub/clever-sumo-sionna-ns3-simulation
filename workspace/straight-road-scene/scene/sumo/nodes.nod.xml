@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nodes>
+  <node id="W" x="-30" y="0" type="dead_end" />
+  <node id="E" x="90" y="0" type="dead_end" />
+</nodes>

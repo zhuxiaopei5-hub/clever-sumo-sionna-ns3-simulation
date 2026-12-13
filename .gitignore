@@ -1,0 +1,17 @@
+**/__pycache__/
+*.py[cod]
+*.o
+*.so
+*.so.*
+.venv*/
+environment/local-paths.json
+workspace/**/build/
+workspace/**/bin/
+workspace/**/build-report.json
+workspace/**/validated/
+workspace/**/runs/
+workspace/straight-road-handover-comparison/results/
+workspace/business-animation-20261210/previews/
+verification/local-*
+third_party/ns-3-dev/build/
+third_party/ns-3-dev/cmake-cache/

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+  <poi id="wifi1" x="0" y="5" color="0,100,255" />
+  <poi id="wifi2" x="15" y="5" color="0,100,255" />
+  <poi id="wifi3" x="30" y="5" color="0,100,255" />
+  <poi id="wifi4" x="45" y="5" color="0,100,255" />
+  <poi id="wifi5" x="60" y="5" color="0,100,255" />
+  <poi id="pc5-rsu" x="-4" y="5" color="255,140,0" />
+</additional>

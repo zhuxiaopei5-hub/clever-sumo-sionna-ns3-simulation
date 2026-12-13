@@ -1,0 +1,6 @@
+*.csv -text
+*.gz -text
+*.ply -text
+*.png -text
+*.gif -text
+*.pptx -text

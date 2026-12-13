@@ -1,0 +1,133 @@
+{
+  "devices": [
+    {
+      "id": "wifi1",
+      "x": 0,
+      "y": 5,
+      "z": 5,
+      "radio": "wifi",
+      "frequency_hz": 5290000000.0,
+      "bandwidth_hz": 80000000.0,
+      "antenna_position": [
+        0,
+        4.65,
+        5
+      ]
+    },
+    {
+      "id": "wifi2",
+      "x": 15,
+      "y": 5,
+      "z": 5,
+      "radio": "wifi",
+      "frequency_hz": 5290000000.0,
+      "bandwidth_hz": 80000000.0,
+      "antenna_position": [
+        15,
+        4.65,
+        5
+      ]
+    },
+    {
+      "id": "wifi3",
+      "x": 30,
+      "y": 5,
+      "z": 5,
+      "radio": "wifi",
+      "frequency_hz": 5290000000.0,
+      "bandwidth_hz": 80000000.0,
+      "antenna_position": [
+        30,
+        4.65,
+        5
+      ]
+    },
+    {
+      "id": "wifi4",
+      "x": 45,
+      "y": 5,
+      "z": 5,
+      "radio": "wifi",
+      "frequency_hz": 5290000000.0,
+      "bandwidth_hz": 80000000.0,
+      "antenna_position": [
+        45,
+        4.65,
+        5
+      ]
+    },
+    {
+      "id": "wifi5",
+      "x": 60,
+      "y": 5,
+      "z": 5,
+      "radio": "wifi",
+      "frequency_hz": 5290000000.0,
+      "bandwidth_hz": 80000000.0,
+      "antenna_position": [
+        60,
+        4.65,
+        5
+      ]
+    },
+    {
+      "id": "pc5-rsu",
+      "x": -4,
+      "y": 5,
+      "z": 5,
+      "radio": "pc5",
+      "frequency_hz": 5890000000.0,
+      "bandwidth_hz": 10000000.0,
+      "antenna_position": [
+        -4,
+        4.65,
+        5
+      ]
+    }
+  ],
+  "road_bounds": [
+    -30,
+    90,
+    -3.5,
+    3.5
+  ],
+  "vehicle": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "speed_mps": 5
+  },
+  "objects": [
+    "ground",
+    "road",
+    "sidewalk_-4_75",
+    "sidewalk_4_75",
+    "wifi1_pole",
+    "wifi1_radio",
+    "wifi1_compute",
+    "wifi1_antenna",
+    "wifi2_pole",
+    "wifi2_radio",
+    "wifi2_compute",
+    "wifi2_antenna",
+    "wifi3_pole",
+    "wifi3_radio",
+    "wifi3_compute",
+    "wifi3_antenna",
+    "wifi4_pole",
+    "wifi4_radio",
+    "wifi4_compute",
+    "wifi4_antenna",
+    "wifi5_pole",
+    "wifi5_radio",
+    "wifi5_compute",
+    "wifi5_antenna",
+    "pc5-rsu_pole",
+    "pc5-rsu_radio",
+    "pc5-rsu_compute",
+    "pc5-rsu_antenna",
+    "car_body"
+  ],
+  "pc5_parameters": "inherited simulation assumptions; real hardware not verified",
+  "status": "geometry and mobility only; no network scheduling implemented"
+}

@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scene version="2.1.0">
+  <integrator type="path">
+    <integer name="max_depth" value="8" />
+  </integrator>
+  <bsdf type="diffuse" id="mat-itu_concrete">
+    <rgb name="reflectance" value="0.35 0.37 0.39" />
+  </bsdf>
+  <bsdf type="diffuse" id="mat-itu_metal">
+    <rgb name="reflectance" value="0.45 0.55 0.65" />
+  </bsdf>
+  <emitter type="constant">
+    <rgb name="radiance" value="1 1 1" />
+  </emitter>
+  <shape type="ply" id="mesh-ground" name="mesh-ground">
+    <string name="filename" value="meshes/ground.ply" />
+    <ref id="mat-itu_concrete" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-road" name="mesh-road">
+    <string name="filename" value="meshes/road.ply" />
+    <ref id="mat-itu_concrete" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-sidewalk_-4_75" name="mesh-sidewalk_-4_75">
+    <string name="filename" value="meshes/sidewalk_-4.75.ply" />
+    <ref id="mat-itu_concrete" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-sidewalk_4_75" name="mesh-sidewalk_4_75">
+    <string name="filename" value="meshes/sidewalk_4.75.ply" />
+    <ref id="mat-itu_concrete" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi1_pole" name="mesh-wifi1_pole">
+    <string name="filename" value="meshes/wifi1_pole.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi1_radio" name="mesh-wifi1_radio">
+    <string name="filename" value="meshes/wifi1_radio.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi1_compute" name="mesh-wifi1_compute">
+    <string name="filename" value="meshes/wifi1_compute.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi1_antenna" name="mesh-wifi1_antenna">
+    <string name="filename" value="meshes/wifi1_antenna.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi2_pole" name="mesh-wifi2_pole">
+    <string name="filename" value="meshes/wifi2_pole.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi2_radio" name="mesh-wifi2_radio">
+    <string name="filename" value="meshes/wifi2_radio.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi2_compute" name="mesh-wifi2_compute">
+    <string name="filename" value="meshes/wifi2_compute.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi2_antenna" name="mesh-wifi2_antenna">
+    <string name="filename" value="meshes/wifi2_antenna.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi3_pole" name="mesh-wifi3_pole">
+    <string name="filename" value="meshes/wifi3_pole.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi3_radio" name="mesh-wifi3_radio">
+    <string name="filename" value="meshes/wifi3_radio.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi3_compute" name="mesh-wifi3_compute">
+    <string name="filename" value="meshes/wifi3_compute.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi3_antenna" name="mesh-wifi3_antenna">
+    <string name="filename" value="meshes/wifi3_antenna.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi4_pole" name="mesh-wifi4_pole">
+    <string name="filename" value="meshes/wifi4_pole.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi4_radio" name="mesh-wifi4_radio">
+    <string name="filename" value="meshes/wifi4_radio.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi4_compute" name="mesh-wifi4_compute">
+    <string name="filename" value="meshes/wifi4_compute.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi4_antenna" name="mesh-wifi4_antenna">
+    <string name="filename" value="meshes/wifi4_antenna.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi5_pole" name="mesh-wifi5_pole">
+    <string name="filename" value="meshes/wifi5_pole.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi5_radio" name="mesh-wifi5_radio">
+    <string name="filename" value="meshes/wifi5_radio.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi5_compute" name="mesh-wifi5_compute">
+    <string name="filename" value="meshes/wifi5_compute.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-wifi5_antenna" name="mesh-wifi5_antenna">
+    <string name="filename" value="meshes/wifi5_antenna.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-pc5-rsu_pole" name="mesh-pc5-rsu_pole">
+    <string name="filename" value="meshes/pc5-rsu_pole.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-pc5-rsu_radio" name="mesh-pc5-rsu_radio">
+    <string name="filename" value="meshes/pc5-rsu_radio.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-pc5-rsu_compute" name="mesh-pc5-rsu_compute">
+    <string name="filename" value="meshes/pc5-rsu_compute.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-pc5-rsu_antenna" name="mesh-pc5-rsu_antenna">
+    <string name="filename" value="meshes/pc5-rsu_antenna.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+  <shape type="ply" id="mesh-car_body" name="mesh-car_body">
+    <string name="filename" value="meshes/car_body.ply" />
+    <ref id="mat-itu_metal" name="bsdf" />
+  </shape>
+</scene>
