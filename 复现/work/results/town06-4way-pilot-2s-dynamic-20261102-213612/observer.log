@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/town06-sionna/observe-vehicles.py", line 77, in <module>
+    main()
+  File "/workspace/town06-sionna/observe-vehicles.py", line 29, in main
+    raise RuntimeError("No server-side vehicles found; start OpenCDA first")
+RuntimeError: No server-side vehicles found; start OpenCDA first

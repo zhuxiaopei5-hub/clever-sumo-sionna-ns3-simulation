@@ -1,0 +1,48 @@
+97a98,100
+> // IV-B experiment patch: output locations set from the command line
+> std::string g_rx_log = "src/sinr_ni.csv";
+> std::string g_prr_prefix = "src/prr_latency_ns3_coexistence";
+177c180
+<   std::ifstream camFileHeader("src/sinr_ni.csv");
+---
+>   std::ifstream camFileHeader(g_rx_log);
+179c182
+<   camFile.open("src/sinr_ni.csv", std::ios::out | std::ios::app);
+---
+>   camFile.open(g_rx_log, std::ios::out | std::ios::app);
+184c187
+<         camFile << "time,rx,tx,rx_lat,rx_lon,tx_lat,tx_lon,technology,distance,los,sinr" << std::endl;
+---
+>         camFile << "time,msg,gen,rx,tx,rx_lat,rx_lon,tx_lat,tx_lon,technology,distance,los,sinr" << std::endl;
+202c205
+<   camFile << time << "," << my_stationID << "," << std::to_string(cam->header.stationId) << "," << pos_lat_lon.y << "," << pos_lat_lon.x << "," << lat_sender << "," << lon_sender << "," << technology << "," << distance << "," << std::to_string(los) << "," << sinr << std::endl;
+---
+>   camFile << time << ",CAM," << asn1cpp::getField(cam->cam.generationDeltaTime, long) << "," << my_stationID << "," << std::to_string(cam->header.stationId) << "," << pos_lat_lon.y << "," << pos_lat_lon.x << "," << lat_sender << "," << lon_sender << "," << technology << "," << distance << "," << std::to_string(los) << "," << sinr << std::endl;
+254c257
+<   std::ifstream cpmFileHeader("src/sinr_ni.csv");
+---
+>   std::ifstream cpmFileHeader(g_rx_log);
+256c259
+<   cpmFile.open("src/sinr_ni.csv", std::ios::out | std::ios::app);
+---
+>   cpmFile.open(g_rx_log, std::ios::out | std::ios::app);
+261c264
+<           cpmFile << "time,rx,tx,rx_lat,rx_lon,tx_lat,tx_lon,technology,distance,los,sinr" << std::endl;
+---
+>           cpmFile << "time,msg,gen,rx,tx,rx_lat,rx_lon,tx_lat,tx_lon,technology,distance,los,sinr" << std::endl;
+279c282
+<   cpmFile << time << "," << my_stationID << "," << std::to_string(cpm->header.stationId) << "," << pos_lat_lon.y << "," << pos_lat_lon.x << "," << lat_sender << "," << lon_sender << "," << technology << "," << distance << "," << std::to_string(los) << "," << sinr << std::endl;
+---
+>   cpmFile << time << ",CPM," << asn1cpp::getField(cpm->payload.managementContainer.referenceTime, long) << "," << my_stationID << "," << std::to_string(cpm->header.stationId) << "," << pos_lat_lon.y << "," << pos_lat_lon.x << "," << lat_sender << "," << lon_sender << "," << technology << "," << distance << "," << std::to_string(los) << "," << sinr << std::endl;
+288c291
+<       file.open("src/prr_latency_ns3_coexistence_nrv2x.csv", std::ios::out | std::ios::app);
+---
+>       file.open(g_prr_prefix + "_nrv2x.csv", std::ios::out | std::ios::app);
+292c295
+<       file.open("src/prr_latency_ns3_coexistence_11p.csv", std::ios::out | std::ios::app);
+---
+>       file.open(g_prr_prefix + "_11p.csv", std::ios::out | std::ios::app);
+446a450,452
+>   cmd.AddValue ("interference", "Enable the TxTracker coexistence module", interference);
+>   cmd.AddValue ("rx-log", "Per-packet reception log (CSV)", g_rx_log);
+>   cmd.AddValue ("prr-prefix", "Prefix of the per-node PRR files", g_prr_prefix);

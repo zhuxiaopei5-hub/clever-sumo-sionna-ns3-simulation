@@ -1,0 +1,51 @@
+2026-10-29 15:41:02.409276: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-10-29 15:41:02.409308: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-10-29 15:41:02.409892: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+使用 CPU 后端启动 Sionna 服务；按 Ctrl+C 可停止。
+Configured TensorFlow and GPU settings.
+Expecting UDP messages from ns3-rt on localhost:8103
+Setup complete. Working at 5.89 GHz, bandwidth 10.0 MHz.
+Got new message: LOC_UPDATE:veh9001,0,0,0,0,0,0,0
+LOC_UPDATE message to handle: LOC_UPDATE:veh9001,0,0,0,0,0,0,0
+First update ever for car_9001 - No previous values found. Forcing update...
+New position requested: [0.0, 0.0, 0.0] - Angle: 0.0
+Pathloss and rays caches cleared.
+ERROR: no car_9001 in the scene, use Blender to check
+Removed antennas for car_9001 from the scene.
+Got new message: LOC_UPDATE:veh9002,10,0,0,0,0,0,0
+LOC_UPDATE message to handle: LOC_UPDATE:veh9002,10,0,0,0,0,0,0
+First update ever for car_9002 - No previous values found. Forcing update...
+New position requested: [10.0, 0.0, 0.0] - Angle: 0.0
+Pathloss and rays caches cleared.
+ERROR: no car_9002 in the scene, use Blender to check
+Removed antennas for car_9002 from the scene.
+Got new message: CALC_REQUEST_DELAY:veh9001,veh9002
+Added TX antenna for car_9001: car_9001_tx_antenna
+Added RX antenna for car_9001: car_9001_rx_antenna
+Added TX antenna for car_9002: car_9002_tx_antenna
+Added RX antenna for car_9002: car_9002_rx_antenna
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("pdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval_attribute_3()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+Matching took: 38.455963134765625 ms
+Cached paths for source car_9001 to target car_9002
+Cached paths for source car_9002 to target car_9001
+Got new message: CALC_REQUEST_PATHGAIN:veh9001,veh9002
+Pathloss calculation requested for car_9001-car_9002: rays retreived from cache.
+Got new message: SHUTDOWN_SIONNA
+Got SHUTDOWN_SIONNA message. Bye!
+jit_registry_shutdown(): leaking 107 instances of type "mitsuba::BSDF".
+jit_registry_shutdown(): leaking 1 instances of type "mitsuba::Emitter".
+jit_registry_shutdown(): leaking 105 instances of type "mitsuba::Shape".
+jit_malloc_shutdown(): leaked
+ - host-async memory: 74.25 KiB in 368 allocations

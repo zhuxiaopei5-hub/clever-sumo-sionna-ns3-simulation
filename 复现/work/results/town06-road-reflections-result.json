@@ -1,0 +1,45 @@
+{
+  "scene": "/workspace/town06-sionna/rf-merged/scene.xml",
+  "material_scope": "uniform itu_concrete baseline; not calibrated materials",
+  "tx_position": [
+    518.2708129882812,
+    -73.84598541259766,
+    1.5
+  ],
+  "rx_position": [
+    514.0020141601562,
+    -82.88907623291016,
+    1.5
+  ],
+  "distance_m": 10.0000067509688,
+  "max_depth": 1,
+  "samples_per_src": 10000,
+  "paths": [
+    {
+      "type": "LOS",
+      "delay_ns": 33.35643228297158,
+      "interactions": []
+    },
+    {
+      "type": "SPECULAR",
+      "delay_ns": 34.825134775928746,
+      "interactions": [
+        1
+      ]
+    },
+    {
+      "type": "SPECULAR",
+      "delay_ns": 125.88320430495514,
+      "interactions": [
+        1
+      ]
+    },
+    {
+      "type": "SPECULAR",
+      "delay_ns": 560.1741008831596,
+      "interactions": [
+        1
+      ]
+    }
+  ]
+}

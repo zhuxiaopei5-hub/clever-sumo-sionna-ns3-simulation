@@ -1,0 +1,20 @@
+{
+  "completed_at": "2026-11-15T12:34:54.007196+08:00",
+  "formal_runs": 18,
+  "paired_BC_seeds": 6,
+  "baseline_runs": 6,
+  "duplicate_injections": 0,
+  "unexplained_phy_candidates": 0,
+  "metadata_compatibility": true,
+  "rt_recovered_runs": 6,
+  "rt_restarts": 9,
+  "analysis_sha256": {
+    "analyze_diagnostics.py": "cdbe1da0e7907472db4f52f15e95b21fb7799fe96b195f8cb97486a7de811632",
+    "analyze_fixed.py": "19bb5923c2e17d1c576cc6007d24819be346202da6b2ed1b3c4f04eb09ae317a",
+    "summarize_blockage.py": "8c1422c4a88f4a235928f6b532a305e29e263661336514246d09297a8df511ef",
+    "plot_fixed.py": "d22bd1166e581be5d8572425f219d0cfcb31b44bcf5c2f6bc15da4ab576ba017",
+    "finalize_fixed.py": "13073a567b29a9dbd8e33e8ad1ffed39bccac14e0c9d8885a7d26f7d469d343a"
+  },
+  "report": "/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/VaN3Twin第IV-B节修正版实验结果.md",
+  "operation": "/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/VaN3Twin第IV-B节修正与5次交互复现记录.md"
+}

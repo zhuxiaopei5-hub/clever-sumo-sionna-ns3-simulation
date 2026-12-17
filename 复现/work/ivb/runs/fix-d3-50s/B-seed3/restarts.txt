@@ -1,0 +1,1 @@
+22:26:01 server=1 reason=exit code -6 pending=CALC_REQUEST_PATHGAIN:veh17,veh1

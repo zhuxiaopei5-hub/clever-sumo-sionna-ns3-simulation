@@ -1,0 +1,15 @@
+{
+  "purpose": "controlled diagnostic comparison with the Sionna-on run",
+  "sim_time_s": 20.0,
+  "radio": "80211p",
+  "tx_power_dbm": 23,
+  "datarate_mbps": 12,
+  "penetration_rate": 1,
+  "metric_supervisor": true,
+  "sionna_enabled": false,
+  "scene": "/workspace/town06-sionna/rf-merged/scene.xml",
+  "channel_scope": "Sionna disabled; uses the ns-3 propagation configuration",
+  "ns3_exit": 0,
+  "sionna_csv_new_bytes": 0,
+  "service_logs": "snapshots at the end of ns-3; services may remain active"
+}

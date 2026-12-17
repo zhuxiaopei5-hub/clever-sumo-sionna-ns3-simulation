@@ -1,0 +1,10 @@
+正在加载项目场景，请稍等……
+场景文件： /home/sim/VaN3Twin/ns-3-dev/src/sionna/scenarios/SionnaCircleScenario/scene.xml
+后端： llvm_ad_mono_polarized
+场景对象数： 5
+SIONNA_SCENE_LOAD_OK
+jit_registry_shutdown(): leaking 6 instances of type "mitsuba::BSDF".
+jit_registry_shutdown(): leaking 1 instances of type "mitsuba::Emitter".
+jit_registry_shutdown(): leaking 5 instances of type "mitsuba::Shape".
+jit_malloc_shutdown(): leaked
+ - host-async memory: 73.38 KiB in 54 allocations

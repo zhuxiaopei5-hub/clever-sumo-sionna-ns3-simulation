@@ -1,0 +1,27 @@
+{
+  "scene": "/workspace/town06-sionna/rf-car-blocker-test/scene.xml",
+  "test_scope": "static Town06 plus one fixed VaN3Twin low-poly car proxy",
+  "dynamic_vehicle_motion": false,
+  "vehicle_mesh_is_calibrated": false,
+  "tx_m": [
+    518.2708129882812,
+    -73.84598541259766,
+    1.5
+  ],
+  "rx_m": [
+    514.0020141601562,
+    -82.88907623291016,
+    1.5
+  ],
+  "vehicle_center_m": [
+    516.1364135742188,
+    -78.3675308227539,
+    0.0
+  ],
+  "distance_m": 10.0000067509688,
+  "max_depth": 0,
+  "los_enabled": true,
+  "valid_los_count": 0,
+  "valid_los_delays_ns": [],
+  "solver_seconds": 0.006570100784301758
+}

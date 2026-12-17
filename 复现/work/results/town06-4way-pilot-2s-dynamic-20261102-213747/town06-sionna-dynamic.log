@@ -1,0 +1,1736 @@
+TOWN06_MODE=experimental_moving_car_proxies
+TOWN06_POSITION_THRESHOLD_M=3.0 (matches the upstream server default)
+Proxy roof=1.8 m; antenna height=2.0 m; original height=1.5 m.
+No Doppler, lifecycle deletion, calibrated CARLA meshes or materials.
+Configured TensorFlow and GPU settings.
+TOWN06_DYNAMIC_SCENE_READY,objects=21,slots=20
+Expecting UDP messages from ns3-rt on localhost:8103
+Setup complete. Working at 5.89 GHz, bandwidth 10.0 MHz.
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.182400,0.000000,1.470000,0.000000,0.000000
+TOWN06_SLOT_ASSIGN,actor=413,slot=1
+TOWN06_DYNAMIC_TIMING,actor=413,position_changed=True,orientation_changed=False,position_ms=2660.100,orientation_ms=0.001,invalidation_ms=0.014,total_ms=2660.115
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=True,pos=(121.534,-143.510,0.182),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.182400,0.000000,1.470000,0.000000,0.000000
+TOWN06_SLOT_ASSIGN,actor=412,slot=2
+TOWN06_DYNAMIC_TIMING,actor=412,position_changed=True,orientation_changed=False,position_ms=2238.988,orientation_ms=0.001,invalidation_ms=0.014,total_ms=2239.003
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=True,pos=(131.032,-139.510,0.182),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.095838,0.000000,1.796231,0.000000,0.000000
+TOWN06_SLOT_ASSIGN,actor=402,slot=3
+TOWN06_DYNAMIC_TIMING,actor=402,position_changed=True,orientation_changed=False,position_ms=2208.985,orientation_ms=0.001,invalidation_ms=0.009,total_ms=2208.995
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=True,pos=(91.719,-146.510,0.096),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.038828,0.000000,0.794313,0.000000,0.000000
+TOWN06_SLOT_ASSIGN,actor=392,slot=4
+TOWN06_DYNAMIC_TIMING,actor=392,position_changed=True,orientation_changed=False,position_ms=2956.897,orientation_ms=0.001,invalidation_ms=0.025,total_ms=2956.923
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=True,pos=(101.719,-139.510,0.039),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.015620,0.000000,0.291276,0.000000,0.000000
+TOWN06_SLOT_ASSIGN,actor=382,slot=5
+TOWN06_DYNAMIC_TIMING,actor=382,position_changed=True,orientation_changed=False,position_ms=2957.139,orientation_ms=0.001,invalidation_ms=0.019,total_ms=2957.159
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=True,pos=(111.719,-143.510,0.016),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.008973,0.000000,0.052309,0.000000,0.000000
+TOWN06_SLOT_ASSIGN,actor=372,slot=6
+TOWN06_DYNAMIC_TIMING,actor=372,position_changed=True,orientation_changed=False,position_ms=2630.029,orientation_ms=0.001,invalidation_ms=0.024,total_ms=2630.054
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=True,pos=(121.719,-139.510,0.009),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:413,412
+Added TX antenna for car_413: car_413_tx_antenna
+Added RX antenna for car_413: car_413_rx_antenna
+Added TX antenna for car_412: car_412_tx_antenna
+Added RX antenna for car_412: car_412_rx_antenna
+Added TX antenna for car_402: car_402_tx_antenna
+Added RX antenna for car_402: car_402_rx_antenna
+Added TX antenna for car_392: car_392_tx_antenna
+Added RX antenna for car_392: car_392_rx_antenna
+Added TX antenna for car_382: car_382_tx_antenna
+Added RX antenna for car_382: car_382_rx_antenna
+Added TX antenna for car_372: car_372_tx_antenna
+Added RX antenna for car_372: car_372_rx_antenna
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("pdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval_attribute_3()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+Ray tracing took: 228.63483428955078 ms
+TOWN06_MATCH,tx=6,rx=6,elapsed_ms=1.738
+Matching rays to cars took: 1.7571449279785156 ms
+Cached paths for source car_413 to target car_412
+Cached paths for source car_413 to target car_402
+Cached paths for source car_413 to target car_392
+Cached paths for source car_413 to target car_382
+Cached paths for source car_413 to target car_372
+Cached paths for source car_412 to target car_413
+Cached paths for source car_412 to target car_402
+Cached paths for source car_412 to target car_392
+Cached paths for source car_412 to target car_382
+Cached paths for source car_412 to target car_372
+Cached paths for source car_402 to target car_413
+Cached paths for source car_402 to target car_412
+Cached paths for source car_402 to target car_392
+Cached paths for source car_402 to target car_382
+Cached paths for source car_402 to target car_372
+Cached paths for source car_392 to target car_413
+Cached paths for source car_392 to target car_412
+Cached paths for source car_392 to target car_402
+Cached paths for source car_392 to target car_382
+Cached paths for source car_392 to target car_372
+Cached paths for source car_382 to target car_413
+Cached paths for source car_382 to target car_412
+Cached paths for source car_382 to target car_402
+Cached paths for source car_382 to target car_392
+Cached paths for source car_382 to target car_372
+Cached paths for source car_372 to target car_413
+Cached paths for source car_372 to target car_412
+Cached paths for source car_372 to target car_402
+Cached paths for source car_372 to target car_392
+Cached paths for source car_372 to target car_382
+Delay calculation took: 230.53812980651855 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,412
+Pathloss calculation requested for car_413-car_412: rays retreived from cache.
+Pathloss calculation took: 0.04863739013671875 ms
+Got new message: CALC_REQUEST_LOS:413,412
+LOS calculation took: 0.003337860107421875 ms
+Got new message: CALC_REQUEST_DELAY:413,402
+Delay calculation took: 0.0457763671875 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,402
+Pathloss calculation requested for car_413-car_402: rays retreived from cache.
+Pathloss calculation took: 0.03170967102050781 ms
+Got new message: CALC_REQUEST_LOS:413,402
+LOS calculation took: 0.00286102294921875 ms
+Got new message: CALC_REQUEST_DELAY:413,392
+Delay calculation took: 0.022172927856445312 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,392
+Pathloss calculation requested for car_413-car_392: rays retreived from cache.
+Pathloss calculation took: 0.03457069396972656 ms
+Got new message: CALC_REQUEST_LOS:413,392
+LOS calculation took: 0.002384185791015625 ms
+Got new message: CALC_REQUEST_DELAY:413,382
+Delay calculation took: 0.04935264587402344 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,382
+Pathloss calculation requested for car_413-car_382: rays retreived from cache.
+Pathloss calculation took: 0.025510787963867188 ms
+Got new message: CALC_REQUEST_LOS:413,382
+LOS calculation took: 0.002384185791015625 ms
+Got new message: CALC_REQUEST_DELAY:413,372
+Delay calculation took: 0.03552436828613281 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,372
+Pathloss calculation requested for car_413-car_372: rays retreived from cache.
+Pathloss calculation took: 0.020265579223632812 ms
+Got new message: CALC_REQUEST_LOS:413,372
+LOS calculation took: 0.0019073486328125 ms
+Got new message: CALC_REQUEST_DELAY:412,413
+Delay calculation took: 0.0209808349609375 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,413
+Pathloss calculation requested for car_412-car_413: rays retreived from cache.
+Pathloss calculation took: 0.020265579223632812 ms
+Got new message: CALC_REQUEST_LOS:412,413
+LOS calculation took: 0.0019073486328125 ms
+Got new message: CALC_REQUEST_DELAY:412,402
+Delay calculation took: 0.016689300537109375 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,402
+Pathloss calculation requested for car_412-car_402: rays retreived from cache.
+Pathloss calculation took: 0.026226043701171875 ms
+Got new message: CALC_REQUEST_LOS:412,402
+LOS calculation took: 0.001430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:412,392
+Delay calculation took: 0.0324249267578125 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,392
+Pathloss calculation requested for car_412-car_392: rays retreived from cache.
+Pathloss calculation took: 0.021696090698242188 ms
+Got new message: CALC_REQUEST_LOS:412,392
+LOS calculation took: 0.0019073486328125 ms
+Got new message: CALC_REQUEST_DELAY:412,382
+Delay calculation took: 0.01621246337890625 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,382
+Pathloss calculation requested for car_412-car_382: rays retreived from cache.
+Pathloss calculation took: 0.015974044799804688 ms
+Got new message: CALC_REQUEST_LOS:412,382
+LOS calculation took: 0.0019073486328125 ms
+Got new message: CALC_REQUEST_DELAY:412,372
+Delay calculation took: 0.013113021850585938 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,372
+Pathloss calculation requested for car_412-car_372: rays retreived from cache.
+Pathloss calculation took: 0.020503997802734375 ms
+Got new message: CALC_REQUEST_LOS:412,372
+LOS calculation took: 0.0019073486328125 ms
+Got new message: CALC_REQUEST_DELAY:402,413
+Delay calculation took: 0.01430511474609375 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,413
+Pathloss calculation requested for car_402-car_413: rays retreived from cache.
+Pathloss calculation took: 0.026702880859375 ms
+Got new message: CALC_REQUEST_LOS:402,413
+LOS calculation took: 0.0035762786865234375 ms
+Got new message: CALC_REQUEST_DELAY:402,412
+Delay calculation took: 0.029325485229492188 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,412
+Pathloss calculation requested for car_402-car_412: rays retreived from cache.
+Pathloss calculation took: 0.019311904907226562 ms
+Got new message: CALC_REQUEST_LOS:402,412
+LOS calculation took: 0.001430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:402,392
+Delay calculation took: 0.022649765014648438 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,392
+Pathloss calculation requested for car_402-car_392: rays retreived from cache.
+Pathloss calculation took: 0.017881393432617188 ms
+Got new message: CALC_REQUEST_LOS:402,392
+LOS calculation took: 0.001430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:402,382
+Delay calculation took: 0.018835067749023438 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,382
+Pathloss calculation requested for car_402-car_382: rays retreived from cache.
+Pathloss calculation took: 0.015497207641601562 ms
+Got new message: CALC_REQUEST_LOS:402,382
+LOS calculation took: 0.001430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:402,372
+Delay calculation took: 0.017404556274414062 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,372
+Pathloss calculation requested for car_402-car_372: rays retreived from cache.
+Pathloss calculation took: 0.0152587890625 ms
+Got new message: CALC_REQUEST_LOS:402,372
+LOS calculation took: 0.001430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:392,413
+Delay calculation took: 0.013589859008789062 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,413
+Pathloss calculation requested for car_392-car_413: rays retreived from cache.
+Pathloss calculation took: 0.018835067749023438 ms
+Got new message: CALC_REQUEST_LOS:392,413
+LOS calculation took: 0.0011920928955078125 ms
+Got new message: CALC_REQUEST_DELAY:392,412
+Delay calculation took: 0.026464462280273438 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,412
+Pathloss calculation requested for car_392-car_412: rays retreived from cache.
+Pathloss calculation took: 0.019550323486328125 ms
+Got new message: CALC_REQUEST_LOS:392,412
+LOS calculation took: 0.0016689300537109375 ms
+Got new message: CALC_REQUEST_DELAY:392,402
+Delay calculation took: 0.013589859008789062 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,402
+Pathloss calculation requested for car_392-car_402: rays retreived from cache.
+Pathloss calculation took: 0.016689300537109375 ms
+Got new message: CALC_REQUEST_LOS:392,402
+LOS calculation took: 0.0016689300537109375 ms
+Got new message: CALC_REQUEST_DELAY:392,382
+Delay calculation took: 0.020503997802734375 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,382
+Pathloss calculation requested for car_392-car_382: rays retreived from cache.
+Pathloss calculation took: 0.015735626220703125 ms
+Got new message: CALC_REQUEST_LOS:392,382
+LOS calculation took: 0.0019073486328125 ms
+Got new message: CALC_REQUEST_DELAY:392,372
+Delay calculation took: 0.012159347534179688 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,372
+Pathloss calculation requested for car_392-car_372: rays retreived from cache.
+Pathloss calculation took: 0.013113021850585938 ms
+Got new message: CALC_REQUEST_LOS:392,372
+LOS calculation took: 0.0016689300537109375 ms
+Got new message: CALC_REQUEST_DELAY:382,413
+Delay calculation took: 0.057220458984375 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,413
+Pathloss calculation requested for car_382-car_413: rays retreived from cache.
+Pathloss calculation took: 0.023365020751953125 ms
+Got new message: CALC_REQUEST_LOS:382,413
+LOS calculation took: 0.0019073486328125 ms
+Got new message: CALC_REQUEST_DELAY:382,412
+Delay calculation took: 0.01811981201171875 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,412
+Pathloss calculation requested for car_382-car_412: rays retreived from cache.
+Pathloss calculation took: 0.014066696166992188 ms
+Got new message: CALC_REQUEST_LOS:382,412
+LOS calculation took: 0.001430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:382,402
+Delay calculation took: 0.013113021850585938 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,402
+Pathloss calculation requested for car_382-car_402: rays retreived from cache.
+Pathloss calculation took: 0.012874603271484375 ms
+Got new message: CALC_REQUEST_LOS:382,402
+LOS calculation took: 0.0011920928955078125 ms
+Got new message: CALC_REQUEST_DELAY:382,392
+Delay calculation took: 0.01049041748046875 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,392
+Pathloss calculation requested for car_382-car_392: rays retreived from cache.
+Pathloss calculation took: 0.026226043701171875 ms
+Got new message: CALC_REQUEST_LOS:382,392
+LOS calculation took: 0.0016689300537109375 ms
+Got new message: CALC_REQUEST_DELAY:382,372
+Delay calculation took: 0.010967254638671875 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,372
+Pathloss calculation requested for car_382-car_372: rays retreived from cache.
+Pathloss calculation took: 0.012159347534179688 ms
+Got new message: CALC_REQUEST_LOS:382,372
+LOS calculation took: 0.0011920928955078125 ms
+Got new message: CALC_REQUEST_DELAY:372,413
+Delay calculation took: 0.011682510375976562 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,413
+Pathloss calculation requested for car_372-car_413: rays retreived from cache.
+Pathloss calculation took: 0.01239776611328125 ms
+Got new message: CALC_REQUEST_LOS:372,413
+LOS calculation took: 0.001430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:372,412
+Delay calculation took: 0.012874603271484375 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,412
+Pathloss calculation requested for car_372-car_412: rays retreived from cache.
+Pathloss calculation took: 0.01239776611328125 ms
+Got new message: CALC_REQUEST_LOS:372,412
+LOS calculation took: 0.0011920928955078125 ms
+Got new message: CALC_REQUEST_DELAY:372,402
+Delay calculation took: 0.012636184692382812 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,402
+Pathloss calculation requested for car_372-car_402: rays retreived from cache.
+Pathloss calculation took: 0.0152587890625 ms
+Got new message: CALC_REQUEST_LOS:372,402
+LOS calculation took: 0.001430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:372,392
+Delay calculation took: 0.017404556274414062 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,392
+Pathloss calculation requested for car_372-car_392: rays retreived from cache.
+Pathloss calculation took: 0.014543533325195312 ms
+Got new message: CALC_REQUEST_LOS:372,392
+LOS calculation took: 0.0016689300537109375 ms
+Got new message: CALC_REQUEST_DELAY:372,382
+Delay calculation took: 0.015974044799804688 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,382
+Pathloss calculation requested for car_372-car_382: rays retreived from cache.
+Pathloss calculation took: 0.010728836059570312 ms
+Got new message: CALC_REQUEST_LOS:372,382
+LOS calculation took: 0.001430511474609375 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.095838,0.000000,1.796231,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.096),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.095838,0.000000,1.796231,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.096),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.038828,0.000000,0.794313,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.039),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.015620,0.000000,0.291276,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.016),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.008973,0.000000,0.052309,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.009),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.009786,0.000000,0.049278,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.010),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:412,413
+Delay calculation took: 0.14019012451171875 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,413
+Pathloss calculation requested for car_412-car_413: rays retreived from cache.
+Pathloss calculation took: 0.05817413330078125 ms
+Got new message: CALC_REQUEST_LOS:412,413
+LOS calculation took: 0.0035762786865234375 ms
+Got new message: CALC_REQUEST_DELAY:412,402
+Delay calculation took: 0.06270408630371094 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,402
+Pathloss calculation requested for car_412-car_402: rays retreived from cache.
+Pathloss calculation took: 0.05125999450683594 ms
+Got new message: CALC_REQUEST_LOS:412,402
+LOS calculation took: 0.003814697265625 ms
+Got new message: CALC_REQUEST_DELAY:412,392
+Delay calculation took: 0.05555152893066406 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,392
+Pathloss calculation requested for car_412-car_392: rays retreived from cache.
+Pathloss calculation took: 0.06937980651855469 ms
+Got new message: CALC_REQUEST_LOS:412,392
+LOS calculation took: 0.0021457672119140625 ms
+Got new message: CALC_REQUEST_DELAY:412,382
+Delay calculation took: 0.025033950805664062 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,382
+Pathloss calculation requested for car_412-car_382: rays retreived from cache.
+Pathloss calculation took: 0.021696090698242188 ms
+Got new message: CALC_REQUEST_LOS:412,382
+LOS calculation took: 0.0011920928955078125 ms
+Got new message: CALC_REQUEST_DELAY:412,372
+Delay calculation took: 0.015497207641601562 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,372
+Pathloss calculation requested for car_412-car_372: rays retreived from cache.
+Pathloss calculation took: 0.05340576171875 ms
+Got new message: CALC_REQUEST_LOS:412,372
+LOS calculation took: 0.0050067901611328125 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.038828,0.000000,0.794313,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.039),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.038828,0.000000,0.794313,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.039),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.015620,0.000000,0.291276,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.016),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.008973,0.000000,0.052309,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.009),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.009786,0.000000,0.049278,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.010),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.013430,0.000000,0.082546,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.013),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.015620,0.000000,0.291276,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.016),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.015620,0.000000,0.291276,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.016),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.008973,0.000000,0.052309,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.009),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.009786,0.000000,0.049278,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.010),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.013430,0.000000,0.082547,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.013),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.017687,0.000000,0.084235,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.018),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.008973,0.000000,0.052309,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.009),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.008973,0.000000,0.052309,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.009),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.009786,0.000000,0.049278,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.010),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.013430,0.000000,0.082546,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.013),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.017687,0.000000,0.084235,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.018),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.021596,0.000000,0.073222,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.022),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.009786,0.000000,0.049278,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.010),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.009786,0.000000,0.049278,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.010),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.013430,0.000000,0.082546,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.013),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.017687,0.000000,0.084235,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.018),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.021596,0.000000,0.073222,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.022),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.024825,0.000000,0.058723,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.025),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:412,413
+Delay calculation took: 0.11181831359863281 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,413
+Pathloss calculation requested for car_412-car_413: rays retreived from cache.
+Pathloss calculation took: 0.08320808410644531 ms
+Got new message: CALC_REQUEST_LOS:412,413
+LOS calculation took: 0.009059906005859375 ms
+Got new message: CALC_REQUEST_DELAY:412,402
+Delay calculation took: 0.038623809814453125 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,402
+Pathloss calculation requested for car_412-car_402: rays retreived from cache.
+Pathloss calculation took: 0.027179718017578125 ms
+Got new message: CALC_REQUEST_LOS:412,402
+LOS calculation took: 0.0026226043701171875 ms
+Got new message: CALC_REQUEST_DELAY:412,392
+Delay calculation took: 0.015020370483398438 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,392
+Pathloss calculation requested for car_412-car_392: rays retreived from cache.
+Pathloss calculation took: 0.013589859008789062 ms
+Got new message: CALC_REQUEST_LOS:412,392
+LOS calculation took: 0.0011920928955078125 ms
+Got new message: CALC_REQUEST_DELAY:412,382
+Delay calculation took: 0.0095367431640625 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,382
+Pathloss calculation requested for car_412-car_382: rays retreived from cache.
+Pathloss calculation took: 0.05888938903808594 ms
+Got new message: CALC_REQUEST_LOS:412,382
+LOS calculation took: 0.0054836273193359375 ms
+Got new message: CALC_REQUEST_DELAY:412,372
+Delay calculation took: 0.0514984130859375 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,372
+Pathloss calculation requested for car_412-car_372: rays retreived from cache.
+Pathloss calculation took: 0.042438507080078125 ms
+Got new message: CALC_REQUEST_LOS:412,372
+LOS calculation took: 0.0040531158447265625 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.013430,0.000000,0.082547,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.013),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.013430,0.000000,0.082547,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.013),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.017687,0.000000,0.084235,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.018),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.021596,0.000000,0.073223,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.022),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.024825,0.000000,0.058723,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.025),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.027338,0.000000,0.044857,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.027),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:402,413
+Delay calculation took: 0.11658668518066406 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,413
+Pathloss calculation requested for car_402-car_413: rays retreived from cache.
+Pathloss calculation took: 0.07796287536621094 ms
+Got new message: CALC_REQUEST_LOS:402,413
+LOS calculation took: 0.0064373016357421875 ms
+Got new message: CALC_REQUEST_DELAY:402,412
+Delay calculation took: 0.05745887756347656 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,412
+Pathloss calculation requested for car_402-car_412: rays retreived from cache.
+Pathloss calculation took: 0.04458427429199219 ms
+Got new message: CALC_REQUEST_LOS:402,412
+LOS calculation took: 0.0045299530029296875 ms
+Got new message: CALC_REQUEST_DELAY:402,392
+Delay calculation took: 0.053882598876953125 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,392
+Pathloss calculation requested for car_402-car_392: rays retreived from cache.
+Pathloss calculation took: 0.06604194641113281 ms
+Got new message: CALC_REQUEST_LOS:402,392
+LOS calculation took: 0.00476837158203125 ms
+Got new message: CALC_REQUEST_DELAY:402,382
+Delay calculation took: 0.043392181396484375 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,382
+Pathloss calculation requested for car_402-car_382: rays retreived from cache.
+Pathloss calculation took: 0.03790855407714844 ms
+Got new message: CALC_REQUEST_LOS:402,382
+LOS calculation took: 0.003814697265625 ms
+Got new message: CALC_REQUEST_DELAY:402,372
+Delay calculation took: 0.032901763916015625 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,372
+Pathloss calculation requested for car_402-car_372: rays retreived from cache.
+Pathloss calculation took: 0.03457069396972656 ms
+Got new message: CALC_REQUEST_LOS:402,372
+LOS calculation took: 0.0035762786865234375 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.017687,0.000000,0.084235,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.018),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.017687,0.000000,0.084235,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.018),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.021596,0.000000,0.073222,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.022),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.024825,0.000000,0.058722,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.025),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.027338,0.000000,0.044857,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.027),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.029221,0.000000,0.033163,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.029),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.021596,0.000000,0.073222,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.022),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.021596,0.000000,0.073222,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.022),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.024825,0.000000,0.058723,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.025),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.027338,0.000000,0.044857,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.027),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.029221,0.000000,0.033164,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.029),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.030593,0.000000,0.023949,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.031),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:413,412
+Delay calculation took: 0.13756752014160156 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,412
+Pathloss calculation requested for car_413-car_412: rays retreived from cache.
+Pathloss calculation took: 0.06628036499023438 ms
+Got new message: CALC_REQUEST_LOS:413,412
+LOS calculation took: 0.009059906005859375 ms
+Got new message: CALC_REQUEST_DELAY:413,402
+Delay calculation took: 0.05030632019042969 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,402
+Pathloss calculation requested for car_413-car_402: rays retreived from cache.
+Pathloss calculation took: 0.035762786865234375 ms
+Got new message: CALC_REQUEST_LOS:413,402
+LOS calculation took: 0.0035762786865234375 ms
+Got new message: CALC_REQUEST_DELAY:413,392
+Delay calculation took: 0.025033950805664062 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,392
+Pathloss calculation requested for car_413-car_392: rays retreived from cache.
+Pathloss calculation took: 0.024318695068359375 ms
+Got new message: CALC_REQUEST_LOS:413,392
+LOS calculation took: 0.0030994415283203125 ms
+Got new message: CALC_REQUEST_DELAY:413,382
+Delay calculation took: 0.012874603271484375 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,382
+Pathloss calculation requested for car_413-car_382: rays retreived from cache.
+Pathloss calculation took: 0.015497207641601562 ms
+Got new message: CALC_REQUEST_LOS:413,382
+LOS calculation took: 0.0019073486328125 ms
+Got new message: CALC_REQUEST_DELAY:413,372
+Delay calculation took: 0.012636184692382812 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,372
+Pathloss calculation requested for car_413-car_372: rays retreived from cache.
+Pathloss calculation took: 0.01621246337890625 ms
+Got new message: CALC_REQUEST_LOS:413,372
+LOS calculation took: 0.0021457672119140625 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.024825,0.000000,0.058723,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.025),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.024825,0.000000,0.058723,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.025),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.027338,0.000000,0.044857,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.027),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.029221,0.000000,0.033163,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.029),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.030593,0.000000,0.023949,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.031),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.031573,0.000000,0.016992,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.032),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:412,413
+Delay calculation took: 0.08273124694824219 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,413
+Pathloss calculation requested for car_412-car_413: rays retreived from cache.
+Pathloss calculation took: 0.036716461181640625 ms
+Got new message: CALC_REQUEST_LOS:412,413
+LOS calculation took: 0.010728836059570312 ms
+Got new message: CALC_REQUEST_DELAY:412,402
+Delay calculation took: 0.06508827209472656 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,402
+Pathloss calculation requested for car_412-car_402: rays retreived from cache.
+Pathloss calculation took: 0.05173683166503906 ms
+Got new message: CALC_REQUEST_LOS:412,402
+LOS calculation took: 0.00476837158203125 ms
+Got new message: CALC_REQUEST_DELAY:412,392
+Delay calculation took: 0.04291534423828125 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,392
+Pathloss calculation requested for car_412-car_392: rays retreived from cache.
+Pathloss calculation took: 0.032901763916015625 ms
+Got new message: CALC_REQUEST_LOS:412,392
+LOS calculation took: 0.003337860107421875 ms
+Got new message: CALC_REQUEST_DELAY:412,382
+Delay calculation took: 0.017404556274414062 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,382
+Pathloss calculation requested for car_412-car_382: rays retreived from cache.
+Pathloss calculation took: 0.042438507080078125 ms
+Got new message: CALC_REQUEST_LOS:412,382
+LOS calculation took: 0.008821487426757812 ms
+Got new message: CALC_REQUEST_DELAY:412,372
+Delay calculation took: 0.03695487976074219 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,372
+Pathloss calculation requested for car_412-car_372: rays retreived from cache.
+Pathloss calculation took: 0.03600120544433594 ms
+Got new message: CALC_REQUEST_LOS:412,372
+LOS calculation took: 0.004291534423828125 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.027338,0.000000,0.044857,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.027),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.027338,0.000000,0.044857,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.027),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.029221,0.000000,0.033163,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.029),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.030593,0.000000,0.023949,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.031),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.031573,0.000000,0.016991,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.032),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.032263,0.000000,0.011889,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.032),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:382,413
+Delay calculation took: 0.1323223114013672 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,413
+Pathloss calculation requested for car_382-car_413: rays retreived from cache.
+Pathloss calculation took: 0.03886222839355469 ms
+Got new message: CALC_REQUEST_LOS:382,413
+LOS calculation took: 0.0026226043701171875 ms
+Got new message: CALC_REQUEST_DELAY:382,412
+Delay calculation took: 0.05435943603515625 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,412
+Pathloss calculation requested for car_382-car_412: rays retreived from cache.
+Pathloss calculation took: 0.07081031799316406 ms
+Got new message: CALC_REQUEST_LOS:382,412
+LOS calculation took: 0.0059604644775390625 ms
+Got new message: CALC_REQUEST_DELAY:382,402
+Delay calculation took: 0.05626678466796875 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,402
+Pathloss calculation requested for car_382-car_402: rays retreived from cache.
+Pathloss calculation took: 0.03361701965332031 ms
+Got new message: CALC_REQUEST_LOS:382,402
+LOS calculation took: 0.0054836273193359375 ms
+Got new message: CALC_REQUEST_DELAY:382,392
+Delay calculation took: 0.048160552978515625 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,392
+Pathloss calculation requested for car_382-car_392: rays retreived from cache.
+Pathloss calculation took: 0.04553794860839844 ms
+Got new message: CALC_REQUEST_LOS:382,392
+LOS calculation took: 0.004291534423828125 ms
+Got new message: CALC_REQUEST_DELAY:382,372
+Delay calculation took: 0.0476837158203125 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,372
+Pathloss calculation requested for car_382-car_372: rays retreived from cache.
+Pathloss calculation took: 0.02574920654296875 ms
+Got new message: CALC_REQUEST_LOS:382,372
+LOS calculation took: 0.003337860107421875 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.029221,0.000000,0.033164,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.029),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.029221,0.000000,0.033164,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.029),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.030593,0.000000,0.023949,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.031),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.031573,0.000000,0.016992,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.032),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.032263,0.000000,0.011889,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.032),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.032743,0.000000,0.008226,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.030593,0.000000,0.023949,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.031),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.030593,0.000000,0.023949,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.031),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.031573,0.000000,0.016992,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.032),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.032263,0.000000,0.011888,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.032),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.032743,0.000000,0.008226,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.005640,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:392,413
+Delay calculation took: 0.10442733764648438 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,413
+Pathloss calculation requested for car_392-car_413: rays retreived from cache.
+Pathloss calculation took: 0.06699562072753906 ms
+Got new message: CALC_REQUEST_LOS:392,413
+LOS calculation took: 0.0050067901611328125 ms
+Got new message: CALC_REQUEST_DELAY:392,412
+Delay calculation took: 0.05269050598144531 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,412
+Pathloss calculation requested for car_392-car_412: rays retreived from cache.
+Pathloss calculation took: 0.04482269287109375 ms
+Got new message: CALC_REQUEST_LOS:392,412
+LOS calculation took: 0.004291534423828125 ms
+Got new message: CALC_REQUEST_DELAY:392,402
+Delay calculation took: 0.041484832763671875 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,402
+Pathloss calculation requested for car_392-car_402: rays retreived from cache.
+Pathloss calculation took: 0.03743171691894531 ms
+Got new message: CALC_REQUEST_LOS:392,402
+LOS calculation took: 0.003814697265625 ms
+Got new message: CALC_REQUEST_DELAY:392,382
+Delay calculation took: 0.03504753112792969 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,382
+Pathloss calculation requested for car_392-car_382: rays retreived from cache.
+Pathloss calculation took: 0.035762786865234375 ms
+Got new message: CALC_REQUEST_LOS:392,382
+LOS calculation took: 0.0035762786865234375 ms
+Got new message: CALC_REQUEST_DELAY:392,372
+Delay calculation took: 0.033855438232421875 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,372
+Pathloss calculation requested for car_392-car_372: rays retreived from cache.
+Pathloss calculation took: 0.03337860107421875 ms
+Got new message: CALC_REQUEST_LOS:392,372
+LOS calculation took: 0.0035762786865234375 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.031573,0.000000,0.016991,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.032),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.031573,0.000000,0.016992,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.032),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.032263,0.000000,0.011888,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.032),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.032743,0.000000,0.008226,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.005640,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:412,413
+Delay calculation took: 0.12183189392089844 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,413
+Pathloss calculation requested for car_412-car_413: rays retreived from cache.
+Pathloss calculation took: 0.06270408630371094 ms
+Got new message: CALC_REQUEST_LOS:412,413
+LOS calculation took: 0.012159347534179688 ms
+Got new message: CALC_REQUEST_DELAY:412,402
+Delay calculation took: 0.11014938354492188 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,402
+Pathloss calculation requested for car_412-car_402: rays retreived from cache.
+Pathloss calculation took: 0.0743865966796875 ms
+Got new message: CALC_REQUEST_LOS:412,402
+LOS calculation took: 0.01430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:412,392
+Delay calculation took: 0.053882598876953125 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,392
+Pathloss calculation requested for car_412-car_392: rays retreived from cache.
+Pathloss calculation took: 0.04863739013671875 ms
+Got new message: CALC_REQUEST_LOS:412,392
+LOS calculation took: 0.004291534423828125 ms
+Got new message: CALC_REQUEST_DELAY:412,382
+Delay calculation took: 0.0457763671875 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,382
+Pathloss calculation requested for car_412-car_382: rays retreived from cache.
+Pathloss calculation took: 0.037670135498046875 ms
+Got new message: CALC_REQUEST_LOS:412,382
+LOS calculation took: 0.003814697265625 ms
+Got new message: CALC_REQUEST_DELAY:412,372
+Delay calculation took: 0.07700920104980469 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,372
+Pathloss calculation requested for car_412-car_372: rays retreived from cache.
+Pathloss calculation took: 0.03790855407714844 ms
+Got new message: CALC_REQUEST_LOS:412,372
+LOS calculation took: 0.0030994415283203125 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.032263,0.000000,0.011888,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.032),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.032263,0.000000,0.011889,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.032),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.032743,0.000000,0.008226,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033073,0.000000,0.005640,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:402,413
+Delay calculation took: 0.10251998901367188 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,413
+Pathloss calculation requested for car_402-car_413: rays retreived from cache.
+Pathloss calculation took: 0.06222724914550781 ms
+Got new message: CALC_REQUEST_LOS:402,413
+LOS calculation took: 0.0050067901611328125 ms
+Got new message: CALC_REQUEST_DELAY:402,412
+Delay calculation took: 0.05125999450683594 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,412
+Pathloss calculation requested for car_402-car_412: rays retreived from cache.
+Pathloss calculation took: 0.04601478576660156 ms
+Got new message: CALC_REQUEST_LOS:402,412
+LOS calculation took: 0.00476837158203125 ms
+Got new message: CALC_REQUEST_DELAY:402,392
+Delay calculation took: 0.037670135498046875 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,392
+Pathloss calculation requested for car_402-car_392: rays retreived from cache.
+Pathloss calculation took: 0.037670135498046875 ms
+Got new message: CALC_REQUEST_LOS:402,392
+LOS calculation took: 0.0040531158447265625 ms
+Got new message: CALC_REQUEST_DELAY:402,382
+Delay calculation took: 0.03337860107421875 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,382
+Pathloss calculation requested for car_402-car_382: rays retreived from cache.
+Pathloss calculation took: 0.033855438232421875 ms
+Got new message: CALC_REQUEST_LOS:402,382
+LOS calculation took: 0.003814697265625 ms
+Got new message: CALC_REQUEST_DELAY:402,372
+Delay calculation took: 0.04076957702636719 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,372
+Pathloss calculation requested for car_402-car_372: rays retreived from cache.
+Pathloss calculation took: 0.04363059997558594 ms
+Got new message: CALC_REQUEST_LOS:402,372
+LOS calculation took: 0.004291534423828125 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.032743,0.000000,0.008226,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.032743,0.000000,0.008226,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033073,0.000000,0.005640,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033073,0.000000,0.005640,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033073,0.000000,0.005640,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033322,0.000000,0.001555,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033322,0.000000,0.001554,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033407,0.000000,0.001730,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:412,413
+Delay calculation took: 0.5323886871337891 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,413
+Pathloss calculation requested for car_412-car_413: rays retreived from cache.
+Pathloss calculation took: 0.15783309936523438 ms
+Got new message: CALC_REQUEST_LOS:412,413
+LOS calculation took: 0.015735626220703125 ms
+Got new message: CALC_REQUEST_DELAY:412,402
+Delay calculation took: 0.10514259338378906 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,402
+Pathloss calculation requested for car_412-car_402: rays retreived from cache.
+Pathloss calculation took: 0.08082389831542969 ms
+Got new message: CALC_REQUEST_LOS:412,402
+LOS calculation took: 0.009298324584960938 ms
+Got new message: CALC_REQUEST_DELAY:412,392
+Delay calculation took: 0.08249282836914062 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,392
+Pathloss calculation requested for car_412-car_392: rays retreived from cache.
+Pathloss calculation took: 0.07224082946777344 ms
+Got new message: CALC_REQUEST_LOS:412,392
+LOS calculation took: 0.011920928955078125 ms
+Got new message: CALC_REQUEST_DELAY:412,382
+Delay calculation took: 0.07891654968261719 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,382
+Pathloss calculation requested for car_412-car_382: rays retreived from cache.
+Pathloss calculation took: 0.0438690185546875 ms
+Got new message: CALC_REQUEST_LOS:412,382
+LOS calculation took: 0.008106231689453125 ms
+Got new message: CALC_REQUEST_DELAY:412,372
+Delay calculation took: 0.06437301635742188 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,372
+Pathloss calculation requested for car_412-car_372: rays retreived from cache.
+Pathloss calculation took: 0.040531158447265625 ms
+Got new message: CALC_REQUEST_LOS:412,372
+LOS calculation took: 0.003814697265625 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033322,0.000000,0.001554,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033322,0.000000,0.001555,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033407,0.000000,0.001730,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033489,0.000000,0.001560,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:413,412
+Delay calculation took: 0.08678436279296875 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,412
+Pathloss calculation requested for car_413-car_412: rays retreived from cache.
+Pathloss calculation took: 0.0324249267578125 ms
+Got new message: CALC_REQUEST_LOS:413,412
+LOS calculation took: 0.0026226043701171875 ms
+Got new message: CALC_REQUEST_DELAY:413,402
+Delay calculation took: 0.021696090698242188 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,402
+Pathloss calculation requested for car_413-car_402: rays retreived from cache.
+Pathloss calculation took: 0.01811981201171875 ms
+Got new message: CALC_REQUEST_LOS:413,402
+LOS calculation took: 0.0021457672119140625 ms
+Got new message: CALC_REQUEST_DELAY:413,392
+Delay calculation took: 0.02002716064453125 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,392
+Pathloss calculation requested for car_413-car_392: rays retreived from cache.
+Pathloss calculation took: 0.0152587890625 ms
+Got new message: CALC_REQUEST_LOS:413,392
+LOS calculation took: 0.001430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:413,382
+Delay calculation took: 0.011205673217773438 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,382
+Pathloss calculation requested for car_413-car_382: rays retreived from cache.
+Pathloss calculation took: 0.011205673217773438 ms
+Got new message: CALC_REQUEST_LOS:413,382
+LOS calculation took: 0.001430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:413,372
+Delay calculation took: 0.01049041748046875 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,372
+Pathloss calculation requested for car_413-car_372: rays retreived from cache.
+Pathloss calculation took: 0.011920928955078125 ms
+Got new message: CALC_REQUEST_LOS:413,372
+LOS calculation took: 0.0011920928955078125 ms
+Got new message: CALC_REQUEST_DELAY:372,413
+Delay calculation took: 0.13375282287597656 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,413
+Pathloss calculation requested for car_372-car_413: rays retreived from cache.
+Pathloss calculation took: 0.041484832763671875 ms
+Got new message: CALC_REQUEST_LOS:372,413
+LOS calculation took: 0.0035762786865234375 ms
+Got new message: CALC_REQUEST_DELAY:372,412
+Delay calculation took: 0.028848648071289062 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,412
+Pathloss calculation requested for car_372-car_412: rays retreived from cache.
+Pathloss calculation took: 0.025987625122070312 ms
+Got new message: CALC_REQUEST_LOS:372,412
+LOS calculation took: 0.0011920928955078125 ms
+Got new message: CALC_REQUEST_DELAY:372,402
+Delay calculation took: 0.014066696166992188 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,402
+Pathloss calculation requested for car_372-car_402: rays retreived from cache.
+Pathloss calculation took: 0.015020370483398438 ms
+Got new message: CALC_REQUEST_LOS:372,402
+LOS calculation took: 0.0019073486328125 ms
+Got new message: CALC_REQUEST_DELAY:372,392
+Delay calculation took: 0.009775161743164062 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,392
+Pathloss calculation requested for car_372-car_392: rays retreived from cache.
+Pathloss calculation took: 0.01049041748046875 ms
+Got new message: CALC_REQUEST_LOS:372,392
+LOS calculation took: 0.001430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:372,382
+Delay calculation took: 0.01430511474609375 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,382
+Pathloss calculation requested for car_372-car_382: rays retreived from cache.
+Pathloss calculation took: 0.016689300537109375 ms
+Got new message: CALC_REQUEST_LOS:372,382
+LOS calculation took: 0.0011920928955078125 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033407,0.000000,0.001730,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033407,0.000000,0.001730,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033489,0.000000,0.001560,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033559,0.000000,0.001275,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:412,413
+Delay calculation took: 0.10418891906738281 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,413
+Pathloss calculation requested for car_412-car_413: rays retreived from cache.
+Pathloss calculation took: 0.07152557373046875 ms
+Got new message: CALC_REQUEST_LOS:412,413
+LOS calculation took: 0.007152557373046875 ms
+Got new message: CALC_REQUEST_DELAY:412,402
+Delay calculation took: 0.04792213439941406 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,402
+Pathloss calculation requested for car_412-car_402: rays retreived from cache.
+Pathloss calculation took: 0.024318695068359375 ms
+Got new message: CALC_REQUEST_LOS:412,402
+LOS calculation took: 0.009298324584960938 ms
+Got new message: CALC_REQUEST_DELAY:412,392
+Delay calculation took: 0.061511993408203125 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,392
+Pathloss calculation requested for car_412-car_392: rays retreived from cache.
+Pathloss calculation took: 0.0476837158203125 ms
+Got new message: CALC_REQUEST_LOS:412,392
+LOS calculation took: 0.00476837158203125 ms
+Got new message: CALC_REQUEST_DELAY:412,382
+Delay calculation took: 0.03981590270996094 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,382
+Pathloss calculation requested for car_412-car_382: rays retreived from cache.
+Pathloss calculation took: 0.03981590270996094 ms
+Got new message: CALC_REQUEST_LOS:412,382
+LOS calculation took: 0.0045299530029296875 ms
+Got new message: CALC_REQUEST_DELAY:412,372
+Delay calculation took: 0.04029273986816406 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,372
+Pathloss calculation requested for car_412-car_372: rays retreived from cache.
+Pathloss calculation took: 0.036716461181640625 ms
+Got new message: CALC_REQUEST_LOS:412,372
+LOS calculation took: 0.004291534423828125 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033489,0.000000,0.001560,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033489,0.000000,0.001559,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033559,0.000000,0.001275,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033614,0.000000,0.000987,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:372,413
+Delay calculation took: 0.09870529174804688 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,413
+Pathloss calculation requested for car_372-car_413: rays retreived from cache.
+Pathloss calculation took: 0.057697296142578125 ms
+Got new message: CALC_REQUEST_LOS:372,413
+LOS calculation took: 0.0057220458984375 ms
+Got new message: CALC_REQUEST_DELAY:372,412
+Delay calculation took: 0.047206878662109375 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,412
+Pathloss calculation requested for car_372-car_412: rays retreived from cache.
+Pathloss calculation took: 0.040531158447265625 ms
+Got new message: CALC_REQUEST_LOS:372,412
+LOS calculation took: 0.0050067901611328125 ms
+Got new message: CALC_REQUEST_DELAY:372,402
+Delay calculation took: 0.08058547973632812 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,402
+Pathloss calculation requested for car_372-car_402: rays retreived from cache.
+Pathloss calculation took: 0.02574920654296875 ms
+Got new message: CALC_REQUEST_LOS:372,402
+LOS calculation took: 0.0059604644775390625 ms
+Got new message: CALC_REQUEST_DELAY:372,392
+Delay calculation took: 0.12803077697753906 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,392
+Pathloss calculation requested for car_372-car_392: rays retreived from cache.
+Pathloss calculation took: 0.10585784912109375 ms
+Got new message: CALC_REQUEST_LOS:372,392
+LOS calculation took: 0.0069141387939453125 ms
+Got new message: CALC_REQUEST_DELAY:372,382
+Delay calculation took: 0.09632110595703125 ms
+Got new message: CALC_REQUEST_PATHGAIN:372,382
+Pathloss calculation requested for car_372-car_382: rays retreived from cache.
+Pathloss calculation took: 0.07009506225585938 ms
+Got new message: CALC_REQUEST_LOS:372,382
+LOS calculation took: 0.0035762786865234375 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033559,0.000000,0.001275,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033559,0.000000,0.001275,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033614,0.000000,0.000987,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033656,0.000000,0.000737,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:412,413
+Delay calculation took: 0.11897087097167969 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,413
+Pathloss calculation requested for car_412-car_413: rays retreived from cache.
+Pathloss calculation took: 0.03790855407714844 ms
+Got new message: CALC_REQUEST_LOS:412,413
+LOS calculation took: 0.00858306884765625 ms
+Got new message: CALC_REQUEST_DELAY:412,402
+Delay calculation took: 0.05125999450683594 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,402
+Pathloss calculation requested for car_412-car_402: rays retreived from cache.
+Pathloss calculation took: 0.03933906555175781 ms
+Got new message: CALC_REQUEST_LOS:412,402
+LOS calculation took: 0.003337860107421875 ms
+Got new message: CALC_REQUEST_DELAY:412,392
+Delay calculation took: 0.035762786865234375 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,392
+Pathloss calculation requested for car_412-car_392: rays retreived from cache.
+Pathloss calculation took: 0.017881393432617188 ms
+Got new message: CALC_REQUEST_LOS:412,392
+LOS calculation took: 0.001430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:412,382
+Delay calculation took: 0.012159347534179688 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,382
+Pathloss calculation requested for car_412-car_382: rays retreived from cache.
+Pathloss calculation took: 0.013113021850585938 ms
+Got new message: CALC_REQUEST_LOS:412,382
+LOS calculation took: 0.0016689300537109375 ms
+Got new message: CALC_REQUEST_DELAY:412,372
+Delay calculation took: 0.013589859008789062 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,372
+Pathloss calculation requested for car_412-car_372: rays retreived from cache.
+Pathloss calculation took: 0.014066696166992188 ms
+Got new message: CALC_REQUEST_LOS:412,372
+LOS calculation took: 0.0011920928955078125 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033614,0.000000,0.000987,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033614,0.000000,0.000987,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033656,0.000000,0.000736,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033686,0.000000,0.000535,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:382,413
+Delay calculation took: 0.2503395080566406 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,413
+Pathloss calculation requested for car_382-car_413: rays retreived from cache.
+Pathloss calculation took: 0.1399517059326172 ms
+Got new message: CALC_REQUEST_LOS:382,413
+LOS calculation took: 0.010251998901367188 ms
+Got new message: CALC_REQUEST_DELAY:382,412
+Delay calculation took: 0.10323524475097656 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,412
+Pathloss calculation requested for car_382-car_412: rays retreived from cache.
+Pathloss calculation took: 0.07915496826171875 ms
+Got new message: CALC_REQUEST_LOS:382,412
+LOS calculation took: 0.008106231689453125 ms
+Got new message: CALC_REQUEST_DELAY:382,402
+Delay calculation took: 0.08225440979003906 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,402
+Pathloss calculation requested for car_382-car_402: rays retreived from cache.
+Pathloss calculation took: 0.07104873657226562 ms
+Got new message: CALC_REQUEST_LOS:382,402
+LOS calculation took: 0.0069141387939453125 ms
+Got new message: CALC_REQUEST_DELAY:382,392
+Delay calculation took: 0.06437301635742188 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,392
+Pathloss calculation requested for car_382-car_392: rays retreived from cache.
+Pathloss calculation took: 0.048160552978515625 ms
+Got new message: CALC_REQUEST_LOS:382,392
+LOS calculation took: 0.005245208740234375 ms
+Got new message: CALC_REQUEST_DELAY:382,372
+Delay calculation took: 0.07009506225585938 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,372
+Pathloss calculation requested for car_382-car_372: rays retreived from cache.
+Pathloss calculation took: 0.05340576171875 ms
+Got new message: CALC_REQUEST_LOS:382,372
+LOS calculation took: 0.006198883056640625 ms
+Got new message: CALC_REQUEST_DELAY:402,413
+Delay calculation took: 0.10466575622558594 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,413
+Pathloss calculation requested for car_402-car_413: rays retreived from cache.
+Pathloss calculation took: 0.06318092346191406 ms
+Got new message: CALC_REQUEST_LOS:402,413
+LOS calculation took: 0.0050067901611328125 ms
+Got new message: CALC_REQUEST_DELAY:402,412
+Delay calculation took: 0.06818771362304688 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,412
+Pathloss calculation requested for car_402-car_412: rays retreived from cache.
+Pathloss calculation took: 0.054836273193359375 ms
+Got new message: CALC_REQUEST_LOS:402,412
+LOS calculation took: 0.0045299530029296875 ms
+Got new message: CALC_REQUEST_DELAY:402,392
+Delay calculation took: 0.051021575927734375 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,392
+Pathloss calculation requested for car_402-car_392: rays retreived from cache.
+Pathloss calculation took: 0.041484832763671875 ms
+Got new message: CALC_REQUEST_LOS:402,392
+LOS calculation took: 0.0040531158447265625 ms
+Got new message: CALC_REQUEST_DELAY:402,382
+Delay calculation took: 0.040531158447265625 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,382
+Pathloss calculation requested for car_402-car_382: rays retreived from cache.
+Pathloss calculation took: 0.03719329833984375 ms
+Got new message: CALC_REQUEST_LOS:402,382
+LOS calculation took: 0.003814697265625 ms
+Got new message: CALC_REQUEST_DELAY:402,372
+Delay calculation took: 0.04649162292480469 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,372
+Pathloss calculation requested for car_402-car_372: rays retreived from cache.
+Pathloss calculation took: 0.03886222839355469 ms
+Got new message: CALC_REQUEST_LOS:402,372
+LOS calculation took: 0.0035762786865234375 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033656,0.000000,0.000735,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033656,0.000000,0.000736,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033686,0.000000,0.000535,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033708,0.000000,0.000382,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:402,413
+Delay calculation took: 0.08726119995117188 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,413
+Pathloss calculation requested for car_402-car_413: rays retreived from cache.
+Pathloss calculation took: 0.039577484130859375 ms
+Got new message: CALC_REQUEST_LOS:402,413
+LOS calculation took: 0.01049041748046875 ms
+Got new message: CALC_REQUEST_DELAY:402,412
+Delay calculation took: 0.06890296936035156 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,412
+Pathloss calculation requested for car_402-car_412: rays retreived from cache.
+Pathloss calculation took: 0.05364418029785156 ms
+Got new message: CALC_REQUEST_LOS:402,412
+LOS calculation took: 0.0045299530029296875 ms
+Got new message: CALC_REQUEST_DELAY:402,392
+Delay calculation took: 0.035762786865234375 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,392
+Pathloss calculation requested for car_402-car_392: rays retreived from cache.
+Pathloss calculation took: 0.03647804260253906 ms
+Got new message: CALC_REQUEST_LOS:402,392
+LOS calculation took: 0.003814697265625 ms
+Got new message: CALC_REQUEST_DELAY:402,382
+Delay calculation took: 0.03314018249511719 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,382
+Pathloss calculation requested for car_402-car_382: rays retreived from cache.
+Pathloss calculation took: 0.033855438232421875 ms
+Got new message: CALC_REQUEST_LOS:402,382
+LOS calculation took: 0.0035762786865234375 ms
+Got new message: CALC_REQUEST_DELAY:402,372
+Delay calculation took: 0.030755996704101562 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,372
+Pathloss calculation requested for car_402-car_372: rays retreived from cache.
+Pathloss calculation took: 0.03409385681152344 ms
+Got new message: CALC_REQUEST_LOS:402,372
+LOS calculation took: 0.003337860107421875 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033686,0.000000,0.000535,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033686,0.000000,0.000535,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033708,0.000000,0.000382,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033715,0.000000,0.000118,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033708,0.000000,0.000382,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033708,0.000000,0.000382,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033715,0.000000,0.000118,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033722,0.000000,0.000158,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:412,413
+Delay calculation took: 0.10251998901367188 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,413
+Pathloss calculation requested for car_412-car_413: rays retreived from cache.
+Pathloss calculation took: 0.040531158447265625 ms
+Got new message: CALC_REQUEST_LOS:412,413
+LOS calculation took: 0.0026226043701171875 ms
+Got new message: CALC_REQUEST_DELAY:412,402
+Delay calculation took: 0.016689300537109375 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,402
+Pathloss calculation requested for car_412-car_402: rays retreived from cache.
+Pathloss calculation took: 0.014543533325195312 ms
+Got new message: CALC_REQUEST_LOS:412,402
+LOS calculation took: 0.001430511474609375 ms
+Got new message: CALC_REQUEST_DELAY:412,392
+Delay calculation took: 0.011682510375976562 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,392
+Pathloss calculation requested for car_412-car_392: rays retreived from cache.
+Pathloss calculation took: 0.010967254638671875 ms
+Got new message: CALC_REQUEST_LOS:412,392
+LOS calculation took: 0.0011920928955078125 ms
+Got new message: CALC_REQUEST_DELAY:412,382
+Delay calculation took: 0.06604194641113281 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,382
+Pathloss calculation requested for car_412-car_382: rays retreived from cache.
+Pathloss calculation took: 0.06175041198730469 ms
+Got new message: CALC_REQUEST_LOS:412,382
+LOS calculation took: 0.006198883056640625 ms
+Got new message: CALC_REQUEST_DELAY:412,372
+Delay calculation took: 0.05173683166503906 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,372
+Pathloss calculation requested for car_412-car_372: rays retreived from cache.
+Pathloss calculation took: 0.0476837158203125 ms
+Got new message: CALC_REQUEST_LOS:412,372
+LOS calculation took: 0.005245208740234375 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033715,0.000000,0.000118,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033715,0.000000,0.000118,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033722,0.000000,0.000158,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033730,0.000000,0.000151,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:392,413
+Delay calculation took: 0.2346038818359375 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,413
+Pathloss calculation requested for car_392-car_413: rays retreived from cache.
+Pathloss calculation took: 0.06818771362304688 ms
+Got new message: CALC_REQUEST_LOS:392,413
+LOS calculation took: 0.0030994415283203125 ms
+Got new message: CALC_REQUEST_DELAY:392,412
+Delay calculation took: 0.02288818359375 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,412
+Pathloss calculation requested for car_392-car_412: rays retreived from cache.
+Pathloss calculation took: 0.095367431640625 ms
+Got new message: CALC_REQUEST_LOS:392,412
+LOS calculation took: 0.0059604644775390625 ms
+Got new message: CALC_REQUEST_DELAY:392,402
+Delay calculation took: 0.058650970458984375 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,402
+Pathloss calculation requested for car_392-car_402: rays retreived from cache.
+Pathloss calculation took: 0.053882598876953125 ms
+Got new message: CALC_REQUEST_LOS:392,402
+LOS calculation took: 0.0057220458984375 ms
+Got new message: CALC_REQUEST_DELAY:392,382
+Delay calculation took: 0.0457763671875 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,382
+Pathloss calculation requested for car_392-car_382: rays retreived from cache.
+Pathloss calculation took: 0.0438690185546875 ms
+Got new message: CALC_REQUEST_LOS:392,382
+LOS calculation took: 0.0040531158447265625 ms
+Got new message: CALC_REQUEST_DELAY:392,372
+Delay calculation took: 0.035762786865234375 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,372
+Pathloss calculation requested for car_392-car_372: rays retreived from cache.
+Pathloss calculation took: 0.03814697265625 ms
+Got new message: CALC_REQUEST_LOS:392,372
+LOS calculation took: 0.003814697265625 ms
+Got new message: CALC_REQUEST_DELAY:382,413
+Delay calculation took: 0.058650970458984375 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,413
+Pathloss calculation requested for car_382-car_413: rays retreived from cache.
+Pathloss calculation took: 0.04553794860839844 ms
+Got new message: CALC_REQUEST_LOS:382,413
+LOS calculation took: 0.0050067901611328125 ms
+Got new message: CALC_REQUEST_DELAY:382,412
+Delay calculation took: 0.040531158447265625 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,412
+Pathloss calculation requested for car_382-car_412: rays retreived from cache.
+Pathloss calculation took: 0.03743171691894531 ms
+Got new message: CALC_REQUEST_LOS:382,412
+LOS calculation took: 0.0035762786865234375 ms
+Got new message: CALC_REQUEST_DELAY:382,402
+Delay calculation took: 0.03218650817871094 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,402
+Pathloss calculation requested for car_382-car_402: rays retreived from cache.
+Pathloss calculation took: 0.03528594970703125 ms
+Got new message: CALC_REQUEST_LOS:382,402
+LOS calculation took: 0.003337860107421875 ms
+Got new message: CALC_REQUEST_DELAY:382,392
+Delay calculation took: 0.034809112548828125 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,392
+Pathloss calculation requested for car_382-car_392: rays retreived from cache.
+Pathloss calculation took: 0.034332275390625 ms
+Got new message: CALC_REQUEST_LOS:382,392
+LOS calculation took: 0.0040531158447265625 ms
+Got new message: CALC_REQUEST_DELAY:382,372
+Delay calculation took: 0.05650520324707031 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,372
+Pathloss calculation requested for car_382-car_372: rays retreived from cache.
+Pathloss calculation took: 0.04291534423828125 ms
+Got new message: CALC_REQUEST_LOS:382,372
+LOS calculation took: 0.004291534423828125 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033722,0.000000,0.000158,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033722,0.000000,0.000158,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033730,0.000000,0.000151,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033737,0.000000,0.000128,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033730,0.000000,0.000151,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033730,0.000000,0.000151,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033737,0.000000,0.000127,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033743,0.000000,0.000101,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:413,412
+Delay calculation took: 0.12135505676269531 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,412
+Pathloss calculation requested for car_413-car_412: rays retreived from cache.
+Pathloss calculation took: 0.0591278076171875 ms
+Got new message: CALC_REQUEST_LOS:413,412
+LOS calculation took: 0.005245208740234375 ms
+Got new message: CALC_REQUEST_DELAY:413,402
+Delay calculation took: 0.044345855712890625 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,402
+Pathloss calculation requested for car_413-car_402: rays retreived from cache.
+Pathloss calculation took: 0.04220008850097656 ms
+Got new message: CALC_REQUEST_LOS:413,402
+LOS calculation took: 0.003814697265625 ms
+Got new message: CALC_REQUEST_DELAY:413,392
+Delay calculation took: 0.035762786865234375 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,392
+Pathloss calculation requested for car_413-car_392: rays retreived from cache.
+Pathloss calculation took: 0.0362396240234375 ms
+Got new message: CALC_REQUEST_LOS:413,392
+LOS calculation took: 0.003814697265625 ms
+Got new message: CALC_REQUEST_DELAY:413,382
+Delay calculation took: 0.036716461181640625 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,382
+Pathloss calculation requested for car_413-car_382: rays retreived from cache.
+Pathloss calculation took: 0.03409385681152344 ms
+Got new message: CALC_REQUEST_LOS:413,382
+LOS calculation took: 0.0035762786865234375 ms
+Got new message: CALC_REQUEST_DELAY:413,372
+Delay calculation took: 0.03170967102050781 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,372
+Pathloss calculation requested for car_413-car_372: rays retreived from cache.
+Pathloss calculation took: 0.03314018249511719 ms
+Got new message: CALC_REQUEST_LOS:413,372
+LOS calculation took: 0.003337860107421875 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033737,0.000000,0.000127,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033737,0.000000,0.000127,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033742,0.000000,0.000102,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033747,0.000000,0.000076,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:413,412
+Delay calculation took: 0.10061264038085938 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,412
+Pathloss calculation requested for car_413-car_412: rays retreived from cache.
+Pathloss calculation took: 0.06437301635742188 ms
+Got new message: CALC_REQUEST_LOS:413,412
+LOS calculation took: 0.003337860107421875 ms
+Got new message: CALC_REQUEST_DELAY:413,402
+Delay calculation took: 0.029802322387695312 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,402
+Pathloss calculation requested for car_413-car_402: rays retreived from cache.
+Pathloss calculation took: 0.016450881958007812 ms
+Got new message: CALC_REQUEST_LOS:413,402
+LOS calculation took: 0.0011920928955078125 ms
+Got new message: CALC_REQUEST_DELAY:413,392
+Delay calculation took: 0.01239776611328125 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,392
+Pathloss calculation requested for car_413-car_392: rays retreived from cache.
+Pathloss calculation took: 0.06985664367675781 ms
+Got new message: CALC_REQUEST_LOS:413,392
+LOS calculation took: 0.0057220458984375 ms
+Got new message: CALC_REQUEST_DELAY:413,382
+Delay calculation took: 0.04935264587402344 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,382
+Pathloss calculation requested for car_413-car_382: rays retreived from cache.
+Pathloss calculation took: 0.045299530029296875 ms
+Got new message: CALC_REQUEST_LOS:413,382
+LOS calculation took: 0.004291534423828125 ms
+Got new message: CALC_REQUEST_DELAY:413,372
+Delay calculation took: 0.03886222839355469 ms
+Got new message: CALC_REQUEST_PATHGAIN:413,372
+Pathloss calculation requested for car_413-car_372: rays retreived from cache.
+Pathloss calculation took: 0.03910064697265625 ms
+Got new message: CALC_REQUEST_LOS:413,372
+LOS calculation took: 0.003814697265625 ms
+Got new message: CALC_REQUEST_DELAY:412,413
+Delay calculation took: 0.23102760314941406 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,413
+Pathloss calculation requested for car_412-car_413: rays retreived from cache.
+Pathloss calculation took: 0.10943412780761719 ms
+Got new message: CALC_REQUEST_LOS:412,413
+LOS calculation took: 0.010013580322265625 ms
+Got new message: CALC_REQUEST_DELAY:412,402
+Delay calculation took: 0.09775161743164062 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,402
+Pathloss calculation requested for car_412-car_402: rays retreived from cache.
+Pathloss calculation took: 0.08845329284667969 ms
+Got new message: CALC_REQUEST_LOS:412,402
+LOS calculation took: 0.010967254638671875 ms
+Got new message: CALC_REQUEST_DELAY:412,392
+Delay calculation took: 0.07033348083496094 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,392
+Pathloss calculation requested for car_412-car_392: rays retreived from cache.
+Pathloss calculation took: 0.07414817810058594 ms
+Got new message: CALC_REQUEST_LOS:412,392
+LOS calculation took: 0.0059604644775390625 ms
+Got new message: CALC_REQUEST_DELAY:412,382
+Delay calculation took: 0.05459785461425781 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,382
+Pathloss calculation requested for car_412-car_382: rays retreived from cache.
+Pathloss calculation took: 0.04839897155761719 ms
+Got new message: CALC_REQUEST_LOS:412,382
+LOS calculation took: 0.00476837158203125 ms
+Got new message: CALC_REQUEST_DELAY:412,372
+Delay calculation took: 0.05030632019042969 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,372
+Pathloss calculation requested for car_412-car_372: rays retreived from cache.
+Pathloss calculation took: 0.04482269287109375 ms
+Got new message: CALC_REQUEST_LOS:412,372
+LOS calculation took: 0.004291534423828125 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033742,0.000000,0.000102,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033742,0.000000,0.000102,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033747,0.000000,0.000076,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033750,0.000000,0.000055,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:402,413
+Delay calculation took: 0.11348724365234375 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,413
+Pathloss calculation requested for car_402-car_413: rays retreived from cache.
+Pathloss calculation took: 0.06914138793945312 ms
+Got new message: CALC_REQUEST_LOS:402,413
+LOS calculation took: 0.006198883056640625 ms
+Got new message: CALC_REQUEST_DELAY:402,412
+Delay calculation took: 0.051021575927734375 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,412
+Pathloss calculation requested for car_402-car_412: rays retreived from cache.
+Pathloss calculation took: 0.04482269287109375 ms
+Got new message: CALC_REQUEST_LOS:402,412
+LOS calculation took: 0.00476837158203125 ms
+Got new message: CALC_REQUEST_DELAY:402,392
+Delay calculation took: 0.04982948303222656 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,392
+Pathloss calculation requested for car_402-car_392: rays retreived from cache.
+Pathloss calculation took: 0.08225440979003906 ms
+Got new message: CALC_REQUEST_LOS:402,392
+LOS calculation took: 0.00762939453125 ms
+Got new message: CALC_REQUEST_DELAY:402,382
+Delay calculation took: 0.03695487976074219 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,382
+Pathloss calculation requested for car_402-car_382: rays retreived from cache.
+Pathloss calculation took: 0.025987625122070312 ms
+Got new message: CALC_REQUEST_LOS:402,382
+LOS calculation took: 0.00286102294921875 ms
+Got new message: CALC_REQUEST_DELAY:402,372
+Delay calculation took: 0.016450881958007812 ms
+Got new message: CALC_REQUEST_PATHGAIN:402,372
+Pathloss calculation requested for car_402-car_372: rays retreived from cache.
+Pathloss calculation took: 0.01621246337890625 ms
+Got new message: CALC_REQUEST_LOS:402,372
+LOS calculation took: 0.0016689300537109375 ms
+Got new message: CALC_REQUEST_DELAY:392,413
+Delay calculation took: 0.16617774963378906 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,413
+Pathloss calculation requested for car_392-car_413: rays retreived from cache.
+Pathloss calculation took: 0.10514259338378906 ms
+Got new message: CALC_REQUEST_LOS:392,413
+LOS calculation took: 0.0064373016357421875 ms
+Got new message: CALC_REQUEST_DELAY:392,412
+Delay calculation took: 0.047206878662109375 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,412
+Pathloss calculation requested for car_392-car_412: rays retreived from cache.
+Pathloss calculation took: 0.058650970458984375 ms
+Got new message: CALC_REQUEST_LOS:392,412
+LOS calculation took: 0.0045299530029296875 ms
+Got new message: CALC_REQUEST_DELAY:392,402
+Delay calculation took: 0.02956390380859375 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,402
+Pathloss calculation requested for car_392-car_402: rays retreived from cache.
+Pathloss calculation took: 0.02193450927734375 ms
+Got new message: CALC_REQUEST_LOS:392,402
+LOS calculation took: 0.00858306884765625 ms
+Got new message: CALC_REQUEST_DELAY:392,382
+Delay calculation took: 0.052928924560546875 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,382
+Pathloss calculation requested for car_392-car_382: rays retreived from cache.
+Pathloss calculation took: 0.0743865966796875 ms
+Got new message: CALC_REQUEST_LOS:392,382
+LOS calculation took: 0.007867813110351562 ms
+Got new message: CALC_REQUEST_DELAY:392,372
+Delay calculation took: 0.05936622619628906 ms
+Got new message: CALC_REQUEST_PATHGAIN:392,372
+Pathloss calculation requested for car_392-car_372: rays retreived from cache.
+Pathloss calculation took: 0.05173683166503906 ms
+Got new message: CALC_REQUEST_LOS:392,372
+LOS calculation took: 0.006198883056640625 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033747,0.000000,0.000076,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033747,0.000000,0.000076,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033750,0.000000,0.000056,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033752,0.000000,0.000040,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033750,0.000000,0.000056,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033750,0.000000,0.000056,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033752,0.000000,0.000040,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033753,0.000000,0.000007,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033752,0.000000,0.000041,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033752,0.000000,0.000040,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033753,0.000000,0.000007,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033753,0.000000,0.000013,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:412,413
+Delay calculation took: 0.1647472381591797 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,413
+Pathloss calculation requested for car_412-car_413: rays retreived from cache.
+Pathloss calculation took: 0.07390975952148438 ms
+Got new message: CALC_REQUEST_LOS:412,413
+LOS calculation took: 0.006198883056640625 ms
+Got new message: CALC_REQUEST_DELAY:412,402
+Delay calculation took: 0.048160552978515625 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,402
+Pathloss calculation requested for car_412-car_402: rays retreived from cache.
+Pathloss calculation took: 0.0286102294921875 ms
+Got new message: CALC_REQUEST_LOS:412,402
+LOS calculation took: 0.0026226043701171875 ms
+Got new message: CALC_REQUEST_DELAY:412,392
+Delay calculation took: 0.022649765014648438 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,392
+Pathloss calculation requested for car_412-car_392: rays retreived from cache.
+Pathloss calculation took: 0.047206878662109375 ms
+Got new message: CALC_REQUEST_LOS:412,392
+LOS calculation took: 0.0050067901611328125 ms
+Got new message: CALC_REQUEST_DELAY:412,382
+Delay calculation took: 0.0438690185546875 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,382
+Pathloss calculation requested for car_412-car_382: rays retreived from cache.
+Pathloss calculation took: 0.019550323486328125 ms
+Got new message: CALC_REQUEST_LOS:412,382
+LOS calculation took: 0.002384185791015625 ms
+Got new message: CALC_REQUEST_DELAY:412,372
+Delay calculation took: 0.014543533325195312 ms
+Got new message: CALC_REQUEST_PATHGAIN:412,372
+Pathloss calculation requested for car_412-car_372: rays retreived from cache.
+Pathloss calculation took: 0.013113021850585938 ms
+Got new message: CALC_REQUEST_LOS:412,372
+LOS calculation took: 0.0011920928955078125 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033753,0.000000,0.000007,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033753,0.000000,0.000007,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033753,0.000000,0.000013,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033755,0.000000,0.000015,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: CALC_REQUEST_DELAY:382,413
+Delay calculation took: 0.09965896606445312 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,413
+Pathloss calculation requested for car_382-car_413: rays retreived from cache.
+Pathloss calculation took: 0.059604644775390625 ms
+Got new message: CALC_REQUEST_LOS:382,413
+LOS calculation took: 0.0054836273193359375 ms
+Got new message: CALC_REQUEST_DELAY:382,412
+Delay calculation took: 0.09322166442871094 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,412
+Pathloss calculation requested for car_382-car_412: rays retreived from cache.
+Pathloss calculation took: 0.04267692565917969 ms
+Got new message: CALC_REQUEST_LOS:382,412
+LOS calculation took: 0.0040531158447265625 ms
+Got new message: CALC_REQUEST_DELAY:382,402
+Delay calculation took: 0.052928924560546875 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,402
+Pathloss calculation requested for car_382-car_402: rays retreived from cache.
+Pathloss calculation took: 0.030755996704101562 ms
+Got new message: CALC_REQUEST_LOS:382,402
+LOS calculation took: 0.0045299530029296875 ms
+Got new message: CALC_REQUEST_DELAY:382,392
+Delay calculation took: 0.02002716064453125 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,392
+Pathloss calculation requested for car_382-car_392: rays retreived from cache.
+Pathloss calculation took: 0.01621246337890625 ms
+Got new message: CALC_REQUEST_LOS:382,392
+LOS calculation took: 0.0016689300537109375 ms
+Got new message: CALC_REQUEST_DELAY:382,372
+Delay calculation took: 0.018596649169921875 ms
+Got new message: CALC_REQUEST_PATHGAIN:382,372
+Pathloss calculation requested for car_382-car_372: rays retreived from cache.
+Pathloss calculation took: 0.014066696166992188 ms
+Got new message: CALC_REQUEST_LOS:382,372
+LOS calculation took: 0.0019073486328125 ms
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033753,0.000000,0.000013,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033753,0.000000,0.000013,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033755,0.000000,0.000015,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033755,0.000000,0.000013,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033755,0.000000,0.000014,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033755,0.000000,0.000014,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033755,0.000000,0.000013,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033756,0.000000,0.000010,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033755,0.000000,0.000013,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033755,0.000000,0.000013,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033756,0.000000,0.000010,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033756,0.000000,0.000008,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:413,121.534401,143.509995,0.033756,0.000000,0.000010,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=413,slot=1,updated=False,pos=(121.534,-143.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:412,131.031998,139.509995,0.033756,0.000000,0.000010,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=412,slot=2,updated=False,pos=(131.032,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:402,91.719391,146.509995,0.033756,0.000000,0.000007,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=402,slot=3,updated=False,pos=(91.719,-146.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:392,101.719391,139.509995,0.033756,0.000000,0.000006,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=392,slot=4,updated=False,pos=(101.719,-139.510,0.034),yaw_deg=-0.000
+Got new message: LOC_UPDATE:382,111.719391,143.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=382,slot=5,updated=False,pos=(111.719,-143.510,0.033),yaw_deg=-0.000
+Got new message: LOC_UPDATE:372,121.719391,139.509995,0.033073,0.000000,0.000000,0.000000,0.000000
+TOWN06_DYNAMIC_LOC,actor=372,slot=6,updated=False,pos=(121.719,-139.510,0.033),yaw_deg=-0.000

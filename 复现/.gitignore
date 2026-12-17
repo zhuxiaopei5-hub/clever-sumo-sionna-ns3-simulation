@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.xauth
+.venv*/
+**/.cwd/
+local-*/
+ivb-code-export/ns-3-dev/build/
+ivb-code-export/ns-3-dev/cmake-cache/

@@ -1,0 +1,25 @@
+加载含单辆代理车的 Town06 场景……
+场景加载完成：4.14 秒；对象数：2
+场景对象名： ['town06_static', 'car_blocker']
+车辆位于链路上：有效直射路径数=0
+沿车道侧向移动代理车 8.0 m：平面位移=(7.234, -3.415)
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("pdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval_attribute_3()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+车辆移出链路后：有效直射路径数=1
+结果文件： /workspace/results/town06-car-blocker-motion-result.json
+TOWN06_CAR_BLOCKER_MOTION_OK
+jit_registry_shutdown(): leaking 6 instances of type "mitsuba::BSDF".
+jit_registry_shutdown(): leaking 2 instances of type "mitsuba::Shape".
+jit_malloc_shutdown(): leaked
+ - host-async memory: 896 MiB in 14 allocations

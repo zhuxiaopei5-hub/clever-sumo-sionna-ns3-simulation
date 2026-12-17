@@ -1,0 +1,70 @@
+{
+  "scene": "/workspace/town06-sionna/rf-merged/scene.xml",
+  "scope": "Static geometry, uniform concrete, direct paths only; reflections and refraction disabled",
+  "searched_pair_count": 3062,
+  "blocked_pair_count": 1447,
+  "blocked_source_carla_waypoint": {
+    "road_id": 0,
+    "lane_id": -3,
+    "s": 2.220446049250313e-15,
+    "is_junction": false,
+    "lane_width": 3.5,
+    "x": 11.249459266662598,
+    "y": 162.3126220703125,
+    "z": 0.0,
+    "yaw_degrees": -90.52745056152344
+  },
+  "blocked_target_carla_waypoint": {
+    "road_id": 35,
+    "lane_id": -5,
+    "s": 20.0,
+    "is_junction": false,
+    "lane_width": 3.5,
+    "x": 41.6982421875,
+    "y": 143.10032653808594,
+    "z": 0.0,
+    "yaw_degrees": 0.23475660383701324
+  },
+  "intersection_position": [
+    22.38797571098282,
+    -155.28454248252712,
+    1.5
+  ],
+  "intersection_triangle_id": 10192678,
+  "cases": [
+    {
+      "case": "LOS_CONTROL",
+      "tx_position": [
+        518.2708129882812,
+        -73.84598541259766,
+        1.5
+      ],
+      "rx_position": [
+        514.0020141601562,
+        -82.88907623291016,
+        1.5
+      ],
+      "expected_los_count": 1,
+      "actual_los_count": 1,
+      "delay_ns": [
+        33.35643228297158
+      ]
+    },
+    {
+      "case": "BLOCKED",
+      "tx_position": [
+        11.249459266662598,
+        -162.3126220703125,
+        1.5
+      ],
+      "rx_position": [
+        41.6982421875,
+        -143.10032653808594,
+        1.5
+      ],
+      "expected_los_count": 0,
+      "actual_los_count": 0,
+      "delay_ns": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "two-vehicles": {
+    "physical_transmissions": 237,
+    "untracked_transmissions": 0,
+    "candidate_rows_by_direction": {
+      "DSRC-to-NR": 65,
+      "NR-to-DSRC": 172
+    },
+    "duplicate_injections": 0,
+    "receiver_population_from_inputs": true,
+    "max_copies_per_transmission_receiver": 1
+  },
+  "four-vehicles": {
+    "physical_transmissions": 749,
+    "untracked_transmissions": 0,
+    "candidate_rows_by_direction": {
+      "DSRC-to-NR": 454,
+      "NR-to-DSRC": 1044
+    },
+    "duplicate_injections": 0,
+    "receiver_population_from_inputs": true,
+    "max_copies_per_transmission_receiver": 1
+  }
+}

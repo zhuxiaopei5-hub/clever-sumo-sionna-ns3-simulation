@@ -1,0 +1,89 @@
+{
+  "rule": "at least 2 observed NLOSv episodes and at least 10% NLOSv queries",
+  "intervals": 33,
+  "links_with_nlosv": 11,
+  "frequent_links": [
+    {
+      "tx": "veh1",
+      "rx": "veh3",
+      "queries": 2804,
+      "nlosv_queries": 350,
+      "nlosv_query_fraction": 0.12482168330955777,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh1",
+      "rx": "veh5",
+      "queries": 2849,
+      "nlosv_queries": 350,
+      "nlosv_query_fraction": 0.12285012285012285,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh3",
+      "rx": "veh1",
+      "queries": 2661,
+      "nlosv_queries": 337,
+      "nlosv_query_fraction": 0.12664411875234874,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh3",
+      "rx": "veh4",
+      "queries": 2375,
+      "nlosv_queries": 337,
+      "nlosv_query_fraction": 0.14189473684210527,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh4",
+      "rx": "veh3",
+      "queries": 397,
+      "nlosv_queries": 49,
+      "nlosv_query_fraction": 0.12342569269521411,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh4",
+      "rx": "veh5",
+      "queries": 397,
+      "nlosv_queries": 49,
+      "nlosv_query_fraction": 0.12342569269521411,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh5",
+      "rx": "veh1",
+      "queries": 2822,
+      "nlosv_queries": 339,
+      "nlosv_query_fraction": 0.12012756909992912,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh5",
+      "rx": "veh4",
+      "queries": 2527,
+      "nlosv_queries": 339,
+      "nlosv_query_fraction": 0.13415116739216462,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh6",
+      "rx": "veh1",
+      "queries": 394,
+      "nlosv_queries": 49,
+      "nlosv_query_fraction": 0.12436548223350254,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    }
+  ],
+  "note": "Query-weighted fractions, not time-weighted durations. Transition times are bounded by neighboring queries."
+}

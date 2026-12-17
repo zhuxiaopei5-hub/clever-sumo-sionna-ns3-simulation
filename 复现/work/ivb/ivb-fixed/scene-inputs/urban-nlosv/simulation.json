@@ -1,0 +1,15 @@
+{
+  "position_threshold_m": 3.0,
+  "truck_ids": [
+    2,
+    8,
+    14,
+    20
+  ],
+  "vehicles": 20,
+  "NR": 10,
+  "DSRC": 10,
+  "static_material": "concrete",
+  "vehicle_material": "metal",
+  "source": "repository Circle scenario; this is not the unpublished exact paper map"
+}

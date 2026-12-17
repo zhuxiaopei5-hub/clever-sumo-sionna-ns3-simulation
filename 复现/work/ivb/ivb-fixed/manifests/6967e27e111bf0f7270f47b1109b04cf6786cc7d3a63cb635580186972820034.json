@@ -1,0 +1,37 @@
+[
+  {
+    "path": "src/wifi/model/yans-wifi-channel.cc",
+    "before_sha256": "1e8c0d620db8a0d9cd26fbe715f337875037aafcb9f4712135d8fda5d58d998e",
+    "after_sha256": "92116ab74b4dc38df52459dbb59675828aa13cc50e7b025776c0980adcc06ccc"
+  },
+  {
+    "path": "src/spectrum/model/multi-model-spectrum-channel.cc",
+    "before_sha256": "f571ac5815e2872878d0b634e000153cf33b9d7ca9e33599aa149b16f6e8a75e",
+    "after_sha256": "b280898c0634e6d162b27a7edbf10d155960285aef82f70ebb97bf52bc21d74d"
+  },
+  {
+    "path": "src/automotive/model/TxTracker/txTracker.cc",
+    "before_sha256": "1f454c03a4ca91b49e044a90cbc2e48ce614f554957a303b5530a3b3eb080ee4",
+    "after_sha256": "eee64f1db698292343c7fab9c35f46a3f093d666f42aae61d038677075a18496"
+  },
+  {
+    "path": "src/automotive/model/Facilities/caBasicService.cc",
+    "before_sha256": "cc898ecba83bfa970d3f4287823c908a0d1e71c0068d74bc62896d0a019f4daf",
+    "after_sha256": "2496a3b51bacdd94f11ede2a1c02c71530251bae56df34290590e7ca2f2bca60"
+  },
+  {
+    "path": "src/automotive/model/Facilities/cpBasicService.cc",
+    "before_sha256": "4954027b0cfe3f58a04b89daac09793917f37483a3db7f4d076cb0c6903b67fa",
+    "after_sha256": "f76a057e080d7b17ad54f3357075a0a29db1438da0c718445711b6744f1e1f91"
+  },
+  {
+    "path": "src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc",
+    "before_sha256": "e04c667bf5f79c6fe28db7fe8a0d3ccb0d81d81b50dd34dc540e3ba5f0c6850d",
+    "after_sha256": "b7170c1220ac1b58d5a137266ad3968b906f3e9c1fb3b6f54d9d69ea2b4d904a"
+  },
+  {
+    "path": "src/automotive/model/TxTracker/ivb-diagnostics.h",
+    "before_sha256": "212ce530a8058c6863d5a93af81b82fef9d8a9270698efa592d96dea62a2c57c",
+    "after_sha256": "2f3fd0a87f4ddb919eead96011ae2cca05e084628f2f3b0545d5d6bba6c3c53e"
+  }
+]

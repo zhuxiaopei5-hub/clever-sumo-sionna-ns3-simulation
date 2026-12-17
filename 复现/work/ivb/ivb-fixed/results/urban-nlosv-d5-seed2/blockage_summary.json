@@ -1,0 +1,575 @@
+{
+  "rule": "at least 2 observed NLOSv episodes and at least 10% NLOSv queries",
+  "intervals": 722,
+  "links_with_nlosv": 255,
+  "frequent_links": [
+    {
+      "tx": "veh1",
+      "rx": "veh14",
+      "queries": 1648,
+      "nlosv_queries": 207,
+      "nlosv_query_fraction": 0.12560679611650485,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh1",
+      "rx": "veh17",
+      "queries": 1626,
+      "nlosv_queries": 198,
+      "nlosv_query_fraction": 0.12177121771217712,
+      "nlosv_episodes": 6,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh1",
+      "rx": "veh18",
+      "queries": 1516,
+      "nlosv_queries": 204,
+      "nlosv_query_fraction": 0.1345646437994723,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh1",
+      "rx": "veh5",
+      "queries": 2067,
+      "nlosv_queries": 263,
+      "nlosv_query_fraction": 0.12723754233188195,
+      "nlosv_episodes": 2,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh11",
+      "rx": "veh17",
+      "queries": 1886,
+      "nlosv_queries": 307,
+      "nlosv_query_fraction": 0.1627783669141039,
+      "nlosv_episodes": 7,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh11",
+      "rx": "veh6",
+      "queries": 1768,
+      "nlosv_queries": 223,
+      "nlosv_query_fraction": 0.126131221719457,
+      "nlosv_episodes": 7,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh12",
+      "rx": "veh13",
+      "queries": 454,
+      "nlosv_queries": 53,
+      "nlosv_query_fraction": 0.11674008810572688,
+      "nlosv_episodes": 4,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh12",
+      "rx": "veh19",
+      "queries": 408,
+      "nlosv_queries": 120,
+      "nlosv_query_fraction": 0.29411764705882354,
+      "nlosv_episodes": 6,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh12",
+      "rx": "veh4",
+      "queries": 594,
+      "nlosv_queries": 62,
+      "nlosv_query_fraction": 0.10437710437710437,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh13",
+      "rx": "veh12",
+      "queries": 2228,
+      "nlosv_queries": 258,
+      "nlosv_query_fraction": 0.11579892280071813,
+      "nlosv_episodes": 4,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh13",
+      "rx": "veh17",
+      "queries": 2398,
+      "nlosv_queries": 885,
+      "nlosv_query_fraction": 0.36905754795663054,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh13",
+      "rx": "veh18",
+      "queries": 2092,
+      "nlosv_queries": 312,
+      "nlosv_query_fraction": 0.1491395793499044,
+      "nlosv_episodes": 7,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh13",
+      "rx": "veh2",
+      "queries": 2296,
+      "nlosv_queries": 298,
+      "nlosv_query_fraction": 0.1297909407665505,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh13",
+      "rx": "veh4",
+      "queries": 2296,
+      "nlosv_queries": 250,
+      "nlosv_query_fraction": 0.10888501742160278,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh13",
+      "rx": "veh7",
+      "queries": 2571,
+      "nlosv_queries": 494,
+      "nlosv_query_fraction": 0.19214313496693894,
+      "nlosv_episodes": 8,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh14",
+      "rx": "veh1",
+      "queries": 371,
+      "nlosv_queries": 50,
+      "nlosv_query_fraction": 0.1347708894878706,
+      "nlosv_episodes": 2,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh14",
+      "rx": "veh3",
+      "queries": 371,
+      "nlosv_queries": 53,
+      "nlosv_query_fraction": 0.14285714285714285,
+      "nlosv_episodes": 2,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh15",
+      "rx": "veh17",
+      "queries": 1612,
+      "nlosv_queries": 174,
+      "nlosv_query_fraction": 0.10794044665012408,
+      "nlosv_episodes": 5,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh16",
+      "rx": "veh17",
+      "queries": 529,
+      "nlosv_queries": 184,
+      "nlosv_query_fraction": 0.34782608695652173,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh16",
+      "rx": "veh18",
+      "queries": 764,
+      "nlosv_queries": 83,
+      "nlosv_query_fraction": 0.10863874345549739,
+      "nlosv_episodes": 8,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh16",
+      "rx": "veh2",
+      "queries": 764,
+      "nlosv_queries": 110,
+      "nlosv_query_fraction": 0.14397905759162305,
+      "nlosv_episodes": 4,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh17",
+      "rx": "veh1",
+      "queries": 2072,
+      "nlosv_queries": 299,
+      "nlosv_query_fraction": 0.1443050193050193,
+      "nlosv_episodes": 6,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh17",
+      "rx": "veh11",
+      "queries": 2212,
+      "nlosv_queries": 520,
+      "nlosv_query_fraction": 0.23508137432188064,
+      "nlosv_episodes": 7,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh17",
+      "rx": "veh13",
+      "queries": 2290,
+      "nlosv_queries": 825,
+      "nlosv_query_fraction": 0.36026200873362446,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh17",
+      "rx": "veh15",
+      "queries": 2154,
+      "nlosv_queries": 264,
+      "nlosv_query_fraction": 0.12256267409470752,
+      "nlosv_episodes": 5,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh17",
+      "rx": "veh16",
+      "queries": 1984,
+      "nlosv_queries": 681,
+      "nlosv_query_fraction": 0.3432459677419355,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh17",
+      "rx": "veh19",
+      "queries": 2065,
+      "nlosv_queries": 618,
+      "nlosv_query_fraction": 0.299273607748184,
+      "nlosv_episodes": 9,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh17",
+      "rx": "veh4",
+      "queries": 1984,
+      "nlosv_queries": 267,
+      "nlosv_query_fraction": 0.1345766129032258,
+      "nlosv_episodes": 6,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh17",
+      "rx": "veh7",
+      "queries": 2363,
+      "nlosv_queries": 663,
+      "nlosv_query_fraction": 0.2805755395683453,
+      "nlosv_episodes": 8,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh17",
+      "rx": "veh8",
+      "queries": 1984,
+      "nlosv_queries": 280,
+      "nlosv_query_fraction": 0.14112903225806453,
+      "nlosv_episodes": 6,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh18",
+      "rx": "veh1",
+      "queries": 406,
+      "nlosv_queries": 51,
+      "nlosv_query_fraction": 0.12561576354679804,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh18",
+      "rx": "veh13",
+      "queries": 406,
+      "nlosv_queries": 71,
+      "nlosv_query_fraction": 0.1748768472906404,
+      "nlosv_episodes": 4,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh18",
+      "rx": "veh16",
+      "queries": 712,
+      "nlosv_queries": 78,
+      "nlosv_query_fraction": 0.10955056179775281,
+      "nlosv_episodes": 6,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh18",
+      "rx": "veh20",
+      "queries": 507,
+      "nlosv_queries": 88,
+      "nlosv_query_fraction": 0.17357001972386588,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh18",
+      "rx": "veh3",
+      "queries": 406,
+      "nlosv_queries": 65,
+      "nlosv_query_fraction": 0.16009852216748768,
+      "nlosv_episodes": 2,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh18",
+      "rx": "veh4",
+      "queries": 477,
+      "nlosv_queries": 187,
+      "nlosv_query_fraction": 0.3920335429769392,
+      "nlosv_episodes": 5,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh19",
+      "rx": "veh12",
+      "queries": 892,
+      "nlosv_queries": 232,
+      "nlosv_query_fraction": 0.2600896860986547,
+      "nlosv_episodes": 5,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh19",
+      "rx": "veh17",
+      "queries": 1143,
+      "nlosv_queries": 262,
+      "nlosv_query_fraction": 0.22922134733158356,
+      "nlosv_episodes": 7,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh19",
+      "rx": "veh6",
+      "queries": 892,
+      "nlosv_queries": 239,
+      "nlosv_query_fraction": 0.2679372197309417,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh2",
+      "rx": "veh13",
+      "queries": 591,
+      "nlosv_queries": 72,
+      "nlosv_query_fraction": 0.1218274111675127,
+      "nlosv_episodes": 4,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh2",
+      "rx": "veh16",
+      "queries": 782,
+      "nlosv_queries": 107,
+      "nlosv_query_fraction": 0.13682864450127877,
+      "nlosv_episodes": 4,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh20",
+      "rx": "veh18",
+      "queries": 392,
+      "nlosv_queries": 57,
+      "nlosv_query_fraction": 0.14540816326530612,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh3",
+      "rx": "veh14",
+      "queries": 972,
+      "nlosv_queries": 212,
+      "nlosv_query_fraction": 0.21810699588477367,
+      "nlosv_episodes": 2,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh3",
+      "rx": "veh17",
+      "queries": 992,
+      "nlosv_queries": 164,
+      "nlosv_query_fraction": 0.16532258064516128,
+      "nlosv_episodes": 2,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh3",
+      "rx": "veh18",
+      "queries": 860,
+      "nlosv_queries": 204,
+      "nlosv_query_fraction": 0.2372093023255814,
+      "nlosv_episodes": 2,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh3",
+      "rx": "veh4",
+      "queries": 1164,
+      "nlosv_queries": 138,
+      "nlosv_query_fraction": 0.11855670103092783,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh3",
+      "rx": "veh6",
+      "queries": 1148,
+      "nlosv_queries": 132,
+      "nlosv_query_fraction": 0.11498257839721254,
+      "nlosv_episodes": 2,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh3",
+      "rx": "veh7",
+      "queries": 1196,
+      "nlosv_queries": 129,
+      "nlosv_query_fraction": 0.10785953177257525,
+      "nlosv_episodes": 2,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh4",
+      "rx": "veh12",
+      "queries": 611,
+      "nlosv_queries": 65,
+      "nlosv_query_fraction": 0.10638297872340426,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh4",
+      "rx": "veh17",
+      "queries": 456,
+      "nlosv_queries": 79,
+      "nlosv_query_fraction": 0.17324561403508773,
+      "nlosv_episodes": 5,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh4",
+      "rx": "veh18",
+      "queries": 494,
+      "nlosv_queries": 192,
+      "nlosv_query_fraction": 0.38866396761133604,
+      "nlosv_episodes": 8,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh4",
+      "rx": "veh7",
+      "queries": 511,
+      "nlosv_queries": 65,
+      "nlosv_query_fraction": 0.12720156555772993,
+      "nlosv_episodes": 2,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh6",
+      "rx": "veh11",
+      "queries": 519,
+      "nlosv_queries": 64,
+      "nlosv_query_fraction": 0.1233140655105973,
+      "nlosv_episodes": 6,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh6",
+      "rx": "veh13",
+      "queries": 516,
+      "nlosv_queries": 56,
+      "nlosv_query_fraction": 0.10852713178294573,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh6",
+      "rx": "veh19",
+      "queries": 442,
+      "nlosv_queries": 60,
+      "nlosv_query_fraction": 0.13574660633484162,
+      "nlosv_episodes": 4,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh6",
+      "rx": "veh7",
+      "queries": 538,
+      "nlosv_queries": 101,
+      "nlosv_query_fraction": 0.18773234200743494,
+      "nlosv_episodes": 5,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh7",
+      "rx": "veh13",
+      "queries": 2469,
+      "nlosv_queries": 522,
+      "nlosv_query_fraction": 0.21142162818955043,
+      "nlosv_episodes": 7,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh7",
+      "rx": "veh17",
+      "queries": 2342,
+      "nlosv_queries": 668,
+      "nlosv_query_fraction": 0.2852263023057216,
+      "nlosv_episodes": 10,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh7",
+      "rx": "veh4",
+      "queries": 2220,
+      "nlosv_queries": 270,
+      "nlosv_query_fraction": 0.12162162162162163,
+      "nlosv_episodes": 3,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh7",
+      "rx": "veh6",
+      "queries": 2220,
+      "nlosv_queries": 439,
+      "nlosv_query_fraction": 0.19774774774774775,
+      "nlosv_episodes": 6,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh7",
+      "rx": "veh8",
+      "queries": 2220,
+      "nlosv_queries": 461,
+      "nlosv_query_fraction": 0.20765765765765765,
+      "nlosv_episodes": 5,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh8",
+      "rx": "veh17",
+      "queries": 429,
+      "nlosv_queries": 67,
+      "nlosv_query_fraction": 0.1561771561771562,
+      "nlosv_episodes": 4,
+      "frequent_by_our_rule": true
+    },
+    {
+      "tx": "veh8",
+      "rx": "veh7",
+      "queries": 488,
+      "nlosv_queries": 100,
+      "nlosv_query_fraction": 0.20491803278688525,
+      "nlosv_episodes": 4,
+      "frequent_by_our_rule": true
+    }
+  ],
+  "note": "Query-weighted fractions, not time-weighted durations. Transition times are bounded by neighboring queries."
+}

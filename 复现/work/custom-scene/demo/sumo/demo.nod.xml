@@ -1,0 +1,4 @@
+<nodes>
+  <node id="sw" x="0" y="0" type="priority"/><node id="se" x="200" y="0" type="priority"/>
+  <node id="ne" x="200" y="100" type="priority"/><node id="nw" x="0" y="100" type="priority"/>
+</nodes>

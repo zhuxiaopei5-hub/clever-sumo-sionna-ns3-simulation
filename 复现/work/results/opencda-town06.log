@@ -1,0 +1,18 @@
+OpenCDA Version: 0.1.3
+Traceback (most recent call last):
+  File "/home/sim/OpenCDA/opencda/scenario_testing/ms_van3t_example.py", line 35, in run_scenario
+    carla_port=opt.port)
+  File "/home/sim/OpenCDA/opencda/scenario_testing/utils/sim_api.py", line 208, in __init__
+    self.origin_settings = self.world.get_settings()
+RuntimeError: time-out of 10000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "opencda.py", line 90, in <module>
+    main()
+  File "opencda.py", line 85, in main
+    scenario_runner(opt, scene_dict)
+  File "/home/sim/OpenCDA/opencda/scenario_testing/ms_van3t_example.py", line 82, in run_scenario
+    stop_event.set() # stop the co-simulation
+UnboundLocalError: local variable 'stop_event' referenced before assignment

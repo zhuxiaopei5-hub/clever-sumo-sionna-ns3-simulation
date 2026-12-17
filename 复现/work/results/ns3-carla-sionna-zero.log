@@ -1,0 +1,9 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+Number of vehicles: 6
+Datarate: OfdmRate12MbpsBW10MHz
+OpenCDAClient::startSimulation()
+I do have a GRPC_CHANNEL_CONNECTING in WHILE -> 1
+I do have a GRPC_CHANNEL_READY in WHILE -> 2
+No socket connection to Sionna detected, establishing now... 
+Establishing local connection to Sionna at localhost:8103...

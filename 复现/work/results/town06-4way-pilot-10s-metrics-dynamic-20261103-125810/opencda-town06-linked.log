@@ -1,0 +1,20 @@
+OpenCDA Version: 0.1.3
+REUSE_CARLA_WORLD: Town06
+Creating single CAVs.
+amdgpu: os_same_file_description couldn't determine if two DRM fds reference the same file description.
+If they do, bad things may happen!
+/home/sim/miniforge3/envs/msvan3t_carla/lib/python3.7/site-packages/matplotlib/path.py:128: ShapelyDeprecationWarning: The array interface is deprecated and will no longer work in Shapely 2.0. Convert the '.coords' to a numpy array instead.
+  vertices = _to_unmasked_float_array(vertices)
+Spawning CARLA traffic flow.
+CARLA traffic flow generated.
+Steplength: 0.05
+OpenCDA Control Interface running on localhost:1337
+Server ready
+right overtake is operated
+left overtake is operated
+lane change not allowed
+lane change not allowed
+lane change not allowed
+lane change not allowed
+Simulation is Over
+Simulation finished.

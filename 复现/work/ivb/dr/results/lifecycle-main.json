@@ -1,0 +1,96 @@
+{
+  "vehicles": {
+    "veh1": {
+      "enter_ns": 310000000,
+      "leave_ns": null
+    },
+    "veh2": {
+      "enter_ns": 2390000000,
+      "leave_ns": null
+    },
+    "veh3": {
+      "enter_ns": 2830000000,
+      "leave_ns": null
+    },
+    "veh4": {
+      "enter_ns": 4770000000,
+      "leave_ns": null
+    },
+    "veh5": {
+      "enter_ns": 5280000000,
+      "leave_ns": null
+    },
+    "veh6": {
+      "enter_ns": 5380000000,
+      "leave_ns": null
+    },
+    "veh8": {
+      "enter_ns": 5480000000,
+      "leave_ns": null
+    },
+    "veh7": {
+      "enter_ns": 7240000000,
+      "leave_ns": null
+    },
+    "veh9": {
+      "enter_ns": 7380000000,
+      "leave_ns": null
+    },
+    "veh11": {
+      "enter_ns": 8530000000,
+      "leave_ns": null
+    },
+    "veh13": {
+      "enter_ns": 8730000000,
+      "leave_ns": null
+    },
+    "veh10": {
+      "enter_ns": 9250000000,
+      "leave_ns": null
+    },
+    "veh14": {
+      "enter_ns": 9880000000,
+      "leave_ns": null
+    },
+    "veh12": {
+      "enter_ns": 10400000000,
+      "leave_ns": null
+    },
+    "veh16": {
+      "enter_ns": 12040000000,
+      "leave_ns": null
+    },
+    "veh17": {
+      "enter_ns": 12100000000,
+      "leave_ns": null
+    },
+    "veh15": {
+      "enter_ns": 12260000000,
+      "leave_ns": null
+    },
+    "veh18": {
+      "enter_ns": 12640000000,
+      "leave_ns": null
+    },
+    "veh19": {
+      "enter_ns": 14190000000,
+      "leave_ns": null
+    },
+    "veh20": {
+      "enter_ns": 15930000000,
+      "leave_ns": null
+    }
+  },
+  "entries_match_reference": true,
+  "reference": "/workspace/ivb/dr/runs/main-final-50s/B-seed1",
+  "seed": 10,
+  "step_seconds": 0.01,
+  "sim_time": 50,
+  "sumo_version": "Eclipse SUMO sumo Version 1.18.0",
+  "input_sha256": {
+    "map.net.xml": "fbabacb8d43b27be4cc4b1587a95c6b496585b1805d1383d2169cf9dadaba2ed",
+    "cars.rou.xml": "e5258a45c654f7a58b320532ff01f32ae4095f816bcf22789c7eae856cb6662a",
+    "map.sumo.cfg": "ca6c31a9a84bb1e2c14c9154d7f6f4b6bee61ec0c7953bf8e8df53fab73b3a87"
+  },
+  "method": "traffic-only replay with the same SUMO binary, seed, input and TraciClient stepping; this V2V example does not control traffic"
+}

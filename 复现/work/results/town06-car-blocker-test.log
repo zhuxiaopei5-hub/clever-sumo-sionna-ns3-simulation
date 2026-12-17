@@ -1,0 +1,15 @@
+正在加载含 Town06 静态环境和单辆代理车的场景，请等待……
+场景加载完成，耗时 4.17 秒；场景对象数：2
+TX: [518.2708129882812, -73.84598541259766, 1.5]
+RX: [514.0020141601562, -82.88907623291016, 1.5]
+代理车中心： [516.1364135742188, -78.3675308227539, 0.0]
+天线间距：10.000 m；仅计算直射路径，反射已关闭
+射线求解耗时：0.007 秒
+有效直射路径数：0
+代理车辆遮挡了 TX-RX 直射链路
+结果文件： /workspace/results/town06-car-blocker-result.json
+TOWN06_CAR_BLOCKER_OK
+jit_registry_shutdown(): leaking 6 instances of type "mitsuba::BSDF".
+jit_registry_shutdown(): leaking 2 instances of type "mitsuba::Shape".
+jit_malloc_shutdown(): leaked
+ - host-async memory: 896 MiB in 14 allocations

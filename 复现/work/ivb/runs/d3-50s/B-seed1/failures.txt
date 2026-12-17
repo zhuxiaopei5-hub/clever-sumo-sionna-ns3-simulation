@@ -1,0 +1,1 @@
+16:24:25 attempt=1 code=143 server_died=1

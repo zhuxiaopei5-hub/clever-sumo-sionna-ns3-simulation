@@ -1,0 +1,39 @@
+<scene version="2.1.0">
+  <bsdf type="diffuse" id="mat-itu_concrete" name="mat-itu_concrete"/>
+  <bsdf type="diffuse" id="mat-itu_metal" name="mat-itu_metal"/>
+  <shape type="ply" id="mesh-Ground-itu_concrete" name="mesh-Ground-itu_concrete">
+    <string name="filename" value="meshes/Ground-itu_concrete.ply"/>
+    <boolean name="face_normals" value="true"/>
+    <ref id="mat-itu_concrete" name="bsdf"/>
+  </shape>
+  <shape type="ply" id="mesh-car_1" name="mesh-car_1">
+    <string name="filename" value="meshes/car_1.ply"/>
+    <boolean name="face_normals" value="true"/>
+    <ref id="mat-itu_metal" name="bsdf"/>
+  </shape>
+  <shape type="ply" id="mesh-car_2" name="mesh-car_2">
+    <string name="filename" value="meshes/car_2.ply"/>
+    <boolean name="face_normals" value="true"/>
+    <ref id="mat-itu_metal" name="bsdf"/>
+  </shape>
+  <shape type="ply" id="mesh-car_3" name="mesh-car_3">
+    <string name="filename" value="meshes/car_3.ply"/>
+    <boolean name="face_normals" value="true"/>
+    <ref id="mat-itu_metal" name="bsdf"/>
+  </shape>
+  <shape type="ply" id="mesh-car_4" name="mesh-car_4">
+    <string name="filename" value="meshes/car_4.ply"/>
+    <boolean name="face_normals" value="true"/>
+    <ref id="mat-itu_metal" name="bsdf"/>
+  </shape>
+  <shape type="ply" id="mesh-car_5" name="mesh-car_5">
+    <string name="filename" value="meshes/car_5.ply"/>
+    <boolean name="face_normals" value="true"/>
+    <ref id="mat-itu_metal" name="bsdf"/>
+  </shape>
+  <shape type="ply" id="mesh-car_6" name="mesh-car_6">
+    <string name="filename" value="meshes/car_6.ply"/>
+    <boolean name="face_normals" value="true"/>
+    <ref id="mat-itu_metal" name="bsdf"/>
+  </shape>
+</scene>

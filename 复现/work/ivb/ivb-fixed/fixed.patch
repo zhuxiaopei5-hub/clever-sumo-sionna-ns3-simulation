@@ -1,0 +1,267 @@
+--- a/src/wifi/model/yans-wifi-channel.cc
++++ b/src/wifi/model/yans-wifi-channel.cc
+@@ -1,3 +1,4 @@
++#include "../../automotive/model/TxTracker/ivb-diagnostics.h"
+ /* -*- Mode:C++; c-file-style:"gnu"; indent-tabs-mode:nil; -*- */
+ /*
+  * Copyright (c) 2006,2007 INRIA
+@@ -89,6 +90,21 @@
+   NS_LOG_FUNCTION (this << sender << ppdu << txPowerDbm);
+   Ptr<MobilityModel> senderMobility = sender->GetMobility ();
+   NS_ASSERT (senderMobility != 0);
++  // Cross-RAT dispatch belongs to the physical transmission, not the Wi-Fi RX loop.
++  std::string ivbMessage;
++  if (ivb::Enabled ())
++    for (std::size_t p = 0; p < ppdu->GetPsdu ()->GetNMpdus (); ++p)
++      {
++        auto key = ivb::MessageKey (ppdu->GetPsdu ()->GetPayload (p));
++        if (key.empty ()) { ivbMessage.clear (); break; }
++        if (p) ivbMessage += ";";
++        ivbMessage += key;
++      }
++  ivb::TxScope ivbTransmission ("DSRC-to-NR", sender->GetDevice ()->GetNode ()->GetId (),
++    ppdu->GetTxDuration (), ivbMessage,
++    ivb::Enabled () ? ivb::PacketFingerprint (ppdu->GetPsdu ()->GetPacket ()) : 0);
++  TxTracker::GetInstance ().AddInterferenceFrom11p (sender, senderMobility, m_loss, m_delay,
++    ppdu->GetTxDuration ());
+   for (PhyList::const_iterator i = m_phyList.begin (); i != m_phyList.end (); i++)
+     {
+       if (sender != (*i))
+@@ -116,8 +132,6 @@
+               dstNode = dstNetDevice->GetNode ()->GetId ();
+             }
+ 
+-          auto& tracker = TxTracker::GetInstance();
+-          tracker.AddInterferenceFrom11p (sender, receiverMobility, m_loss, m_delay, copy->GetTxDuration());
+           Simulator::ScheduleWithContext (dstNode,
+                                           delay, &YansWifiChannel::Receive,
+                                           (*i), copy, rxPowerDbm);
+--- a/src/spectrum/model/multi-model-spectrum-channel.cc
++++ b/src/spectrum/model/multi-model-spectrum-channel.cc
+@@ -1,3 +1,4 @@
++#include "../../automotive/model/TxTracker/ivb-diagnostics.h"
+ /* -*- Mode:C++; c-file-style:"gnu"; indent-tabs-mode:nil; -*- */
+ /*
+  * Copyright (c) 2009 CTTC
+@@ -229,6 +230,14 @@
+ 
+   NS_ASSERT (txParams->txPhy);
+   NS_ASSERT (txParams->psd);
++  // Dispatch independently of same-RAT receiver count, converters and MaxLossDb filtering.
++  if (txParams->txPhy->GetDevice () && m_propagationLoss)
++    {
++      ivb::TxScope ivbTransmission ("NR-to-DSRC", txParams->txPhy->GetDevice ()->GetNode ()->GetId (),
++        txParams->duration);
++      TxTracker::GetInstance ().AddInterferenceFromCV2X (txParams->txPhy->GetDevice (),
++        txParams->psd, m_propagationLoss, txParams->duration);
++    }
+   Ptr<SpectrumSignalParameters> txParamsTrace = txParams->Copy (); // copy it since traced value cannot be const (because of potential underlying DynamicCasts)
+   m_txSigParamsTrace (txParamsTrace);
+ 
+@@ -359,9 +368,6 @@
+                 }
+ 
+               
+-              Ptr<SpectrumValue> wifiSignal = Create<SpectrumValue>((this->m_txSpectrumModelInfoMap.begin())->second.m_txSpectrumModel);
+-              auto& tracker = TxTracker::GetInstance();
+-              tracker.AddInterferenceFromCV2X(txParams->txPhy->GetDevice(), txParams->psd, m_propagationLoss, txParams->duration);
+ 
+               if (rxNetDevice)
+                 {
+--- a/src/automotive/model/TxTracker/txTracker.cc
++++ b/src/automotive/model/TxTracker/txTracker.cc
+@@ -147,7 +147,8 @@
+         }
+     } */
+ 
+-  // NS_ASSERT_MSG (found, "NetDevice not found in TxTracker.");
++  // Only registered NR transmitters belong to this coexistence tracker.
++  if (!found) return;
+ 
+   if (!m_txMap11p.empty()) {
+       double wifiCentralFreq = m_centralFrequency11p;
+--- a/src/automotive/model/Facilities/caBasicService.cc
++++ b/src/automotive/model/Facilities/caBasicService.cc
+@@ -1,3 +1,4 @@
++#include "../TxTracker/ivb-diagnostics.h"
+ /* -*- Mode:C++; c-file-style:"gnu"; indent-tabs-mode:nil; -*- */
+ /*
+  * This program is free software; you can redistribute it and/or modify
+@@ -995,6 +996,7 @@
+     }
+ 
+     packet = Create<Packet> ((uint8_t*) encode_result.c_str(), encode_result.size());
++    ivb::MarkMessage (packet, m_station_id, 1);
+ 
+     DesiredSpeedTag tag;
+     tag.SetDesiredSpeed(m_desired_speed);
+--- a/src/automotive/model/Facilities/cpBasicService.cc
++++ b/src/automotive/model/Facilities/cpBasicService.cc
+@@ -1,3 +1,4 @@
++#include "../TxTracker/ivb-diagnostics.h"
+ /* -*- Mode:C++; c-file-style:"gnu"; indent-tabs-mode:nil; -*- */
+ /*
+  * This program is free software; you can redistribute it and/or modify
+@@ -406,6 +407,7 @@
+     }
+ 
+     packet = Create<Packet> ((uint8_t*) encode_result.c_str(), encode_result.size());
++    ivb::MarkMessage (packet, m_station_id, 2);
+     //packet = Create<Packet> ((uint8_t*) bytes, length);
+ 
+     dataRequest.BTPType = BTP_B; //!< BTP-B
+--- a/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc
++++ b/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc
+@@ -414,7 +414,7 @@
+ 
+   // NR parameters. We will take the input from the command line, and then we
+   // will pass them inside the NR module.
+-  double centralFrequencyBandSl = 5.89e9; // band n47  TDD //Here band is analogous to channel
++  double centralFrequencyBandSl = 5.9e9; // band n47  TDD //Here band is analogous to channel
+   // uint16_t bandwidthBandSl = 400;
+   uint16_t bandwidthBandSl = 100; // 10 MHz
+   std::string tddPattern = "UL|UL|UL|UL|UL|UL|UL|UL|UL|UL|";
+@@ -426,7 +426,7 @@
+   uint16_t slSubchannelSize = 10;
+   uint16_t slMaxNumPerReserve = 3;
+   double slProbResourceKeep = 0.0;
+-  uint16_t slMaxTxTransNumPssch = 5;
++  uint16_t slMaxTxTransNumPssch = 3;
+   uint16_t reservationPeriod = 20; // in ms
+   bool enableSensing = false;
+   uint16_t t1 = 2;
+@@ -832,6 +832,7 @@
+   wifiNodes.Create (numberOfNodes_11p);
+ 
+   YansWifiPhyHelper wifiPhy;
++  wifiPhy.Set ("ChannelSettings", StringValue ("{180, 10, BAND_5GHZ, 0}"));
+   wifiPhy.Set ("TxPowerStart", DoubleValue (txPower));
+   wifiPhy.Set ("TxPowerEnd", DoubleValue (txPower));
+   wifiPhy.SetPreambleDetectionModel ("ns3::ThresholdPreambleDetectionModel",
+@@ -860,6 +861,25 @@
+                                       "ControlMode",StringValue (phyMode),
+                                       "NonUnicastMode",StringValue (phyMode));
+   NetDeviceContainer devices = wifi80211p.Install (wifiPhy, wifi80211pMac, wifiNodes);
++  if (ivb::Enabled ())
++    {
++      auto& f = ivb::File ("paper_parameters.csv", "component,key,value");
++      f << "NR,frequency_hz," << centralFrequencyBandSl << "\nNR,bandwidth_mhz,10\n"
++        << "NR,numerology," << +numerologyBwpSl << "\nNR,mcs," << +mcs << "\n"
++        << "NR,max_pssch_transmissions," << slMaxTxTransNumPssch << "\n"
++        << "NR,max_reserved_resources," << slMaxNumPerReserve << "\n"
++        << "NR,reservation_period_ms," << reservationPeriod << "\n"
++        << "NR,rsrp_threshold_dbm," << slThresPsschRsrp << "\nNR,sensing_enabled," << enableSensing << "\n"
++        << "common,tx_power_dbm," << txPower << "\ncommon,sensitivity_dbm," << sensitivity << "\n";
++      for (auto d = devices.Begin (); d != devices.End (); ++d)
++        {
++          auto phy = DynamicCast<WifiNetDevice> (*d)->GetPhy ();
++          NS_ABORT_MSG_UNLESS (phy->GetFrequency () == 5900 && phy->GetChannelWidth () == 10,
++            "Wi-Fi is not on the intended 5.9 GHz / 10 MHz channel");
++          f << "WiFi,frequency_mhz," << phy->GetFrequency () << "\n";
++        }
++    }
++
+ 
+   // metSup_11p->setNodeContainer(wifiNodes);
+   // metSup_11p->startCheckCBR();
+@@ -1059,6 +1079,9 @@
+   // You can safely keep this function as it is, and ignore it
+   SHUTDOWN_FCN shutdownWifiNode = [] (Ptr<Node> exNode, std::string vehicleID)
+   {
++    if (ivb::Enabled ())
++      ivb::File ("vehicle_exits.csv", "time_ns,vehicle")
++        << Simulator::Now ().GetNanoSeconds () << ',' << vehicleID << '\n';
+     /* Set position outside communication range */
+     Ptr<ConstantPositionMobilityModel> mob = exNode->GetObject<ConstantPositionMobilityModel>();
+     mob->SetPosition(Vector(-1000.0+(rand()%25),320.0+(rand()%25),250.0));
+--- a/src/automotive/model/TxTracker/ivb-diagnostics.h
++++ b/src/automotive/model/TxTracker/ivb-diagnostics.h
+@@ -48,6 +48,74 @@
+   }
+   return h;
+ }
++// Observation-only identity: preserved by Packet copies and header operations.
++// Generation time is simulator time, so it does not wrap like CAM's 16-bit field.
++class MessageTag : public Tag {
++public:
++  uint64_t generated = 0;
++  uint32_t station = 0;
++  uint8_t kind = 0;
++  static TypeId GetTypeId () {
++    static TypeId t = TypeId ("ns3::IvbMessageTag").SetParent<Tag> ().AddConstructor<MessageTag> ();
++    return t;
++  }
++  TypeId GetInstanceTypeId () const override { return GetTypeId (); }
++  uint32_t GetSerializedSize () const override { return 13; }
++  void Serialize (TagBuffer b) const override { b.WriteU64 (generated); b.WriteU32 (station); b.WriteU8 (kind); }
++  void Deserialize (TagBuffer b) override { generated = b.ReadU64 (); station = b.ReadU32 (); kind = b.ReadU8 (); }
++  void Print (std::ostream& o) const override { o << station << ':' << +kind << ':' << generated; }
++};
++inline void MarkMessage (Ptr<Packet> packet, uint32_t station, uint8_t kind) {
++  if (!Enabled ()) return;
++  MessageTag tag; tag.station = station; tag.kind = kind;
++  tag.generated = Simulator::Now ().GetNanoSeconds ();
++  packet->AddPacketTag (tag);
++  uint64_t hash = 14695981039346656037ULL;
++  std::vector<uint8_t> bytes (packet->GetSize ());
++  packet->CopyData (bytes.data (), bytes.size ());
++  for (auto b : bytes) { hash ^= b; hash *= 1099511628211ULL; }
++  auto& f = File ("generated_messages.csv", "time_ns,message_id,station,message_kind,application_hash,size_bytes");
++  f << tag.generated << ','; tag.Print (f);
++  f << ',' << station << ',' << +kind << ',' << hash << ',' << packet->GetSize () << '\n';
++}
++inline std::string MessageKey (Ptr<const Packet> packet) {
++  MessageTag tag;
++  if (!packet->PeekPacketTag (tag)) return "";
++  std::ostringstream out; tag.Print (out); return out.str ();
++}
++inline uint64_t PacketFingerprint (Ptr<const Packet> packet) {
++  uint64_t h = 14695981039346656037ULL;
++  std::vector<uint8_t> bytes (packet->GetSize ());
++  packet->CopyData (bytes.data (), bytes.size ());
++  for (auto b : bytes) { h ^= b; h *= 1099511628211ULL; }
++  return h;
++}
++struct TxContext {
++  uint64_t physical = 0;
++  std::string message;
++  uint32_t attempt = 0;
++  uint64_t payload = 0;
++};
++inline TxContext& CurrentTx () { static TxContext context; return context; }
++class TxScope {
++  TxContext previous;
++public:
++  TxScope (const std::string& direction, uint32_t txNode, Time duration,
++           const std::string& message = "", uint64_t payload = 0) : previous (CurrentTx ()) {
++    if (!Enabled ()) return;
++    static std::map<std::pair<std::string, uint32_t>, uint64_t> ordinals;
++    static std::map<std::pair<uint32_t, std::string>, uint32_t> attempts;
++    auto& c = CurrentTx ();
++    c.physical = ++ordinals[std::make_pair (direction, txNode)];
++    c.message = message; c.payload = payload;
++    c.attempt = message.empty () ? 0 : attempts[std::make_pair (txNode, message)]++;
++    auto& f = File ("dispatch.csv", "time_ns,direction,tx_node,physical_id,message_id,message_attempt,payload_hash,duration_ns");
++    f << Simulator::Now ().GetNanoSeconds () << ',' << direction << ',' << txNode << ','
++      << c.physical << ',' << c.message << ',' << c.attempt << ',' << c.payload << ','
++      << duration.GetNanoSeconds () << '\n';
++  }
++  ~TxScope () { CurrentTx () = previous; }
++};
+ // Attached only to copies sent through the spectrum channel; no packet bytes or RNG change.
+ class AirTag : public Tag {
+ public:
+@@ -76,10 +144,11 @@
+                          const std::string& kind, double threshold, bool included,
+                          int64_t duration, const std::string& spectrum) {
+   if (!Enabled ()) return;
+-  auto& f = File ("interference.csv", "time_ns,direction,tx,rx,path_loss_db,rx_power_dbm,threshold_kind,threshold,included,duration_ns,spectrum");
++  auto& f = File ("interference.csv", "time_ns,direction,tx,rx,path_loss_db,rx_power_dbm,threshold_kind,threshold,included,duration_ns,spectrum,physical_id,message_id,message_attempt,payload_hash");
+   f << Simulator::Now ().GetNanoSeconds () << ',' << direction << ',' << tx << ',' << rx
+     << ',' << std::abs (pathLoss) << ',' << power << ',' << kind << ',' << threshold
+-    << ',' << included << ',' << duration << ',' << spectrum << '\n';
++    << ',' << included << ',' << duration << ',' << spectrum << ',' << CurrentTx ().physical
++    << ',' << CurrentTx ().message << ',' << CurrentTx ().attempt << ',' << CurrentTx ().payload << '\n';
+ }
+ }}
+ #endif

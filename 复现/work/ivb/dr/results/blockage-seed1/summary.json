@@ -1,0 +1,248 @@
+{
+  "B": "runs/blockage/B-seed1",
+  "C": "runs/blockage/C-seed1",
+  "seed": 1,
+  "sim_time": 30.0,
+  "metrics": [
+    {
+      "metric": "interferer_detection",
+      "category": "DSRC-to-NR",
+      "subset": "all",
+      "geometry_matched": 435,
+      "matched": 435,
+      "both_positive": 434,
+      "B_only_positive": 1,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 1,
+      "positive_union": 435,
+      "dr_all_matched": 0.0022988505747126436,
+      "dr_positive_union": 0.0022988505747126436
+    },
+    {
+      "metric": "interferer_detection",
+      "category": "DSRC-to-NR",
+      "subset": "NLOSv",
+      "geometry_matched": 435,
+      "matched": 0,
+      "both_positive": 0,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 0,
+      "positive_union": 0,
+      "dr_all_matched": null,
+      "dr_positive_union": null
+    },
+    {
+      "metric": "interferer_detection",
+      "category": "NR-to-DSRC",
+      "subset": "all",
+      "geometry_matched": 20484,
+      "matched": 20484,
+      "both_positive": 19887,
+      "B_only_positive": 597,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 597,
+      "positive_union": 20484,
+      "dr_all_matched": 0.029144698301113065,
+      "dr_positive_union": 0.029144698301113065
+    },
+    {
+      "metric": "interferer_detection",
+      "category": "NR-to-DSRC",
+      "subset": "NLOSv",
+      "geometry_matched": 20484,
+      "matched": 597,
+      "both_positive": 0,
+      "B_only_positive": 597,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 597,
+      "positive_union": 597,
+      "dr_all_matched": 1.0,
+      "dr_positive_union": 1.0
+    },
+    {
+      "metric": "sinr_decodability",
+      "category": "PSCCH",
+      "subset": "all",
+      "geometry_matched": 3655,
+      "matched": 3655,
+      "both_positive": 3562,
+      "B_only_positive": 25,
+      "C_only_positive": 28,
+      "both_negative": 40,
+      "disagreements": 53,
+      "positive_union": 3615,
+      "dr_all_matched": 0.014500683994528044,
+      "dr_positive_union": 0.014661134163208852
+    },
+    {
+      "metric": "sinr_decodability",
+      "category": "PSCCH",
+      "subset": "NLOSv",
+      "geometry_matched": 3655,
+      "matched": 0,
+      "both_positive": 0,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 0,
+      "positive_union": 0,
+      "dr_all_matched": null,
+      "dr_positive_union": null
+    },
+    {
+      "metric": "sinr_decodability",
+      "category": "PSSCH",
+      "subset": "all",
+      "geometry_matched": 9176,
+      "matched": 9176,
+      "both_positive": 8991,
+      "B_only_positive": 52,
+      "C_only_positive": 57,
+      "both_negative": 76,
+      "disagreements": 109,
+      "positive_union": 9100,
+      "dr_all_matched": 0.011878814298169137,
+      "dr_positive_union": 0.011978021978021978
+    },
+    {
+      "metric": "sinr_decodability",
+      "category": "PSSCH",
+      "subset": "NLOSv",
+      "geometry_matched": 9176,
+      "matched": 0,
+      "both_positive": 0,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 0,
+      "positive_union": 0,
+      "dr_all_matched": null,
+      "dr_positive_union": null
+    },
+    {
+      "metric": "actual_decoding",
+      "category": "PSCCH",
+      "subset": "all",
+      "matched": 3655,
+      "both_positive": 3574,
+      "B_only_positive": 23,
+      "C_only_positive": 37,
+      "both_negative": 21,
+      "disagreements": 60,
+      "positive_union": 3634,
+      "dr_all_matched": 0.016415868673050615,
+      "dr_positive_union": 0.01651073197578426
+    },
+    {
+      "metric": "sinr_decodability_same_payload",
+      "category": "PSCCH",
+      "subset": "all",
+      "matched": 3655,
+      "both_positive": 3562,
+      "B_only_positive": 25,
+      "C_only_positive": 28,
+      "both_negative": 40,
+      "disagreements": 53,
+      "positive_union": 3615,
+      "dr_all_matched": 0.014500683994528044,
+      "dr_positive_union": 0.014661134163208852
+    },
+    {
+      "metric": "actual_decoding",
+      "category": "PSSCH",
+      "subset": "all",
+      "matched": 0,
+      "both_positive": 0,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 0,
+      "positive_union": 0,
+      "dr_all_matched": null,
+      "dr_positive_union": null
+    },
+    {
+      "metric": "sinr_decodability_same_payload",
+      "category": "PSSCH",
+      "subset": "all",
+      "matched": 0,
+      "both_positive": 0,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 0,
+      "positive_union": 0,
+      "dr_all_matched": null,
+      "dr_positive_union": null
+    }
+  ],
+  "coverage": {
+    "interferer_detection": {
+      "B": {
+        "raw_rows": 50916,
+        "unique_events": 25458,
+        "duplicate_rows": 25458,
+        "duplicate_groups": 25458,
+        "inactive_rows_excluded": 0
+      },
+      "C": {
+        "raw_rows": 47085,
+        "unique_events": 24438,
+        "duplicate_rows": 22647,
+        "duplicate_groups": 22647,
+        "inactive_rows_excluded": 0
+      },
+      "matched": 20919,
+      "B_unmatched": 4539,
+      "C_unmatched": 3519,
+      "B_match_fraction": 0.821706339853877,
+      "C_match_fraction": 0.8560029462312791
+    },
+    "sinr_decodability": {
+      "B": {
+        "raw_rows": 14100,
+        "unique_events": 14100,
+        "duplicate_rows": 0,
+        "duplicate_groups": 0,
+        "inactive_rows_excluded": 0
+      },
+      "C": {
+        "raw_rows": 12831,
+        "unique_events": 12831,
+        "duplicate_rows": 0,
+        "duplicate_groups": 0,
+        "inactive_rows_excluded": 0
+      },
+      "matched": 12831,
+      "B_unmatched": 1269,
+      "C_unmatched": 0,
+      "B_match_fraction": 0.91,
+      "C_match_fraction": 1.0,
+      "same_payload_hash": 3655,
+      "different_payload_hash": 9176
+    },
+    "actual_decoding": {
+      "B": {
+        "decoded_ok": 5931,
+        "no_outcome_record": 1987,
+        "decoded_corrupt": 69,
+        "no_expected_tb": 6113
+      },
+      "C": {
+        "decoded_ok": 5412,
+        "no_outcome_record": 2095,
+        "no_expected_tb": 5280,
+        "decoded_corrupt": 44
+      }
+    }
+  },
+  "geometry": {
+    "LOS": 42894,
+    "NLOSv": 2121
+  }
+}

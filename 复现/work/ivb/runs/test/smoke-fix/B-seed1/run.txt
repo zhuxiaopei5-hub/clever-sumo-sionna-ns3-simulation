@@ -1,0 +1,2 @@
+exit=0 wall=38s args: sim=8 rng=1 --interference=true --altitude=1.8 --sionna=true --sionna-local-machine=true --sionna-server-ip=127.0.0.1
+restarts=0

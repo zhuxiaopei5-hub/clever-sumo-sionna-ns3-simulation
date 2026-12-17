@@ -1,0 +1,7 @@
+{
+  "rule": "at least 2 observed NLOSv episodes and at least 10% NLOSv queries",
+  "intervals": 0,
+  "links_with_nlosv": 0,
+  "frequent_links": [],
+  "note": "Query-weighted fractions, not time-weighted durations. Transition times are bounded by neighboring queries."
+}

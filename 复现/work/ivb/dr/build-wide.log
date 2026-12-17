@@ -1,0 +1,63 @@
+In file included from [01m[K/usr/include/boost/math/tools/cxx03_warn.hpp:9[m[K,
+                 from [01m[K/usr/include/boost/math/constants/constants.hpp:11[m[K,
+                 from [01m[K/usr/include/boost/geometry/util/math.hpp:29[m[K,
+                 from [01m[K/usr/include/boost/geometry/core/radian_access.hpp:33[m[K,
+                 from [01m[K/usr/include/boost/geometry/geometry.hpp:51[m[K,
+                 from [01m[K/usr/include/boost/geometry.hpp:17[m[K,
+                 from [01m[K/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/ldm-utils.h:10[m[K,
+                 from [01m[K/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/LDM.h:4[m[K,
+                 from [01m[K/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/VRUdp.h:4[m[K,
+                 from [01m[K/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/geonet.h:27[m[K,
+                 from [01m[K/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/btp.h:3[m[K,
+                 from [01m[K/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/caBasicService.h:9[m[K,
+                 from [01m[K/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/BSContainer.h:4[m[K,
+                 from [01m[K/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/BSMap.h:4[m[K,
+                 from [01m[K/workspace/ivb/dr/wide_capture_350.cc:37[m[K:
+[01m[K/usr/include/boost/detail/no_exceptions_support.hpp:17:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: This header is deprecated. Use <boost/core/no_exceptions_support.hpp> instead.[m[K’
+   17 | [01;36m[KBOOST_HEADER_DEPRECATED[m[K("<boost/core/no_exceptions_support.hpp>")
+      | [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:[m[K In function ‘[01m[Kvoid receiveCAM(asn1cpp::Seq<CAM>, ns3::Address, StationId_t, StationType_t, SignalInfo)[m[K’:
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:162:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Krssi[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  162 |   double [01;35m[Krssi[m[K = phy_info.rssi;
+      |          [01;35m[K^~~~[m[K
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:163:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Krsrp[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  163 |   double [01;35m[Krsrp[m[K = phy_info.rsrp;
+      |          [01;35m[K^~~~[m[K
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:[m[K In function ‘[01m[Kvoid receiveCPM(asn1cpp::Seq<CollectivePerceptionMessage>, ns3::Address, StationId_t, StationType_t, SignalInfo)[m[K’:
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:241:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Krssi[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  241 |   double [01;35m[Krssi[m[K = phy_info.rssi;
+      |          [01;35m[K^~~~[m[K
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:242:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Krsrp[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  242 |   double [01;35m[Krsrp[m[K = phy_info.rsrp;
+      |          [01;35m[K^~~~[m[K
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:[m[K In function ‘[01m[Kvoid savePRRs(ns3::Ptr<ns3::MetricSupervisor>, std::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >, std::string)[m[K’:
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:320:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  320 |   for (int i = 0; [01;35m[Ki < nodes.size()[m[K; i++)
+      |                   [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:[m[K In lambda function:
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:1030:16:[m[K [01;35m[Kwarning: [m[Kenumeration value ‘[01m[KINTERFERING[m[K’ not handled in switch [[01;35m[K-Wswitch[m[K]
+ 1030 |         switch [01;35m[K([m[Ktype)
+      |                [01;35m[K^[m[K
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:440:8:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Km_metric_sup[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  440 |   bool [01;35m[Km_metric_sup[m[K = true;
+      |        [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:524:8:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kodd[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  524 |   bool [01;35m[Kodd[m[K = false;
+      |        [01;35m[K^~~[m[K
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:[m[K In lambda function:
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:1056:3:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
+ 1056 |   [01;35m[K}[m[K;
+      |   [01;35m[K^[m[K
+In file included from [01m[K/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/StationType.h:65[m[K,
+                 from [01m[K/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/traci-client.h:43[m[K,
+                 from [01m[K/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/MetricSupervisor.h:8[m[K,
+                 from [01m[K/workspace/ivb/dr/wide_capture_350.cc:35[m[K:
+[01m[K/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/asn_internal.h:[m[K At global scope:
+[01m[K/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/asn_internal.h:89:33:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ASN_DEBUG(const char*, ...)[m[K’ defined but not used [[01;35m[K-Wunused-function[m[K]
+   89 | static void CC_PRINTFLIKE(1, 2) [01;35m[KASN_DEBUG[m[K(const char *fmt, ...) { (void)fmt; }
+      |                                 [01;35m[K^~~~~~~~~[m[K
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:[m[K In function ‘[01m[Kmain(int, char**)::<lambda(std::string, ns3::TraciClient::StationTypeTraCI_t)>[m[K’:
+[01m[K/workspace/ivb/dr/wide_capture_350.cc:1052:34:[m[K [01;35m[Kwarning: [m[K‘[01m[KnodeID[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+ 1052 |         return nrNodes.Get(nodeID[01;35m[K)[m[K;
+      |                                  [01;35m[K^[m[K

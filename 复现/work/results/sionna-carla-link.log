@@ -1,0 +1,24 @@
+Configured TensorFlow and GPU settings.
+Expecting UDP messages from ns3-rt on localhost:8103
+Setup complete. Working at 5.89 GHz, bandwidth 10.0 MHz.
+Got new message: LOC_UPDATE:161,121.534401,143.509995,0.182400,0.000000,1.470000,0.000000,0.000000
+LOC_UPDATE message to handle: LOC_UPDATE:161,121.534401,143.509995,0.182400,0.000000,1.470000,0.000000,0.000000
+First update ever for car_161 - No previous values found. Forcing update...
+New position requested: [121.534401, 143.509995, 0.1824] - Angle: 0.0
+Pathloss and rays caches cleared.
+ERROR: no car_161 in the scene, use Blender to check
+Removed antennas for car_161 from the scene.
+Got new message: LOC_UPDATE:161,121.534401,143.509995,0.095838,0.000000,1.796231,0.000000,0.000000
+LOC_UPDATE message to handle: LOC_UPDATE:161,121.534401,143.509995,0.095838,0.000000,1.796231,0.000000,0.000000
+Found in scenario database - Old position: [121.534401, 143.509995, 0.1824] - Old angle: 0.0
+Traceback (most recent call last):
+  File "/workspace/run-sionna-reflections.py", line 37, in <module>
+    server.main()
+  File "/home/sim/VaN3Twin/ns-3-dev/src/sionna/sionna_v1_server_script.py", line 577, in main
+    payload, address = udp_socket.recvfrom(1024)
+KeyboardInterrupt
+jit_registry_shutdown(): leaking 107 instances of type "mitsuba::BSDF".
+jit_registry_shutdown(): leaking 1 instances of type "mitsuba::Emitter".
+jit_registry_shutdown(): leaking 105 instances of type "mitsuba::Shape".
+jit_malloc_shutdown(): leaked
+ - host-async memory: 73.38 KiB in 354 allocations

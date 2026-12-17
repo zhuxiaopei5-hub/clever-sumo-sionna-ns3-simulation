@@ -1,0 +1,142 @@
+{
+  "1": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "2": {
+    "length": 7,
+    "width": 2.4,
+    "height": 3,
+    "antenna_height": 3.3,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "3": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "4": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "5": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "6": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "7": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "8": {
+    "length": 7,
+    "width": 2.4,
+    "height": 3,
+    "antenna_height": 3.3,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "9": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "10": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "11": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "12": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "13": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "14": {
+    "length": 7,
+    "width": 2.4,
+    "height": 3,
+    "antenna_height": 3.3,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "15": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "16": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "17": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "18": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "19": {
+    "length": 5,
+    "width": 1.8,
+    "height": 1.5,
+    "antenna_height": 1.8,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  },
+  "20": {
+    "length": 7,
+    "width": 2.4,
+    "height": 3,
+    "antenna_height": 3.3,
+    "anchor": "SUMO front centre; body translated backward by half length"
+  }
+}

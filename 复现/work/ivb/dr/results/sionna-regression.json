@@ -1,0 +1,17 @@
+{
+  "rx.csv": {
+    "identical": true,
+    "diagnostic_sha256": "e45f4e6466464e477be8727c206a3decba74efd3a302a231f5dfdff3ccaa72c8",
+    "plain_sha256": "e45f4e6466464e477be8727c206a3decba74efd3a302a231f5dfdff3ccaa72c8"
+  },
+  "prr_11p.csv": {
+    "identical": true,
+    "diagnostic_sha256": "cd673f1fcf45487edb758b58a5fd547ee896423ca6487a0bbb1653c29a1dc1ac",
+    "plain_sha256": "cd673f1fcf45487edb758b58a5fd547ee896423ca6487a0bbb1653c29a1dc1ac"
+  },
+  "prr_nrv2x.csv": {
+    "identical": true,
+    "diagnostic_sha256": "750c2c91985c38e10e274e5439dfd9efc425acd6a8424f98317911a61aec5550",
+    "plain_sha256": "750c2c91985c38e10e274e5439dfd9efc425acd6a8424f98317911a61aec5550"
+  }
+}

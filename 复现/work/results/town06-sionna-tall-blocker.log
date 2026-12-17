@@ -1,0 +1,104 @@
+TOWN06_MODE=experimental_moving_car_proxies
+Proxy roof=1.8 m; antenna height=2.0 m; original height=1.5 m.
+No Doppler, lifecycle deletion, calibrated CARLA meshes or materials.
+Configured TensorFlow and GPU settings.
+TOWN06_DYNAMIC_SCENE_READY,objects=21,slots=20
+Expecting UDP messages from ns3-rt on localhost:8103
+Setup complete. Working at 5.89 GHz, bandwidth 10.0 MHz.
+Got new message: LOC_UPDATE:9001,518.270812988,73.8459854126,0,115.269693744,0,0,0
+TOWN06_SLOT_ASSIGN,actor=9001,slot=1
+TOWN06_DYNAMIC_TIMING,actor=9001,position_changed=True,orientation_changed=True,position_ms=2463.869,orientation_ms=2580.020,invalidation_ms=0.016,total_ms=5043.906
+TOWN06_DYNAMIC_LOC,actor=9001,slot=1,updated=True,pos=(518.271,-73.846,0.000),yaw_deg=-115.270
+Got new message: LOC_UPDATE:9002,514.00201416,82.8890762329,0,115.269693744,0,0,0
+TOWN06_SLOT_ASSIGN,actor=9002,slot=2
+TOWN06_DYNAMIC_TIMING,actor=9002,position_changed=True,orientation_changed=True,position_ms=2715.943,orientation_ms=3199.707,invalidation_ms=0.018,total_ms=5915.669
+TOWN06_DYNAMIC_LOC,actor=9002,slot=2,updated=True,pos=(514.002,-82.889,0.000),yaw_deg=-115.270
+Got new message: CALC_REQUEST_LOS:9001,9002
+Added TX antenna for car_9001: car_9001_tx_antenna
+Added RX antenna for car_9001: car_9001_rx_antenna
+Added TX antenna for car_9002: car_9002_tx_antenna
+Added RX antenna for car_9002: car_9002_rx_antenna
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("pdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval_attribute_3()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+Ray tracing took: 153.32579612731934 ms
+TOWN06_MATCH,tx=2,rx=2,elapsed_ms=1.560
+Matching rays to cars took: 1.6281604766845703 ms
+Cached paths for source car_9001 to target car_9002
+Cached paths for source car_9002 to target car_9001
+LOS calculation took: 155.1508903503418 ms
+Got new message: LOC_UPDATE:9003,516.136413574,78.3675308228,0,115.269693744,0,0,0
+TOWN06_SLOT_ASSIGN,actor=9003,slot=3
+TOWN06_DYNAMIC_TIMING,actor=9003,position_changed=True,orientation_changed=True,position_ms=3114.284,orientation_ms=3204.166,invalidation_ms=0.506,total_ms=6318.956
+TOWN06_DYNAMIC_LOC,actor=9003,slot=3,updated=True,pos=(516.136,-78.368,0.000),yaw_deg=-115.270
+Got new message: CALC_REQUEST_LOS:9001,9002
+Added TX antenna for car_9003: car_9003_tx_antenna
+Added RX antenna for car_9003: car_9003_rx_antenna
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("pdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval_attribute_3()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+Ray tracing took: 153.9318561553955 ms
+TOWN06_MATCH,tx=3,rx=3,elapsed_ms=3.502
+Matching rays to cars took: 3.5827159881591797 ms
+Cached paths for source car_9001 to target car_9002
+Cached paths for source car_9001 to target car_9003
+Cached paths for source car_9002 to target car_9001
+Cached paths for source car_9002 to target car_9003
+Cached paths for source car_9003 to target car_9001
+Cached paths for source car_9003 to target car_9002
+LOS calculation took: 157.87267684936523 ms
+Got new message: LOC_UPDATE:9003,523.370881347,81.7825675798,0,115.269693744,0,0,0
+TOWN06_DYNAMIC_TIMING,actor=9003,position_changed=True,orientation_changed=False,position_ms=2458.108,orientation_ms=0.001,invalidation_ms=0.033,total_ms=2458.142
+TOWN06_DYNAMIC_LOC,actor=9003,slot=3,updated=True,pos=(523.371,-81.783,0.000),yaw_deg=-115.270
+Got new message: CALC_REQUEST_LOS:9001,9002
+Added TX antenna for car_9003: car_9003_tx_antenna
+Added RX antenna for car_9003: car_9003_rx_antenna
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("pdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval_attribute_3()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+Ray tracing took: 75.5758285522461 ms
+TOWN06_MATCH,tx=3,rx=3,elapsed_ms=1.458
+Matching rays to cars took: 1.6102790832519531 ms
+Cached paths for source car_9001 to target car_9002
+Cached paths for source car_9001 to target car_9003
+Cached paths for source car_9002 to target car_9001
+Cached paths for source car_9002 to target car_9003
+Cached paths for source car_9003 to target car_9001
+Cached paths for source car_9003 to target car_9002
+LOS calculation took: 77.25667953491211 ms
+Got new message: SHUTDOWN_SIONNA
+Got SHUTDOWN_SIONNA message. Bye!
+jit_registry_shutdown(): leaking 25 instances of type "mitsuba::BSDF".
+jit_registry_shutdown(): leaking 21 instances of type "mitsuba::Shape".
+jit_malloc_shutdown(): leaked
+ - host-async memory: 896 MiB in 87 allocations

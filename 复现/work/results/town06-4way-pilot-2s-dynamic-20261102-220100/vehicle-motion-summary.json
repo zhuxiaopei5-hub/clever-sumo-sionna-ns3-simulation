@@ -1,0 +1,62 @@
+{
+  "392": {
+    "samples": 39,
+    "max_horizontal_displacement_m": 50.884795858176766,
+    "max_speed_mps": 26.782654844234344,
+    "max_throttle": 0.5567752718925476,
+    "max_brake": 0.0,
+    "brake_above_half_samples": 0,
+    "hand_brake_samples": 0,
+    "at_red_light_samples": 0
+  },
+  "382": {
+    "samples": 39,
+    "max_horizontal_displacement_m": 50.83932542411425,
+    "max_speed_mps": 26.86296038594389,
+    "max_throttle": 1.0,
+    "max_brake": 0.0,
+    "brake_above_half_samples": 0,
+    "hand_brake_samples": 0,
+    "at_red_light_samples": 0
+  },
+  "402": {
+    "samples": 39,
+    "max_horizontal_displacement_m": 50.88482668809511,
+    "max_speed_mps": 26.782656448763227,
+    "max_throttle": 0.5567675828933716,
+    "max_brake": 0.0,
+    "brake_above_half_samples": 0,
+    "hand_brake_samples": 0,
+    "at_red_light_samples": 0
+  },
+  "372": {
+    "samples": 39,
+    "max_horizontal_displacement_m": 35.086049510688596,
+    "max_speed_mps": 18.4697705172126,
+    "max_throttle": 0.49875402450561523,
+    "max_brake": 0.0,
+    "brake_above_half_samples": 0,
+    "hand_brake_samples": 0,
+    "at_red_light_samples": 0
+  },
+  "412": {
+    "samples": 39,
+    "max_horizontal_displacement_m": 54.85406192137719,
+    "max_speed_mps": 30.057207101713455,
+    "max_throttle": 0.8500000238418579,
+    "max_brake": 0.0,
+    "brake_above_half_samples": 0,
+    "hand_brake_samples": 0,
+    "at_red_light_samples": 0
+  },
+  "413": {
+    "samples": 39,
+    "max_horizontal_displacement_m": 54.86952900263641,
+    "max_speed_mps": 30.065263703079257,
+    "max_throttle": 0.8500000238418579,
+    "max_brake": 0.0,
+    "brake_above_half_samples": 0,
+    "hand_brake_samples": 0,
+    "at_red_light_samples": 0
+  }
+}

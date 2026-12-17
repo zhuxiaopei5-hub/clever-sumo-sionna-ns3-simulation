@@ -1,0 +1,87 @@
+[0/2] Re-checking globbed directories...
+[1/21] Building CXX object src/internet/CMakeFiles/libinternet-obj.dir/model/ipv4-address-generator.cc.o
+[2/21] Linking CXX shared library ../build/lib/libns3-dev-internet-optimized.so
+[3/21] Building CXX object src/spectrum/CMakeFiles/libspectrum-obj.dir/helper/spectrum-helper.cc.o
+[4/21] Building CXX object src/nr/CMakeFiles/libnr-obj.dir/model/ideal-beamforming-algorithm.cc.o
+[5/21] Building CXX object src/spectrum/CMakeFiles/libspectrum-obj.dir/model/multi-model-spectrum-channel.cc.o
+[6/21] Linking CXX shared library ../build/lib/libns3-dev-spectrum-optimized.so
+[7/21] Building CXX object src/wave/CMakeFiles/libwave-obj.dir/helper/wave-helper.cc.o
+[8/21] Building CXX object src/lte/CMakeFiles/liblte-obj.dir/helper/lte-helper.cc.o
+[9/21] Building CXX object src/nr/CMakeFiles/libnr-obj.dir/helper/nr-helper.cc.o
+[10/21] Linking CXX shared library ../build/lib/libns3-dev-lte-optimized.so
+[11/21] Linking CXX shared library ../build/lib/libns3-dev-nr-optimized.so
+[12/21] Building CXX object src/cv2x/CMakeFiles/libcv2x-obj.dir/helper/cv2x_lte-helper.cc.o
+[13/21] Building CXX object src/wave/CMakeFiles/libwave-obj.dir/model/bsm-application.cc.o
+[14/21] Building CXX object src/wifi/CMakeFiles/libwifi-obj.dir/helper/yans-wifi-helper.cc.o
+[15/21] Linking CXX shared library ../build/lib/libns3-dev-cv2x-optimized.so
+[16/21] Building CXX object src/wifi/CMakeFiles/libwifi-obj.dir/model/yans-wifi-channel.cc.o
+[17/21] Building CXX object src/wifi/CMakeFiles/libwifi-obj.dir/model/yans-wifi-phy.cc.o
+[18/21] Linking CXX shared library ../build/lib/libns3-dev-wifi-optimized.so
+[19/21] Linking CXX shared library ../build/lib/libns3-dev-wave-optimized.so
+[20/21] Building CXX object src/automotive/examples/CMakeFiles/v2v-coexistence-80211p-nrv2x.dir/v2v-coexistence-80211p-nrv2x.cc.o
+In file included from /usr/include/boost/math/tools/cxx03_warn.hpp:9,
+                 from /usr/include/boost/math/constants/constants.hpp:11,
+                 from /usr/include/boost/geometry/util/math.hpp:29,
+                 from /usr/include/boost/geometry/core/radian_access.hpp:33,
+                 from /usr/include/boost/geometry/geometry.hpp:51,
+                 from /usr/include/boost/geometry.hpp:17,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/ldm-utils.h:10,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/LDM.h:4,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/VRUdp.h:4,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/geonet.h:27,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/btp.h:3,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/caBasicService.h:9,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/BSContainer.h:4,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/BSMap.h:4,
+                 from /home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc:36:
+/usr/include/boost/detail/no_exceptions_support.hpp:17:1: note: ‘#pragma message: This header is deprecated. Use <boost/core/no_exceptions_support.hpp> instead.’
+   17 | BOOST_HEADER_DEPRECATED("<boost/core/no_exceptions_support.hpp>")
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc: In function ‘void receiveCAM(asn1cpp::Seq<CAM>, ns3::Address, StationId_t, StationType_t, SignalInfo)’:
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc:140:10: warning: unused variable ‘rssi’ [-Wunused-variable]
+  140 |   double rssi = phy_info.rssi;
+      |          ^~~~
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc:141:10: warning: unused variable ‘rsrp’ [-Wunused-variable]
+  141 |   double rsrp = phy_info.rsrp;
+      |          ^~~~
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc: In function ‘void receiveCPM(asn1cpp::Seq<CollectivePerceptionMessage>, ns3::Address, StationId_t, StationType_t, SignalInfo)’:
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc:219:10: warning: unused variable ‘rssi’ [-Wunused-variable]
+  219 |   double rssi = phy_info.rssi;
+      |          ^~~~
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc:220:10: warning: unused variable ‘rsrp’ [-Wunused-variable]
+  220 |   double rsrp = phy_info.rsrp;
+      |          ^~~~
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc: In function ‘void savePRRs(ns3::Ptr<ns3::MetricSupervisor>, std::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >, std::string)’:
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc:298:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char>, std::allocator<std::__cxx11::basic_string<char> > >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  298 |   for (int i = 0; i < nodes.size(); i++)
+      |                   ~~^~~~~~~~~~~~~~
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc: In lambda function:
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc:987:16: warning: enumeration value ‘INTERFERING’ not handled in switch [-Wswitch]
+  987 |         switch (type)
+      |                ^
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc: In function ‘int main(int, char**)’:
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc:418:8: warning: unused variable ‘m_metric_sup’ [-Wunused-variable]
+  418 |   bool m_metric_sup = true;
+      |        ^~~~~~~~~~~~
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc:500:8: warning: variable ‘odd’ set but not used [-Wunused-but-set-variable]
+  500 |   bool odd = false;
+      |        ^~~
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc: In lambda function:
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc:1013:3: warning: control reaches end of non-void function [-Wreturn-type]
+ 1013 |   };
+      |   ^
+In file included from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/StationType.h:65,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/traci-client.h:43,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/MetricSupervisor.h:8,
+                 from /home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc:34:
+/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/asn_internal.h: At global scope:
+/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/asn_internal.h:89:33: warning: ‘void ASN_DEBUG(const char*, ...)’ defined but not used [-Wunused-function]
+   89 | static void CC_PRINTFLIKE(1, 2) ASN_DEBUG(const char *fmt, ...) { (void)fmt; }
+      |                                 ^~~~~~~~~
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc: In function ‘main(int, char**)::<lambda(std::string, ns3::TraciClient::StationTypeTraCI_t)>’:
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc:923:36: warning: ‘nodeID’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  923 |         includedNode = nrNodes.Get (nodeID);
+      |                        ~~~~~~~~~~~~^~~~~~~~
+[21/21] Linking CXX executable ../build/src/automotive/examples/ns3-dev-v2v-coexistence-80211p-nrv2x-optimized
+Finished executing the following commands:
+cd cmake-cache; cmake --build . -j 6 --target v2v-coexistence-80211p-nrv2x ; cd ..

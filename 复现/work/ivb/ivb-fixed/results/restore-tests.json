@@ -1,0 +1,6 @@
+{
+  "idempotent": true,
+  "restore_byte_exact": true,
+  "protects_later_user_changes": true,
+  "source_files": 7
+}

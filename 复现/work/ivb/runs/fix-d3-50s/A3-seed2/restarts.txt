@@ -1,0 +1,1 @@
+11:29:28 server=1 reason=exit code -6 pending=CALC_REQUEST_DELAY:veh20,veh2

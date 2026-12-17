@@ -1,0 +1,88 @@
+import time
+import numpy as np
+import mitsuba as mi
+
+mi.set_variant("llvm_ad_mono_polarized")
+
+import drjit as dr
+from sionna.rt import load_scene, PlanarArray, Transmitter, Receiver, PathSolver
+
+# 沿用此前通过验证的 CPU 兼容设置
+for name in ("SymbolicLoops", "SymbolicConditionals", "SymbolicCalls"):
+    dr.set_flag(getattr(dr.JitFlag, name), False)
+
+print("正在加载 Town06，请等待……", flush=True)
+start = time.time()
+
+scene = load_scene(
+    filename="/workspace/town06-sionna/rf-baseline/scene-rf.xml",
+    merge_shapes=True
+)
+
+print("场景加载完成，耗时 %.2f 秒" % (time.time() - start), flush=True)
+
+scene.frequency = 5.89e9
+scene.bandwidth = 10e6
+scene.tx_array = PlanarArray(
+    num_rows=1, num_cols=1,
+    vertical_spacing=0.5, horizontal_spacing=0.5,
+    pattern="iso", polarization="V"
+)
+scene.rx_array = PlanarArray(
+    num_rows=1, num_cols=1,
+    vertical_spacing=0.5, horizontal_spacing=0.5,
+    pattern="iso", polarization="V"
+)
+
+# 放在整个模型上方，避免首次测试受到地面或建筑遮挡
+bbox = scene.mi_scene.bbox()
+lower = np.asarray(bbox.min, dtype=float).reshape(3)
+upper = np.asarray(bbox.max, dtype=float).reshape(3)
+if not np.all(np.isfinite([lower, upper])):
+    raise RuntimeError("场景包围盒无效")
+
+center = (lower + upper) / 2
+tx_position = [float(center[0]), float(center[1]), float(upper[2] + 10)]
+rx_position = [tx_position[0] + 10, tx_position[1], tx_position[2]]
+
+scene.add(Transmitter(name="test_tx", position=tx_position))
+scene.add(Receiver(name="test_rx", position=rx_position))
+
+print("TX 坐标：", tx_position, flush=True)
+print("RX 坐标：", rx_position, flush=True)
+print("开始计算 10 米直射路径……", flush=True)
+start = time.time()
+
+paths = PathSolver()(
+    scene=scene,
+    max_depth=0,
+    los=True,
+    specular_reflection=False,
+    diffuse_reflection=False,
+    refraction=False,
+    max_num_paths_per_src=1000,
+    samples_per_src=1000,
+    synthetic_array=True,
+    seed=42
+)
+paths.normalize_delays = False
+
+valid = np.asarray(paths.valid, dtype=bool).reshape(-1)
+delays = np.asarray(paths.tau, dtype=float).reshape(-1)
+if valid.size != delays.size:
+    raise RuntimeError("路径有效标记与时延数组大小不一致")
+
+delays = delays[valid]
+if delays.size == 0:
+    raise RuntimeError("没有找到有效直射路径")
+
+shortest = float(delays.min())
+print("计算耗时：%.2f 秒" % (time.time() - start), flush=True)
+print("有效路径数：", delays.size, flush=True)
+print("最短传播时延：%.3f ns" % (shortest * 1e9), flush=True)
+print("10 米理论传播时延：33.356 ns", flush=True)
+
+if not np.isclose(shortest, 10 / 299792458, rtol=0, atol=1e-10):
+    raise RuntimeError("传播时延与 10 米理论值不符")
+
+print("TOWN06_LOS_CALC_OK", flush=True)

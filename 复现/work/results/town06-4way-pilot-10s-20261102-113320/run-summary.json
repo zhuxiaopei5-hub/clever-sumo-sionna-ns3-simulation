@@ -1,0 +1,14 @@
+{
+  "purpose": "functional connectivity pilot, not a quantitative PRR comparison",
+  "sim_time_s": 10.0,
+  "radio": "80211p",
+  "tx_power_dbm": 23,
+  "datarate_mbps": 12,
+  "penetration_rate": 1,
+  "metric_supervisor": false,
+  "scene": "/workspace/town06-sionna/rf-merged/scene.xml",
+  "channel_scope": "static Town06, uniform concrete, moving antennas; no dynamic vehicle bodies or Doppler",
+  "ns3_exit": 0,
+  "sionna_csv_new_bytes": 99828,
+  "opencda_and_sionna_logs": "snapshots at the end of ns-3; sources may remain active"
+}

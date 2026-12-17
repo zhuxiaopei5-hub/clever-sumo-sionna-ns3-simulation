@@ -1,0 +1,30 @@
+{
+  "scope": "experimental dynamic low-poly cars; 2.0 m roof-clear antennas",
+  "scene": "/workspace/town06-sionna/rf-dynamic-slots/scene.xml",
+  "actors": [
+    9001,
+    9002,
+    9003
+  ],
+  "cases": [
+    {
+      "case": "endpoint_cars_only",
+      "path_loss_db": 69.01868686909303,
+      "delay_s": 3.335643228297158e-08,
+      "los": true
+    },
+    {
+      "case": "midpoint_car_added",
+      "path_loss_db": 69.01869686511236,
+      "delay_s": 3.335643228297158e-08,
+      "los": true
+    },
+    {
+      "case": "midpoint_car_aside",
+      "path_loss_db": 69.01868686909303,
+      "delay_s": 3.335643228297158e-08,
+      "los": true
+    }
+  ],
+  "path_loss_difference_is_not_required": true
+}

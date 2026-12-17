@@ -1,0 +1,33 @@
+{
+  "case": "A2",
+  "seed": 1,
+  "sim_time": 6.0,
+  "depth": 3,
+  "scene": "/home/sim/VaN3Twin/ns-3-dev/src/sionna/scenarios/SionnaCircleScenario/scene.xml",
+  "scene_sha256": "03936cff1a22770dd9dfdb9595f391e180567541a37a316f57e27677d1b2dfc5",
+  "binary_sha256": "73f3207cb8292b92b68b4e1f86830f010893775bdb8082df7bdbe757245974d6",
+  "diagnostics": true,
+  "command": [
+    "/home/sim/VaN3Twin/ns-3-dev/build/src/automotive/examples/ns3-dev-v2v-coexistence-80211p-nrv2x-optimized",
+    "--sim-time=6.0",
+    "--RngRun=1",
+    "--rx-log=/workspace/ivb/dr/runs/smoke/A2-seed1/rx.csv",
+    "--prr-prefix=/workspace/ivb/dr/runs/smoke/A2-seed1/prr",
+    "--altitude=1.8",
+    "--interference=true"
+  ],
+  "started_utc": "2026-11-14T06:22:17.884402+00:00",
+  "settings": {
+    "NODE_ALTITUDE": "1.8",
+    "VAN3TWIN_ANTENNA_Z": "1.05",
+    "VAN3TWIN_NODE_Z_IS_ANTENNA": "1",
+    "VAN3TWIN_FIX_LOS": "1",
+    "VAN3TWIN_NO_VELOCITY": "1",
+    "VAN3TWIN_DRJIT_THREADS": "4",
+    "IVB_DIAG_DIR": "/workspace/ivb/dr/runs/smoke/A2-seed1",
+    "VAN3TWIN_SCENE": "/home/sim/VaN3Twin/ns-3-dev/src/sionna/scenarios/SionnaCircleScenario/scene.xml"
+  },
+  "exit_code": 0,
+  "wall_seconds": 3.0032749120000517,
+  "finished_utc": "2026-11-14T06:22:20.887965+00:00"
+}

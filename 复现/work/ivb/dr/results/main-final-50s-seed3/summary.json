@@ -1,0 +1,372 @@
+{
+  "B": "/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/work/ivb/dr/runs/main-final-50s/B-seed3",
+  "C": "/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/work/ivb/dr/runs/main-final-50s/C-seed3",
+  "seed": 3,
+  "sim_time": 50.0,
+  "metrics": [
+    {
+      "metric": "interferer_detection",
+      "category": "DSRC-to-NR",
+      "subset": "all",
+      "geometry_matched": 841,
+      "matched": 928,
+      "both_positive": 629,
+      "B_only_positive": 27,
+      "C_only_positive": 127,
+      "both_negative": 145,
+      "disagreements": 154,
+      "positive_union": 783,
+      "dr_all_matched": 0.16594827586206898,
+      "dr_positive_union": 0.1966794380587484
+    },
+    {
+      "metric": "interferer_detection",
+      "category": "DSRC-to-NR",
+      "subset": "NLOSv",
+      "geometry_matched": 841,
+      "matched": 0,
+      "both_positive": 0,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 0,
+      "positive_union": 0,
+      "dr_all_matched": null,
+      "dr_positive_union": null
+    },
+    {
+      "metric": "interferer_detection",
+      "category": "DSRC-to-NR",
+      "subset": "frequent_links",
+      "geometry_matched": 841,
+      "matched": 0,
+      "both_positive": 0,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 0,
+      "positive_union": 0,
+      "dr_all_matched": null,
+      "dr_positive_union": null
+    },
+    {
+      "metric": "interferer_detection",
+      "category": "NR-to-DSRC",
+      "subset": "all",
+      "geometry_matched": 217932,
+      "matched": 272807,
+      "both_positive": 218506,
+      "B_only_positive": 42641,
+      "C_only_positive": 1199,
+      "both_negative": 10461,
+      "disagreements": 43840,
+      "positive_union": 262346,
+      "dr_all_matched": 0.16069968879097676,
+      "dr_positive_union": 0.16710756024486748
+    },
+    {
+      "metric": "interferer_detection",
+      "category": "NR-to-DSRC",
+      "subset": "NLOSv",
+      "geometry_matched": 217932,
+      "matched": 0,
+      "both_positive": 0,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 0,
+      "positive_union": 0,
+      "dr_all_matched": null,
+      "dr_positive_union": null
+    },
+    {
+      "metric": "interferer_detection",
+      "category": "NR-to-DSRC",
+      "subset": "frequent_links",
+      "geometry_matched": 217932,
+      "matched": 0,
+      "both_positive": 0,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 0,
+      "positive_union": 0,
+      "dr_all_matched": null,
+      "dr_positive_union": null
+    },
+    {
+      "metric": "sinr_decodability",
+      "category": "PSCCH",
+      "subset": "all",
+      "geometry_matched": 50903,
+      "matched": 50903,
+      "both_positive": 44365,
+      "B_only_positive": 702,
+      "C_only_positive": 3731,
+      "both_negative": 2105,
+      "disagreements": 4433,
+      "positive_union": 48798,
+      "dr_all_matched": 0.08708720507632163,
+      "dr_positive_union": 0.090843887044551
+    },
+    {
+      "metric": "sinr_decodability",
+      "category": "PSCCH",
+      "subset": "NLOSv",
+      "geometry_matched": 50903,
+      "matched": 0,
+      "both_positive": 0,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 0,
+      "positive_union": 0,
+      "dr_all_matched": null,
+      "dr_positive_union": null
+    },
+    {
+      "metric": "sinr_decodability",
+      "category": "PSCCH",
+      "subset": "frequent_links",
+      "geometry_matched": 50903,
+      "matched": 0,
+      "both_positive": 0,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 0,
+      "positive_union": 0,
+      "dr_all_matched": null,
+      "dr_positive_union": null
+    },
+    {
+      "metric": "sinr_decodability",
+      "category": "PSSCH",
+      "subset": "all",
+      "geometry_matched": 126384,
+      "matched": 126384,
+      "both_positive": 107659,
+      "B_only_positive": 2213,
+      "C_only_positive": 9843,
+      "both_negative": 6669,
+      "disagreements": 12056,
+      "positive_union": 119715,
+      "dr_all_matched": 0.09539182174958856,
+      "dr_positive_union": 0.10070584304389592
+    },
+    {
+      "metric": "sinr_decodability",
+      "category": "PSSCH",
+      "subset": "NLOSv",
+      "geometry_matched": 126384,
+      "matched": 0,
+      "both_positive": 0,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 0,
+      "positive_union": 0,
+      "dr_all_matched": null,
+      "dr_positive_union": null
+    },
+    {
+      "metric": "sinr_decodability",
+      "category": "PSSCH",
+      "subset": "frequent_links",
+      "geometry_matched": 126384,
+      "matched": 0,
+      "both_positive": 0,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 0,
+      "disagreements": 0,
+      "positive_union": 0,
+      "dr_all_matched": null,
+      "dr_positive_union": null
+    },
+    {
+      "metric": "actual_decoding",
+      "category": "PSCCH",
+      "subset": "all",
+      "matched": 50903,
+      "both_positive": 48452,
+      "B_only_positive": 684,
+      "C_only_positive": 492,
+      "both_negative": 1275,
+      "disagreements": 1176,
+      "positive_union": 49628,
+      "dr_all_matched": 0.023102764080702512,
+      "dr_positive_union": 0.023696300475538
+    },
+    {
+      "metric": "sinr_decodability_same_payload",
+      "category": "PSCCH",
+      "subset": "all",
+      "matched": 50903,
+      "both_positive": 44365,
+      "B_only_positive": 702,
+      "C_only_positive": 3731,
+      "both_negative": 2105,
+      "disagreements": 4433,
+      "positive_union": 48798,
+      "dr_all_matched": 0.08708720507632163,
+      "dr_positive_union": 0.090843887044551
+    },
+    {
+      "metric": "actual_decoding",
+      "category": "PSSCH",
+      "subset": "all",
+      "matched": 155,
+      "both_positive": 39,
+      "B_only_positive": 0,
+      "C_only_positive": 0,
+      "both_negative": 116,
+      "disagreements": 0,
+      "positive_union": 39,
+      "dr_all_matched": 0.0,
+      "dr_positive_union": 0.0
+    },
+    {
+      "metric": "sinr_decodability_same_payload",
+      "category": "PSSCH",
+      "subset": "all",
+      "matched": 194,
+      "both_positive": 185,
+      "B_only_positive": 0,
+      "C_only_positive": 9,
+      "both_negative": 0,
+      "disagreements": 9,
+      "positive_union": 194,
+      "dr_all_matched": 0.04639175257731959,
+      "dr_positive_union": 0.04639175257731959
+    }
+  ],
+  "coverage": {
+    "interferer_detection": {
+      "B": {
+        "raw_rows": 2599077,
+        "unique_events": 326989,
+        "duplicate_rows": 2272088,
+        "duplicate_groups": 326989,
+        "inactive_rows_excluded": 160933
+      },
+      "C": {
+        "raw_rows": 2303304,
+        "unique_events": 323228,
+        "duplicate_rows": 1980076,
+        "duplicate_groups": 323228,
+        "inactive_rows_excluded": 159666
+      },
+      "B_events": 326989,
+      "C_events": 323228,
+      "matched": 273735,
+      "B_unmatched": 53254,
+      "C_unmatched": 49493,
+      "B_match_fraction": 0.8371382523571129,
+      "C_match_fraction": 0.8468789832564011,
+      "by_category": {
+        "DSRC-to-NR": {
+          "B_events": 45712,
+          "C_events": 45780,
+          "matched": 928,
+          "B_unmatched": 44784,
+          "C_unmatched": 44852,
+          "B_match_fraction": 0.020301015050752536,
+          "C_match_fraction": 0.020270860637833114
+        },
+        "NR-to-DSRC": {
+          "B_events": 281277,
+          "C_events": 277448,
+          "matched": 272807,
+          "B_unmatched": 8470,
+          "C_unmatched": 4641,
+          "B_match_fraction": 0.9698873352602595,
+          "C_match_fraction": 0.9832725411608662
+        }
+      }
+    },
+    "sinr_decodability": {
+      "B": {
+        "raw_rows": 215452,
+        "unique_events": 215452,
+        "duplicate_rows": 0,
+        "duplicate_groups": 0,
+        "inactive_rows_excluded": 15118
+      },
+      "C": {
+        "raw_rows": 185976,
+        "unique_events": 185976,
+        "duplicate_rows": 0,
+        "duplicate_groups": 0,
+        "inactive_rows_excluded": 15160
+      },
+      "B_events": 215452,
+      "C_events": 185976,
+      "matched": 177287,
+      "B_unmatched": 38165,
+      "C_unmatched": 8689,
+      "B_match_fraction": 0.8228607764142362,
+      "C_match_fraction": 0.953278917709812,
+      "by_category": {
+        "PSCCH": {
+          "B_events": 61832,
+          "C_events": 53399,
+          "matched": 50903,
+          "B_unmatched": 10929,
+          "C_unmatched": 2496,
+          "B_match_fraction": 0.823246862466037,
+          "C_match_fraction": 0.9532575516395438
+        },
+        "PSSCH": {
+          "B_events": 153620,
+          "C_events": 132577,
+          "matched": 126384,
+          "B_unmatched": 27236,
+          "C_unmatched": 6193,
+          "B_match_fraction": 0.822705376904049,
+          "C_match_fraction": 0.9532875234769228
+        }
+      },
+      "same_payload_hash": 51097,
+      "different_payload_hash": 126190
+    },
+    "actual_decoding": {
+      "B": {
+        "decoded_ok": 88741,
+        "harq_already_decoded": 27332,
+        "no_expected_tb": 94315,
+        "decoded_corrupt": 5064
+      },
+      "C": {
+        "decoded_ok": 76911,
+        "harq_already_decoded": 24689,
+        "no_expected_tb": 81319,
+        "decoded_corrupt": 3057
+      }
+    }
+  },
+  "frequent_link_rule": "at least 2 observed NLOSv episodes and at least 10% NLOSv queries in C",
+  "frequent_links": [],
+  "geometry": {
+    "LOS": 409826,
+    "NLOS-static": 254023
+  },
+  "pathloss_audit": {
+    "B": {
+      "unique_queries": 0,
+      "legacy_queries_not_counted": 0,
+      "no_valid_paths": 0,
+      "placeholder_300db": 0,
+      "nlosv_queries": 0,
+      "nlosv_no_valid_paths": 0
+    },
+    "C": {
+      "unique_queries": 0,
+      "legacy_queries_not_counted": 0,
+      "no_valid_paths": 0,
+      "placeholder_300db": 0,
+      "nlosv_queries": 0,
+      "nlosv_no_valid_paths": 0
+    }
+  }
+}

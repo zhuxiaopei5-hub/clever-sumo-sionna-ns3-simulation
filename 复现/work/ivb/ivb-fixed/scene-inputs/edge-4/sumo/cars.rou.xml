@@ -1,0 +1,10 @@
+<routes>
+<vType id="Car" accel="3" decel="6" length="4.4" width="1.8" height="1.5" maxSpeed="10" sigma="0" />
+<vType id="Truck" accel="3" decel="6" length="7" width="2.4" height="3" maxSpeed="6" sigma="0" />
+<route id="ring" edges="s e n w" repeat="50" />
+<route id="cross" edges="up right down left" repeat="50" />
+<vehicle id="veh1" type="Car" depart="0" route="ring" departPos="40" departSpeed="0"><stop lane="s_0" endPos="40.1" duration="100" /></vehicle>
+<vehicle id="veh2" type="Truck" depart="0" route="cross" departPos="10" departSpeed="6" />
+<vehicle id="veh3" type="Car" depart="0" route="ring" departPos="140" departSpeed="0"><stop lane="s_0" endPos="140.1" duration="100" /></vehicle>
+<vehicle id="veh4" type="Car" depart="0" route="ring" departPos="10" departSpeed="0"><stop lane="s_0" endPos="10.1" duration="100" /></vehicle>
+</routes>

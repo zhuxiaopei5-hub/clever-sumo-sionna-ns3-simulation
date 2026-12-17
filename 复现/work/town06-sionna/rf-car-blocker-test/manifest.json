@@ -1,0 +1,24 @@
+{
+  "scene": "/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/work/town06-sionna/rf-car-blocker-test/scene.xml",
+  "source_vehicle_mesh": "/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/work/source/VaN3Twin-master/src/sionna/scenarios/SionnaSimplifiedCircleScenario/meshes/car_1.ply",
+  "vehicle_mesh_vertices": 12,
+  "vehicle_mesh_triangles": 20,
+  "tx_m": [
+    518.2708129882812,
+    -73.84598541259766,
+    1.5
+  ],
+  "rx_m": [
+    514.0020141601562,
+    -82.88907623291016,
+    1.5
+  ],
+  "vehicle_center_m": [
+    516.1364135742188,
+    -78.3675308227539,
+    0.0
+  ],
+  "vehicle_yaw_rad": -2.0118356835953968,
+  "blocker": "VaN3Twin low-poly car proxy, metal material",
+  "baseline_untouched": true
+}

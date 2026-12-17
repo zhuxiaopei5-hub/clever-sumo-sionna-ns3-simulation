@@ -1,0 +1,252 @@
+--- a/src/automotive/model/TxTracker/txTracker.cc
++++ b/src/automotive/model/TxTracker/txTracker.cc
+@@ -18,6 +18,7 @@
+  *   Diego Gasco, Politecnico di Torino (diego.gasco@polito.it, diego.gasco99@gmail.com)
+  */
+ 
++#include "ivb-diagnostics.h"
+ #include "txTracker.h" // Include the header file defining the TxTracker class and related methods
+ 
+ namespace ns3 {
+@@ -122,12 +123,14 @@
+ void
+ TxTracker::AddInterferenceFromCV2X (Ptr<NetDevice> netDevice, Ptr<SpectrumValue> signal, Ptr<PropagationLossModel> propagationLoss, Time duration) {
+   // We need to determine the technology type of the transmitting node
++  std::string ivbTx = "unknown";
+   bool found = false;
+   std::string technologyType;
+   for (auto it = m_txMapNr.begin(); it != m_txMapNr.end(); ++it) {
+       if (it->second.netDevice == DynamicCast<NrUeNetDevice>(netDevice)) {
+           found = true;
+           technologyType = "Nr";
++          ivbTx = it->first;
+           break;
+         }
+     }
+@@ -191,6 +194,14 @@
+               double finalInterferencePowerDbm = powerDbm - std::abs(pathLoss);
+               double finalInterferencePowerW = DbmToW(finalInterferencePowerDbm);
+ 
++              std::ostringstream ivbSpectrum;
++              for (uint32_t k = 0; k < signal->GetValuesN (); ++k)
++                if (signal->ValuesAt (k) > 0) ivbSpectrum << k << ':';
++              ivb::Interference ("NR-to-DSRC", ivbTx, it->first, pathLoss,
++                finalInterferencePowerDbm + wifiPhy->GetRxGain (), "rx_power_dbm",
++                wifiPhy->GetRxSensitivity (),
++                finalInterferencePowerDbm + wifiPhy->GetRxGain () >= wifiPhy->GetRxSensitivity (),
++                duration.GetNanoSeconds (), ivbSpectrum.str ());
+               if ((finalInterferencePowerDbm + wifiPhy->GetRxGain ()) < wifiPhy->GetRxSensitivity ()) {
+                   continue;
+                 }
+@@ -321,6 +332,9 @@
+       bool overlap = std::max(wifiLowerFreq, nrLowerFreq) <= std::min(wifiUpperFreq, nrUpperFreq);
+ 
+       if (overlap) {
++          std::string ivbTx = "unknown";
++          for (const auto& n : m_txMap11p)
++            if (n.second.netDevice->GetPhy () == sender) ivbTx = n.first;
+           Ptr<MobilityModel> wifiMobility = sender->GetMobility();
+           for (auto it = m_txMapNr.begin (); it != m_txMapNr.end (); ++it) {
+               double interferencePower = 0.0;
+@@ -333,6 +347,10 @@
+               Ptr<MobilityModel> c1Mobility = it->second.netDevice->GetNode()->GetObject<ConstantPositionMobilityModel>();
+               double pathLoss = propagationLoss->CalcRxPower (0, wifiMobility, c1Mobility);
+ 
++              ivb::Interference ("DSRC-to-NR", ivbTx, it->first, pathLoss,
++                sender->GetTxPowerStart () - std::abs (pathLoss), "path_loss_db",
++                m_noisePowerThreshold, std::abs (pathLoss) <= m_noisePowerThreshold,
++                duration.GetNanoSeconds (), "full-overlap");
+               if (std::abs(pathLoss) > m_noisePowerThreshold) {
+                   continue;
+                 }
+--- a/src/nr/model/nr-spectrum-phy.cc
++++ b/src/nr/model/nr-spectrum-phy.cc
+@@ -1,3 +1,4 @@
++#include "../../automotive/model/TxTracker/ivb-diagnostics.h"
+ /* -*-  Mode: C++; c-file-style: "gnu"; indent-tabs-mode:nil; -*- */
+ /*
+  *   Copyright (c) 2020 Centre Tecnologic de Telecomunicacions de Catalunya (CTTC)
+@@ -1674,7 +1675,7 @@
+         txParams->txPhy = this->GetObject<SpectrumPhy> ();
+         txParams->psd = m_txPsd;
+         txParams->nodeId = GetDevice ()->GetNode ()->GetId ();
+-        txParams->packetBurst = pb;
++        txParams->packetBurst = ivb::Enabled () ? ivb::TagBurst (pb) : pb;
+ 
+         m_txCtrlTrace (duration);
+ 
+@@ -1726,7 +1727,7 @@
+         txParams->txPhy = this->GetObject<SpectrumPhy> ();
+         txParams->psd = m_txPsd;
+         txParams->nodeId = GetDevice ()->GetNode ()->GetId ();
+-        txParams->packetBurst = pb;
++        txParams->packetBurst = ivb::Enabled () ? ivb::TagBurst (pb) : pb;
+ 
+         m_txDataTrace (duration);
+ 
+@@ -1838,6 +1839,23 @@
+       Ptr<NrSpectrumSignalParametersSlCtrlFrame> nrSlCtrlRxParams = DynamicCast<NrSpectrumSignalParametersSlCtrlFrame> (params);
+       Ptr<NrSpectrumSignalParametersSlDataFrame> nrSlDataRxParams = DynamicCast<NrSpectrumSignalParametersSlDataFrame> (params);
+ 
++      // Record SINR before SCI filtering, including data without a decoded PSCCH.
++      if (ivb::Enabled ())
++        {
++          ivb::AirTag air;
++          bool tagged = params->packetBurst->GetNPackets () > 0 &&
++            (*params->packetBurst->Begin ())->PeekPacketTag (air);
++          auto stats = GetSinrStats (m_slSinrPerceived.at (i), m_slRxSigParamInfo.at (i).rbBitmap);
++          std::ostringstream rb;
++          for (auto r : m_slRxSigParamInfo.at (i).rbBitmap) rb << r << ':';
++          auto& f = ivb::File ("phy_candidates.csv", "time_ns,tx_time_ns,channel,tx_node,rx_node,payload_hash,tagged,rb,sinr_linear,sinr_min_linear,sinr_db,sinr_ge_10db");
++          f << Simulator::Now ().GetNanoSeconds () << ',' << air.time << ','
++            << (nrSlCtrlRxParams ? "PSCCH" : "PSSCH") << ',' << params->nodeId << ','
++            << GetDevice ()->GetNode ()->GetId () << ',' << air.hash << ',' << tagged
++            << ',' << rb.str () << ',' << stats.sinrAvg << ',' << stats.sinrMin << ','
++            << 10 * std::log10 (stats.sinrAvg) << ',' << (stats.sinrAvg >= 10.0) << '\n';
++        }
++
+       if (nrSlCtrlRxParams != 0)
+         {
+           pscchIndexes.push_back (i);
+@@ -2134,6 +2152,16 @@
+       //the packet tag and the index of the packet bursts.
+       if (itTb == m_slTransportBlocks.end ())
+         {
++          if (ivb::Enabled ())
++            {
++              auto params = m_slRxSigParamInfo.at (pktIndex).params;
++              ivb::AirTag air;
++              (*params->packetBurst->Begin ())->PeekPacketTag (air);
++              auto& f = ivb::File ("phy_skips.csv", "time_ns,tx_time_ns,tx_node,rx_node,payload_hash,reason");
++              f << Simulator::Now ().GetNanoSeconds () << ',' << air.time << ','
++                << params->nodeId << ',' << GetDevice ()->GetNode ()->GetId () << ','
++                << air.hash << ",no_expected_tb\n";
++            }
+           continue;
+         }
+       itTb->second.sinrPerceived = m_slSinrPerceived.at (pktIndex);
+@@ -2207,6 +2235,16 @@
+       bool isPrevDecoded = m_harqPhyModule->IsPrevDecoded (tbIt.first, sciF2a.GetHarqId ());
+       if ((!m_slDataErrorModelEnabled || isPrevDecoded) && (!m_dropTbOnRbCollisionEnabled || isPrevDecoded))
+         {
++          if (ivb::Enabled ())
++            {
++              auto params = m_slRxSigParamInfo.at (tbIt.second.pktIndex).params;
++              ivb::AirTag air;
++              (*params->packetBurst->Begin ())->PeekPacketTag (air);
++              auto& f = ivb::File ("phy_skips.csv", "time_ns,tx_time_ns,tx_node,rx_node,payload_hash,reason");
++              f << Simulator::Now ().GetNanoSeconds () << ',' << air.time << ','
++                << params->nodeId << ',' << GetDevice ()->GetNode ()->GetId () << ','
++                << air.hash << ',' << (isPrevDecoded ? "harq_already_decoded" : "error_model_disabled") << '\n';
++            }
+           continue;
+         }
+ 
+--- a/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc
++++ b/src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc
+@@ -1,3 +1,4 @@
++#include "../model/TxTracker/ivb-diagnostics.h"
+ /* -*-  Mode: C++; c-file-style: "gnu"; indent-tabs-mode:nil; -*- */
+ /*
+  * Copyright (c) 2005,2006,2007 INRIA
+@@ -98,6 +99,27 @@
+ // IV-B experiment patch: output locations set from the command line
+ std::string g_rx_log = "src/sinr_ni.csv";
+ std::string g_prr_prefix = "src/prr_latency_ns3_coexistence";
++
++void IvbCtrlTrace (uint32_t rxNode, SlRxCtrlPacketTraceParams p)
++{
++  if (!ivb::Enabled ()) return;
++  auto& f = ivb::File ("phy_decisions.csv", "time_ns,channel,rx_node,tx_rnti,rx_rnti,frame,subframe,slot,rb_start,rb_end,mcs,tb_size,rv,ndi,sinr_linear,sinr_min_linear,tbler,tbler_sci2,corrupt,sci2_corrupt");
++  f << Simulator::Now ().GetNanoSeconds () << ",PSCCH," << rxNode << ',' << p.m_txRnti
++    << ',' << p.m_rnti << ',' << p.m_frameNum << ',' << +p.m_subframeNum << ',' << +p.m_slotNum
++    << ',' << p.m_rbStart << ',' << p.m_rbEnd << ',' << +p.m_mcs << ',' << p.m_tbSize
++    << ",-1,-1," << p.m_sinr << ',' << p.m_sinrMin << ',' << p.m_tbler << ",nan,"
++    << p.m_corrupt << ",-1\n";
++}
++void IvbDataTrace (uint32_t rxNode, SlRxDataPacketTraceParams p)
++{
++  if (!ivb::Enabled ()) return;
++  auto& f = ivb::File ("phy_decisions.csv", "time_ns,channel,rx_node,tx_rnti,rx_rnti,frame,subframe,slot,rb_start,rb_end,mcs,tb_size,rv,ndi,sinr_linear,sinr_min_linear,tbler,tbler_sci2,corrupt,sci2_corrupt");
++  f << Simulator::Now ().GetNanoSeconds () << ",PSSCH," << rxNode << ',' << p.m_txRnti
++    << ',' << p.m_rnti << ',' << p.m_frameNum << ',' << +p.m_subframeNum << ',' << +p.m_slotNum
++    << ',' << p.m_rbStart << ',' << p.m_rbEnd << ',' << +p.m_mcs << ',' << p.m_tbSize
++    << ',' << +p.m_rv << ',' << +p.m_ndi << ',' << p.m_sinr << ',' << p.m_sinrMin
++    << ',' << p.m_tbler << ',' << p.m_tblerSci2 << ',' << p.m_corrupt << ',' << p.m_sci2Corrupted << '\n';
++}
+ 
+ void
+ GetSlBitmapFromString (std::string slBitMapString, std::vector <std::bitset<1> > &slBitMapVector)
+@@ -634,6 +656,16 @@
+   bwpIdContainer.insert (bwpIdForGbrMcptt);
+ 
+   NetDeviceContainer allSlUesNetDeviceContainer = nrHelper->InstallUeDevice (nrNodes, allBwps);
++
++  if (ivb::Enabled ())
++    for (auto d = allSlUesNetDeviceContainer.Begin (); d != allSlUesNetDeviceContainer.End (); ++d)
++      {
++        auto phy = DynamicCast<NrUeNetDevice> (*d)->GetPhy (0)->GetSpectrumPhy ();
++        NS_ABORT_MSG_UNLESS (phy->TraceConnectWithoutContext ("RxPscchTraceUe",
++          MakeBoundCallback (&IvbCtrlTrace, (*d)->GetNode ()->GetId ())), "PSCCH trace missing");
++        NS_ABORT_MSG_UNLESS (phy->TraceConnectWithoutContext ("RxPsschTraceUe",
++          MakeBoundCallback (&IvbDataTrace, (*d)->GetNode ()->GetId ())), "PSSCH trace missing");
++      }
+ 
+   // When all the configuration is done, explicitly call UpdateConfig ()
+   for (auto it = allSlUesNetDeviceContainer.Begin (); it != allSlUesNetDeviceContainer.End (); ++it)
+@@ -982,6 +1014,14 @@
+         NS_FATAL_ERROR ("No technology recognized.");
+       }
+ 
++    if (ivb::Enabled ())
++      {
++        auto& f = ivb::File ("nodes.csv", "time_ns,vehicle,node,technology,rnti");
++        f << Simulator::Now ().GetNanoSeconds () << ',' << vehicleID << ','
++          << netDevice->GetNode ()->GetId () << ',' << (type == NodeType::NR ? "NR-V2X" : "DSRC")
++          << ',' << (nrDevice ? nrDevice->GetPhy (0)->GetRnti () : 0) << '\n';
++      }
++
+     if (type != NodeType::INTERFERING)
+       {
+         Ptr<BSContainer> bs_container = CreateObject<BSContainer>(vehID,StationType_passengerCar,sumoClient,false,sock);
+--- a/src/sionna/model/sionna-connection-handler.cc
++++ b/src/sionna/model/sionna-connection-handler.cc
+@@ -1,3 +1,4 @@
++#include "../../automotive/model/TxTracker/ivb-diagnostics.h"
+ #include "sionna-connection-handler.h"
+ 
+ namespace ns3 {
+@@ -102,7 +103,10 @@
+ int
+ sendMessageToSionna(const std::string& str) {
+   checkConnection(); 
+-  int send_statusCode = send(sionna_socket, str.c_str(), str.length(), 0);
++  std::string payload = str;
++  if (ivb::Enabled () && str.rfind ("CALC_REQUEST_", 0) == 0)
++    payload += ",DIAG_TIME_NS=" + std::to_string (Simulator::Now ().GetNanoSeconds ());
++  int send_statusCode = send(sionna_socket, payload.c_str(), payload.length(), 0);
+   if (send_statusCode == -1) {
+       perror("Error while sending details to Sionna");
+       NS_FATAL_ERROR("Error! Impossible to send string to Sionna via the UDP socket.");
+--- a/src/traci/model/traci-client.cc
++++ b/src/traci/model/traci-client.cc
+@@ -1,3 +1,4 @@
++#include "../../automotive/model/TxTracker/ivb-diagnostics.h"
+ /* -*- Mode:C++; c-file-style:"gnu"; indent-tabs-mode:nil; -*- */
+ 
+ /*
+@@ -376,11 +377,12 @@
+             // get corresponding ns3 node from map
+             Ptr<MobilityModel> mob = m_NodeMap.at(node_ID).second->GetObject<MobilityModel>();
+             // set ns3 node position with user defined altitude
+-            mob->SetPosition(Vector(pos.x, pos.y, m_altitude));
++            double ivbAltitude = ivb::AntennaHeight (node_ID, m_altitude);
++            mob->SetPosition(Vector(pos.x, pos.y, ivbAltitude));
+ 
+             if (m_sionna == true)
+             {
+-              Vector pos_for_sionna = Vector(pos.x, pos.y, m_altitude);
++              Vector pos_for_sionna = Vector(pos.x, pos.y, ivbAltitude);
+               double angle_for_sionna = this->TraCIAPI::vehicle.getAngle(node_ID);
+               double speed = this->TraCIAPI::vehicle.getSpeed(node_ID);
+               Vector vel_for_sionna = Vector(speed * cos(angle_for_sionna), speed * sin(angle_for_sionna), 0.0);

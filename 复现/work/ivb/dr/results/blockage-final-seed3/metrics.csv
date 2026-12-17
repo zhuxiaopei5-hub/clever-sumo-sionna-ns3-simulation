@@ -1,0 +1,17 @@
+B_only_positive,C_only_positive,both_negative,both_positive,category,disagreements,dr_all_matched,dr_positive_union,geometry_matched,matched,metric,positive_union,subset
+0,0,3,465,DSRC-to-NR,0,0.0,0.0,468,468,interferer_detection,465,all
+0,0,3,0,DSRC-to-NR,0,0.0,,468,3,interferer_detection,0,NLOSv
+0,0,3,144,DSRC-to-NR,0,0.0,0.0,468,147,interferer_detection,144,frequent_links
+684,0,0,20967,NR-to-DSRC,684,0.031592074269086876,0.031592074269086876,21651,21651,interferer_detection,21651,all
+684,0,0,0,NR-to-DSRC,684,1.0,1.0,21651,684,interferer_detection,684,NLOSv
+684,0,0,4335,NR-to-DSRC,684,0.13628212791392708,0.13628212791392708,21651,5019,interferer_detection,5019,frequent_links
+12,15,77,3824,PSCCH,27,0.006873727087576375,0.007011165930927032,3928,3928,sinr_decodability,3851,all
+0,0,0,0,PSCCH,0,,,3928,0,sinr_decodability,0,NLOSv
+2,0,64,2428,PSCCH,2,0.0008019246190858059,0.0008230452674897119,3928,2494,sinr_decodability,2430,frequent_links
+9,27,268,9362,PSSCH,36,0.0037243947858473,0.003830602255799106,9666,9666,sinr_decodability,9398,all
+0,0,0,0,PSSCH,0,,,9666,0,sinr_decodability,0,NLOSv
+1,7,154,5933,PSSCH,8,0.0013125512715340443,0.0013465746507322,9666,6095,sinr_decodability,5941,frequent_links
+14,6,41,3867,PSCCH,20,0.0050916496945010185,0.005145356315924878,,3928,actual_decoding,3887,all
+12,15,77,3824,PSCCH,27,0.006873727087576375,0.007011165930927032,,3928,sinr_decodability_same_payload,3851,all
+0,0,0,0,PSSCH,0,,,,0,actual_decoding,0,all
+0,0,0,0,PSSCH,0,,,,0,sinr_decodability_same_payload,0,all

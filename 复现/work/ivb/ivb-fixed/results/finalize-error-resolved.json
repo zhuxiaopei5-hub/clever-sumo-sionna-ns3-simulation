@@ -1,0 +1,7 @@
+{
+  "resolved": true,
+  "cause": "tracker slot labels differ from actual SUMO node binding",
+  "raw_logs_preserved": true,
+  "record": "history/finalize-error-first.txt",
+  "verification": "final-verification.json"
+}

@@ -1,0 +1,64 @@
+{
+  "case": "C",
+  "seed": 2,
+  "sim_time": 30.0,
+  "depth": 3,
+  "scene": "/workspace/ivb/dr/blockage-scene/sionna/scene.xml",
+  "scene_sha256": "065ca357ea51776cf6ef766b0eb560be2072b5f9ccc0e39a33e476bf6fb2b762",
+  "binary_sha256": "702bf5d47f84bf8074bb9d6c04d1dfc4a6a126e88ef1e7e866713447237aada6",
+  "binary_variant": "ns3-ivb-wide-capture",
+  "patch_manifest": [
+    {
+      "path": "src/automotive/model/TxTracker/txTracker.cc",
+      "before_sha256": "8ea77d039926a9d801226da0c954974b5d7a5e2fbf558f4c773d7aae2666c61a",
+      "after_sha256": "1f454c03a4ca91b49e044a90cbc2e48ce614f554957a303b5530a3b3eb080ee4"
+    },
+    {
+      "path": "src/nr/model/nr-spectrum-phy.cc",
+      "before_sha256": "4897815b436e50a2ab61078cb3ef0a904cb7bda5373c540a4adfd9b36b276861",
+      "after_sha256": "57c9d6be8cc1a345d8561cfe73fdd62e9ebf65c65144c9a7c91bcf9bad6bf193"
+    },
+    {
+      "path": "src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc",
+      "before_sha256": "fdf6399e3641147d88fb52dcfe737739b78604c90acd76fb0464654d69217caf",
+      "after_sha256": "e04c667bf5f79c6fe28db7fe8a0d3ccb0d81d81b50dd34dc540e3ba5f0c6850d"
+    },
+    {
+      "path": "src/sionna/model/sionna-connection-handler.cc",
+      "before_sha256": "4d0ade83bbba0a3236ba2cb15da2f9b8a912ca08254bd2441e760a39021427fe",
+      "after_sha256": "58eb9cbde9015b7fc254a025fb2a3e0bd0332c2f638aa7e6370f4bb67cf8791f"
+    },
+    {
+      "path": "src/traci/model/traci-client.cc",
+      "before_sha256": "8507ea8a4971b5f50a7782e30228e0a2c6ce92ac00690bbc2f9b12e5d9c360f1",
+      "after_sha256": "aee537051fe8f5d27ce4eb64d76627f013a7a1bfb8b7bae57cbb92b07b65bd56"
+    }
+  ],
+  "diagnostics": true,
+  "command": [
+    "/workspace/ivb/dr/ns3-ivb-wide-capture",
+    "--sim-time=30.0",
+    "--RngRun=2",
+    "--rx-log=/workspace/ivb/dr/runs/blockage-wide/C-seed2/rx.csv",
+    "--prr-prefix=/workspace/ivb/dr/runs/blockage-wide/C-seed2/prr",
+    "--altitude=1.8",
+    "--interference=true",
+    "--sionna=true",
+    "--sionna-local-machine=true",
+    "--sionna-server-ip=127.0.0.1"
+  ],
+  "started_utc": "2026-11-14T06:59:19.473641+00:00",
+  "sumo_version": "Eclipse SUMO sumo Version 1.18.0",
+  "settings": {
+    "NODE_ALTITUDE": "1.8",
+    "VAN3TWIN_ANTENNA_Z": "1.05",
+    "VAN3TWIN_NODE_Z_IS_ANTENNA": "1",
+    "VAN3TWIN_FIX_LOS": "1",
+    "VAN3TWIN_NO_VELOCITY": "1",
+    "VAN3TWIN_DRJIT_THREADS": "4",
+    "IVB_DIAG_DIR": "/workspace/ivb/dr/runs/blockage-wide/C-seed2",
+    "IVB_ANTENNA_HEIGHTS": "veh2:3.3",
+    "IVB_ANTENNA_OFFSETS": "{\"2\": 1.8}",
+    "VAN3TWIN_SCENE": "/workspace/ivb/dr/blockage-scene/sionna/scene.xml"
+  }
+}

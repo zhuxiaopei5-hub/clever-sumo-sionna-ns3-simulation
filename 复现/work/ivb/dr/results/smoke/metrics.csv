@@ -1,0 +1,13 @@
+B_only_positive,C_only_positive,both_negative,both_positive,category,disagreements,dr_all_matched,dr_positive_union,geometry_matched,matched,metric,positive_union,subset
+0,0,0,45,DSRC-to-NR,0,0.0,0.0,45,45,interferer_detection,45,all
+0,0,0,0,DSRC-to-NR,0,,,45,0,interferer_detection,0,NLOSv
+28,0,21,919,NR-to-DSRC,28,0.028925619834710745,0.029567053854276663,968,968,interferer_detection,947,all
+0,0,0,0,NR-to-DSRC,0,,,968,0,interferer_detection,0,NLOSv
+0,0,0,133,PSCCH,0,0.0,0.0,133,133,sinr_decodability,133,all
+0,0,0,0,PSCCH,0,,,133,0,sinr_decodability,0,NLOSv
+0,0,0,333,PSSCH,0,0.0,0.0,333,333,sinr_decodability,333,all
+0,0,0,0,PSSCH,0,,,333,0,sinr_decodability,0,NLOSv
+0,0,0,133,PSCCH,0,0.0,0.0,,133,actual_decoding,133,all
+0,0,0,133,PSCCH,0,0.0,0.0,,133,sinr_decodability_same_payload,133,all
+0,0,0,0,PSSCH,0,,,,0,actual_decoding,0,all
+0,0,0,0,PSSCH,0,,,,0,sinr_decodability_same_payload,0,all

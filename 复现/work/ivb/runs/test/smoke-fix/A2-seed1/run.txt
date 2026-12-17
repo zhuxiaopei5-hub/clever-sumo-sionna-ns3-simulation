@@ -1,0 +1,1 @@
+exit=0 wall=4s args: sim=8 rng=1 --interference=true --altitude=1.8

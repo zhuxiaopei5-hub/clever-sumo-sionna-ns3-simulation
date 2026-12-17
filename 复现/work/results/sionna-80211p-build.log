@@ -1,0 +1,59 @@
+[0/2] Re-checking globbed directories...
+[1/2] Building CXX object src/automotive/examples/CMakeFiles/v2v-cam-exchange-sionna-80211p.dir/v2v-cam-exchange-sionna-80211p.cc.o
+FAILED: src/automotive/examples/CMakeFiles/v2v-cam-exchange-sionna-80211p.dir/v2v-cam-exchange-sionna-80211p.cc.o 
+/usr/bin/c++ -DCMAKE_EXAMPLE_AS_TEST -DHAVE_GSL -DHAVE_LIBXML2 -DHAVE_SQLITE3 -DNS3_BUILD_PROFILE_OPTIMIZED -DNS3_ENABLE_EXAMPLES -DPROJECT_SOURCE_PATH=\"/home/sim/VaN3Twin/ns-3-dev\" -D__LINUX__ -I/usr -I/home/sim/VaN3Twin/ns-3-dev/build/include -I/usr/include/libxml2 -I/usr/include/python3.10 -isystem /usr/include/opencv4 -O3 -DNDEBUG -fPIE   -fno-semantic-interposition -fdiagnostics-color=always -Wall -march=native -mtune=native -std=gnu++17 -Winvalid-pch -include /home/sim/VaN3Twin/ns-3-dev/cmake-cache/CMakeFiles/stdlib_pch_exec.dir/cmake_pch.hxx -MD -MT src/automotive/examples/CMakeFiles/v2v-cam-exchange-sionna-80211p.dir/v2v-cam-exchange-sionna-80211p.cc.o -MF src/automotive/examples/CMakeFiles/v2v-cam-exchange-sionna-80211p.dir/v2v-cam-exchange-sionna-80211p.cc.o.d -o src/automotive/examples/CMakeFiles/v2v-cam-exchange-sionna-80211p.dir/v2v-cam-exchange-sionna-80211p.cc.o -c /home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc
+In file included from /usr/include/boost/math/tools/cxx03_warn.hpp:9,
+                 from /usr/include/boost/math/constants/constants.hpp:11,
+                 from /usr/include/boost/geometry/util/math.hpp:29,
+                 from /usr/include/boost/geometry/core/radian_access.hpp:33,
+                 from /usr/include/boost/geometry/geometry.hpp:51,
+                 from /usr/include/boost/geometry.hpp:17,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/ldm-utils.h:10,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/LDM.h:4,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/VRUdp.h:4,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/geonet.h:27,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/btp.h:3,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/caBasicService.h:9,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/BSContainer.h:4,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/BSMap.h:4,
+                 from /home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc:36:
+/usr/include/boost/detail/no_exceptions_support.hpp:17:1: note: ‘#pragma message: This header is deprecated. Use <boost/core/no_exceptions_support.hpp> instead.’
+   17 | BOOST_HEADER_DEPRECATED("<boost/core/no_exceptions_support.hpp>")
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc:53:70: error: ‘bitset’ is not a member of ‘std’
+   53 | GetSlBitmapFromString (std::string slBitMapString, std::vector <std::bitset<1> > &slBitMapVector)
+      |                                                                      ^~~~~~
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc:46:1: note: ‘std::bitset’ is defined in header ‘<bitset>’; did you forget to ‘#include <bitset>’?
+   45 | #include "ns3/sionna-helper.h"
+  +++ |+#include <bitset>
+   46 | #include <chrono>
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc:53:78: error: template argument 1 is invalid
+   53 | GetSlBitmapFromString (std::string slBitMapString, std::vector <std::bitset<1> > &slBitMapVector)
+      |                                                                              ^
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc:53:78: error: template argument 2 is invalid
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc:53:80: error: expected ‘,’ or ‘...’ before ‘>’ token
+   53 | GetSlBitmapFromString (std::string slBitMapString, std::vector <std::bitset<1> > &slBitMapVector)
+      |                                                                                ^
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc: In function ‘void GetSlBitmapFromString(std::string, int)’:
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc:76:7: error: ‘slBitMapVector’ was not declared in this scope
+   76 |       slBitMapVector.push_back (lookupTable[v] & 0x01);
+      |       ^~~~~~~~~~~~~~
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc: In function ‘void savePRRs(ns3::Ptr<ns3::MetricSupervisor>, uint64_t)’:
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc:127:21: warning: comparison of integer expressions of different signedness: ‘int’ and ‘uint64_t’ {aka ‘long unsigned int’} [-Wsign-compare]
+  127 |   for (int i = 1; i <= numberOfNodes; i++)
+      |                   ~~^~~~~~~~~~~~~~~~
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc: In function ‘int main(int, char**)’:
+/home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc:140:8: warning: unused variable ‘realtime’ [-Wunused-variable]
+  140 |   bool realtime = false;
+      |        ^~~~~~~~
+In file included from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/StationType.h:65,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/traci-client.h:43,
+                 from /home/sim/VaN3Twin/ns-3-dev/build/include/ns3/MetricSupervisor.h:8,
+                 from /home/sim/VaN3Twin/ns-3-dev/src/automotive/examples/v2v-cam-exchange-sionna-80211p.cc:34:
+/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/asn_internal.h: At global scope:
+/home/sim/VaN3Twin/ns-3-dev/build/include/ns3/asn_internal.h:89:33: warning: ‘void ASN_DEBUG(const char*, ...)’ defined but not used [-Wunused-function]
+   89 | static void CC_PRINTFLIKE(1, 2) ASN_DEBUG(const char *fmt, ...) { (void)fmt; }
+      |                                 ^~~~~~~~~
+ninja: build stopped: subcommand failed.
+Finished executing the following commands:
+cd cmake-cache; cmake --build . -j 1 --target v2v-cam-exchange-sionna-80211p ; cd ..

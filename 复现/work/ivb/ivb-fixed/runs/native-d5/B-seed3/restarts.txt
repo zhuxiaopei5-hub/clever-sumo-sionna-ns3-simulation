@@ -1,0 +1,1 @@
+23:45:50 server=1 reason=exit code -6 pending=CALC_REQUEST_LOS:veh3,veh1,DIAG_TIME_NS=42550082140

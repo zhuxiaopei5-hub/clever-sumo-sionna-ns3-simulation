@@ -16,7 +16,7 @@
 
 ## 从已有信道开始运行
 
-配置好匹配的 VaN3Twin / ns-3 SDK 后，在仓库根目录执行以下命令。环境配置和从源码构建 SDK 的方法见运行指南。
+配置好匹配的 VaN3Twin / ns-3 SDK 后，在仓库的 `创新/` 目录执行以下命令。环境配置和从源码构建 SDK 的方法见运行指南。
 
 ```bash
 python3 workspace/straight-road-monitor-v2/build.py

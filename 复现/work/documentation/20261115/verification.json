@@ -1,0 +1,38 @@
+{
+  "verified_at": "2026-11-15T15:03:58.438885+08:00",
+  "documents": [
+    {
+      "path": "/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/VaN3Twin复现结果总报告与曲线详解.md",
+      "sha256": "35e6d4686c00c41b8b9d1148f5a1846710735897d255dc78dd3ddb5a8170f99b",
+      "characters": 48076,
+      "lines": 749,
+      "links": 112,
+      "broken_local_links": 0,
+      "bash_blocks_syntax_checked": 0,
+      "python_heredocs_parsed": 0,
+      "images": 16
+    },
+    {
+      "path": "/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/VaN3Twin完整手动复现指南与源码说明.md",
+      "sha256": "1bfc255527fd0f59fb18db5fb7248976952fbe0f94b090ed68e9ac1c764570d4",
+      "characters": 71646,
+      "lines": 876,
+      "links": 188,
+      "broken_local_links": 0,
+      "bash_blocks_syntax_checked": 24,
+      "python_heredocs_parsed": 4,
+      "images": 0
+    }
+  ],
+  "core_source_files_with_hashes_and_documented_locations": 55,
+  "data_curve_figures_explained": 11,
+  "latest_panels_explained": 12,
+  "scene_images_explained": 5,
+  "final_metric_rows_independently_reviewed": 68,
+  "historical_metric_rows_independently_reviewed": 56,
+  "manual_summary_executed_with_existing_data_in_isolated_temporary_directory": true,
+  "manual_summary_equals_formal_aggregates": true,
+  "temporary_outputs_removed": true,
+  "new_simulations_started": 0,
+  "formal_experiment_data_modified": false
+}

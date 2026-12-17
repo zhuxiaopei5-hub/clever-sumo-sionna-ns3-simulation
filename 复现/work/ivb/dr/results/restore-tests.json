@@ -1,0 +1,18 @@
+{
+  "restored_exactly": {
+    "src/traci/model/traci-client.cc": true,
+    "src/sionna/model/sionna-connection-handler.cc": true,
+    "src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc": true,
+    "src/automotive/model/TxTracker/txTracker.cc": true,
+    "src/nr/model/nr-spectrum-phy.cc": true
+  },
+  "reapplied_exactly": {
+    "src/automotive/model/TxTracker/txTracker.cc": true,
+    "src/nr/model/nr-spectrum-phy.cc": true,
+    "src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc": true,
+    "src/sionna/model/sionna-connection-handler.cc": true,
+    "src/traci/model/traci-client.cc": true
+  },
+  "later_user_changes_protected": true,
+  "isolated_test_tree": "/tmp/ivb-restore-test-gmg6k2_g"
+}

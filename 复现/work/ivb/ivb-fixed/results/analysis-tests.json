@@ -1,0 +1,15 @@
+{
+  "tests": 16,
+  "passed": true,
+  "command": "python3 -m unittest test_fixed.py test_base_analysis.py",
+  "includes": [
+    "DR denominators",
+    "duplicate injection rejection",
+    "logical message identity and byte equality",
+    "active vehicle boundaries",
+    "receiver-based same-technology blockage grouping",
+    "unmatched category coverage",
+    "tracker slot labels versus actual node binding",
+    "reject reordered incomplete node binding"
+  ]
+}

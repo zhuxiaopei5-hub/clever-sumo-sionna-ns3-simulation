@@ -1,0 +1,6 @@
+{
+  "tests": 7,
+  "passed": true,
+  "command": "python3 -m unittest test_analysis.py",
+  "includes": "DR denominators, empty subsets, duplicate conflicts, per-direction/channel match coverage"
+}

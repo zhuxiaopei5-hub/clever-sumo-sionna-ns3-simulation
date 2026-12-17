@@ -1,0 +1,2 @@
+22:02:34 server=1 reason=exit code -6 pending=CALC_REQUEST_PATHGAIN:veh1,veh3
+22:41:32 server=2 reason=no reply in 300 s pending=CALC_REQUEST_PATHGAIN:veh3,veh1

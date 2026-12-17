@@ -1,0 +1,8 @@
+<routes>
+  <vType id="Car" accel="3" decel="6" length="4.4" width="1.8" height="1.5" maxSpeed="14"/>
+  <route id="ring" edges="s e n w" repeat="50"/>
+  <vehicle id="veh1" type="Car" depart="0" route="ring"/>
+  <vehicle id="veh2" type="Car" depart="10" route="ring"/>
+  <vehicle id="veh3" type="Car" depart="20" route="ring"/>
+  <vehicle id="veh4" type="Car" depart="30" route="ring"/>
+</routes>

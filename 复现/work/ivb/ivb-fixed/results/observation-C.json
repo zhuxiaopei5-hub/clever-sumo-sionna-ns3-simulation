@@ -1,0 +1,18 @@
+{
+  "case": "C",
+  "all_equal": true,
+  "files": {
+    "rx.csv": {
+      "on": "a7b48cd75759bd8b24782e61dcdea0c517d4f117769e90812a59e4f8dc2cde9b",
+      "off": "a7b48cd75759bd8b24782e61dcdea0c517d4f117769e90812a59e4f8dc2cde9b"
+    },
+    "prr_11p.csv": {
+      "on": "cd673f1fcf45487edb758b58a5fd547ee896423ca6487a0bbb1653c29a1dc1ac",
+      "off": "cd673f1fcf45487edb758b58a5fd547ee896423ca6487a0bbb1653c29a1dc1ac"
+    },
+    "prr_nrv2x.csv": {
+      "on": "96327a52c959a44a4229728c697f1d739a673f21803935109e3a8f54373e906b",
+      "off": "96327a52c959a44a4229728c697f1d739a673f21803935109e3a8f54373e906b"
+    }
+  }
+}

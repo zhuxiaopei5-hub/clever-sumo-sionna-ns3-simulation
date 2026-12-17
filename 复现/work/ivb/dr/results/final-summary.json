@@ -1,0 +1,725 @@
+[
+  {
+    "group": "main-final-50s",
+    "metric": "interferer_detection",
+    "category": "DSRC-to-NR",
+    "subset": "all",
+    "matched_total": 2673,
+    "seed_values": [
+      0.1332560834298957,
+      0.0963718820861678,
+      0.16594827586206898
+    ],
+    "seed_mean": 0.13185874712604417,
+    "positive_union_seed_mean": 0.16105074151051163
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "interferer_detection",
+    "category": "DSRC-to-NR",
+    "subset": "NLOSv",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "interferer_detection",
+    "category": "DSRC-to-NR",
+    "subset": "frequent_links",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "interferer_detection",
+    "category": "NR-to-DSRC",
+    "subset": "all",
+    "matched_total": 825037,
+    "seed_values": [
+      0.161864185600316,
+      0.1594776252716825,
+      0.16069968879097676
+    ],
+    "seed_mean": 0.16068049988765842,
+    "positive_union_seed_mean": 0.16707558357928426
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "interferer_detection",
+    "category": "NR-to-DSRC",
+    "subset": "NLOSv",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "interferer_detection",
+    "category": "NR-to-DSRC",
+    "subset": "frequent_links",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "sinr_decodability",
+    "category": "PSCCH",
+    "subset": "all",
+    "matched_total": 154061,
+    "seed_values": [
+      0.05987525987525988,
+      0.06296768030568381,
+      0.08708720507632163
+    ],
+    "seed_mean": 0.0699767150857551,
+    "positive_union_seed_mean": 0.07295549499669579
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "sinr_decodability",
+    "category": "PSCCH",
+    "subset": "NLOSv",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "sinr_decodability",
+    "category": "PSCCH",
+    "subset": "frequent_links",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "sinr_decodability",
+    "category": "PSSCH",
+    "subset": "all",
+    "matched_total": 382451,
+    "seed_values": [
+      0.06835848193872886,
+      0.07049428500484593,
+      0.09539182174958856
+    ],
+    "seed_mean": 0.07808152956438778,
+    "positive_union_seed_mean": 0.08254446599674573
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "sinr_decodability",
+    "category": "PSSCH",
+    "subset": "NLOSv",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "sinr_decodability",
+    "category": "PSSCH",
+    "subset": "frequent_links",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "actual_decoding",
+    "category": "PSCCH",
+    "subset": "all",
+    "matched_total": 154061,
+    "seed_values": [
+      0.021508221508221508,
+      0.021831714695112244,
+      0.023102764080702512
+    ],
+    "seed_mean": 0.02214756676134542,
+    "positive_union_seed_mean": 0.02271871380387164
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "sinr_decodability_same_payload",
+    "category": "PSCCH",
+    "subset": "all",
+    "matched_total": 154061,
+    "seed_values": [
+      0.05987525987525988,
+      0.06296768030568381,
+      0.08708720507632163
+    ],
+    "seed_mean": 0.0699767150857551,
+    "positive_union_seed_mean": 0.07295549499669579
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "actual_decoding",
+    "category": "PSSCH",
+    "subset": "all",
+    "matched_total": 313,
+    "seed_values": [
+      0.0,
+      0.0
+    ],
+    "seed_mean": 0.0,
+    "positive_union_seed_mean": 0.0
+  },
+  {
+    "group": "main-final-50s",
+    "metric": "sinr_decodability_same_payload",
+    "category": "PSSCH",
+    "subset": "all",
+    "matched_total": 392,
+    "seed_values": [
+      0.025252525252525252,
+      0.04639175257731959
+    ],
+    "seed_mean": 0.03582213891492242,
+    "positive_union_seed_mean": 0.03595097832947612
+  },
+  {
+    "group": "blockage-final",
+    "metric": "interferer_detection",
+    "category": "DSRC-to-NR",
+    "subset": "all",
+    "matched_total": 1422,
+    "seed_values": [
+      0.0022988505747126436,
+      0.0,
+      0.0
+    ],
+    "seed_mean": 0.0007662835249042146,
+    "positive_union_seed_mean": 0.0007662835249042146
+  },
+  {
+    "group": "blockage-final",
+    "metric": "interferer_detection",
+    "category": "DSRC-to-NR",
+    "subset": "NLOSv",
+    "matched_total": 42,
+    "seed_values": [
+      0.0,
+      0.0
+    ],
+    "seed_mean": 0.0,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "blockage-final",
+    "metric": "interferer_detection",
+    "category": "DSRC-to-NR",
+    "subset": "frequent_links",
+    "matched_total": 449,
+    "seed_values": [
+      0.006211180124223602,
+      0.0,
+      0.0
+    ],
+    "seed_mean": 0.0020703933747412005,
+    "positive_union_seed_mean": 0.0020703933747412005
+  },
+  {
+    "group": "blockage-final",
+    "metric": "interferer_detection",
+    "category": "NR-to-DSRC",
+    "subset": "all",
+    "matched_total": 63435,
+    "seed_values": [
+      0.029144698301113065,
+      0.031737089201877934,
+      0.031592074269086876
+    ],
+    "seed_mean": 0.030824620590692624,
+    "positive_union_seed_mean": 0.030824620590692624
+  },
+  {
+    "group": "blockage-final",
+    "metric": "interferer_detection",
+    "category": "NR-to-DSRC",
+    "subset": "NLOSv",
+    "matched_total": 1957,
+    "seed_values": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "seed_mean": 1.0,
+    "positive_union_seed_mean": 1.0
+  },
+  {
+    "group": "blockage-final",
+    "metric": "interferer_detection",
+    "category": "NR-to-DSRC",
+    "subset": "frequent_links",
+    "matched_total": 14541,
+    "seed_values": [
+      0.1292207792207792,
+      0.1379028967768258,
+      0.13628212791392708
+    ],
+    "seed_mean": 0.13446860130384403,
+    "positive_union_seed_mean": 0.13446860130384403
+  },
+  {
+    "group": "blockage-final",
+    "metric": "sinr_decodability",
+    "category": "PSCCH",
+    "subset": "all",
+    "matched_total": 11422,
+    "seed_values": [
+      0.014500683994528044,
+      0.0057306590257879654,
+      0.006873727087576375
+    ],
+    "seed_mean": 0.00903502336929746,
+    "positive_union_seed_mean": 0.009199674744022307
+  },
+  {
+    "group": "blockage-final",
+    "metric": "sinr_decodability",
+    "category": "PSCCH",
+    "subset": "NLOSv",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "blockage-final",
+    "metric": "sinr_decodability",
+    "category": "PSCCH",
+    "subset": "frequent_links",
+    "matched_total": 7317,
+    "seed_values": [
+      0.018867924528301886,
+      0.007383100902378999,
+      0.0008019246190858059
+    ],
+    "seed_mean": 0.009017650016588897,
+    "positive_union_seed_mean": 0.009174561741071542
+  },
+  {
+    "group": "blockage-final",
+    "metric": "sinr_decodability",
+    "category": "PSSCH",
+    "subset": "all",
+    "matched_total": 28379,
+    "seed_values": [
+      0.011878814298169137,
+      0.0053475935828877,
+      0.0037243947858473
+    ],
+    "seed_mean": 0.006983600888968045,
+    "positive_union_seed_mean": 0.007089669890931082
+  },
+  {
+    "group": "blockage-final",
+    "metric": "sinr_decodability",
+    "category": "PSSCH",
+    "subset": "NLOSv",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "blockage-final",
+    "metric": "sinr_decodability",
+    "category": "PSSCH",
+    "subset": "frequent_links",
+    "matched_total": 18115,
+    "seed_values": [
+      0.01175285426460712,
+      0.004617414248021108,
+      0.0013125512715340443
+    ],
+    "seed_mean": 0.005894273261387424,
+    "positive_union_seed_mean": 0.005981284820715155
+  },
+  {
+    "group": "blockage-final",
+    "metric": "actual_decoding",
+    "category": "PSCCH",
+    "subset": "all",
+    "matched_total": 11422,
+    "seed_values": [
+      0.016415868673050615,
+      0.014326647564469915,
+      0.0050916496945010185
+    ],
+    "seed_mean": 0.011944721977340516,
+    "positive_union_seed_mean": 0.012080359670117136
+  },
+  {
+    "group": "blockage-final",
+    "metric": "sinr_decodability_same_payload",
+    "category": "PSCCH",
+    "subset": "all",
+    "matched_total": 11422,
+    "seed_values": [
+      0.014500683994528044,
+      0.0057306590257879654,
+      0.006873727087576375
+    ],
+    "seed_mean": 0.00903502336929746,
+    "positive_union_seed_mean": 0.009199674744022307
+  },
+  {
+    "group": "blockage-final",
+    "metric": "actual_decoding",
+    "category": "PSSCH",
+    "subset": "all",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "blockage-final",
+    "metric": "sinr_decodability_same_payload",
+    "category": "PSSCH",
+    "subset": "all",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "interferer_detection",
+    "category": "DSRC-to-NR",
+    "subset": "all",
+    "matched_total": 909,
+    "seed_values": [
+      0.0,
+      0.030107526881720432,
+      0.01990049751243781
+    ],
+    "seed_mean": 0.016669341464719413,
+    "positive_union_seed_mean": 0.016669341464719413
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "interferer_detection",
+    "category": "DSRC-to-NR",
+    "subset": "NLOSv",
+    "matched_total": 18,
+    "seed_values": [
+      1.0,
+      1.0
+    ],
+    "seed_mean": 1.0,
+    "positive_union_seed_mean": 1.0
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "interferer_detection",
+    "category": "DSRC-to-NR",
+    "subset": "frequent_links",
+    "matched_total": 274,
+    "seed_values": [
+      0.0,
+      0.11570247933884298,
+      0.06557377049180328
+    ],
+    "seed_mean": 0.06042541661021542,
+    "positive_union_seed_mean": 0.06042541661021542
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "interferer_detection",
+    "category": "DSRC-to-NR",
+    "subset": "valid_paths",
+    "matched_total": 909,
+    "seed_values": [
+      0.0,
+      0.030107526881720432,
+      0.01990049751243781
+    ],
+    "seed_mean": 0.016669341464719413,
+    "positive_union_seed_mean": 0.016669341464719413
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "interferer_detection",
+    "category": "DSRC-to-NR",
+    "subset": "NLOSv_valid_paths",
+    "matched_total": 18,
+    "seed_values": [
+      1.0,
+      1.0
+    ],
+    "seed_mean": 1.0,
+    "positive_union_seed_mean": 1.0
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "interferer_detection",
+    "category": "NR-to-DSRC",
+    "subset": "all",
+    "matched_total": 66555,
+    "seed_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "seed_mean": 0.0,
+    "positive_union_seed_mean": 0.0
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "interferer_detection",
+    "category": "NR-to-DSRC",
+    "subset": "NLOSv",
+    "matched_total": 2997,
+    "seed_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "seed_mean": 0.0,
+    "positive_union_seed_mean": 0.0
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "interferer_detection",
+    "category": "NR-to-DSRC",
+    "subset": "frequent_links",
+    "matched_total": 22185,
+    "seed_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "seed_mean": 0.0,
+    "positive_union_seed_mean": 0.0
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "interferer_detection",
+    "category": "NR-to-DSRC",
+    "subset": "valid_paths",
+    "matched_total": 66555,
+    "seed_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "seed_mean": 0.0,
+    "positive_union_seed_mean": 0.0
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "interferer_detection",
+    "category": "NR-to-DSRC",
+    "subset": "NLOSv_valid_paths",
+    "matched_total": 2997,
+    "seed_values": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "seed_mean": 0.0,
+    "positive_union_seed_mean": 0.0
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "sinr_decodability",
+    "category": "PSCCH",
+    "subset": "all",
+    "matched_total": 12576,
+    "seed_values": [
+      0.019651741293532338,
+      0.02339319470699433,
+      0.018732654949121186
+    ],
+    "seed_mean": 0.020592530316549285,
+    "positive_union_seed_mean": 0.021051415975840565
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "sinr_decodability",
+    "category": "PSCCH",
+    "subset": "NLOSv",
+    "matched_total": 1154,
+    "seed_values": [
+      0.14246575342465753,
+      0.16539440203562342,
+      0.16161616161616163
+    ],
+    "seed_mean": 0.15649210569214753,
+    "positive_union_seed_mean": 0.15827988299951468
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "sinr_decodability",
+    "category": "PSCCH",
+    "subset": "frequent_links",
+    "matched_total": 8471,
+    "seed_values": [
+      0.02690909090909091,
+      0.03002472624514306,
+      0.022837370242214532
+    ],
+    "seed_mean": 0.02659039579881617,
+    "positive_union_seed_mean": 0.027200228749572706
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "sinr_decodability",
+    "category": "PSCCH",
+    "subset": "valid_paths",
+    "matched_total": 12576,
+    "seed_values": [
+      0.019651741293532338,
+      0.02339319470699433,
+      0.018732654949121186
+    ],
+    "seed_mean": 0.020592530316549285,
+    "positive_union_seed_mean": 0.021051415975840565
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "sinr_decodability",
+    "category": "PSCCH",
+    "subset": "NLOSv_valid_paths",
+    "matched_total": 1154,
+    "seed_values": [
+      0.14246575342465753,
+      0.16539440203562342,
+      0.16161616161616163
+    ],
+    "seed_mean": 0.15649210569214753,
+    "positive_union_seed_mean": 0.15827988299951468
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "sinr_decodability",
+    "category": "PSSCH",
+    "subset": "all",
+    "matched_total": 31208,
+    "seed_values": [
+      0.021924603174603173,
+      0.022078416444613627,
+      0.023728813559322035
+    ],
+    "seed_mean": 0.022577277726179613,
+    "positive_union_seed_mean": 0.022965019288786977
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "sinr_decodability",
+    "category": "PSSCH",
+    "subset": "NLOSv",
+    "matched_total": 2829,
+    "seed_values": [
+      0.17035398230088494,
+      0.15036045314109167,
+      0.15932914046121593
+    ],
+    "seed_mean": 0.1600145253010642,
+    "positive_union_seed_mean": 0.1627061206592397
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "sinr_decodability",
+    "category": "PSSCH",
+    "subset": "frequent_links",
+    "matched_total": 20944,
+    "seed_values": [
+      0.027842565597667637,
+      0.02302771855010661,
+      0.021705206412257056
+    ],
+    "seed_mean": 0.024191830186677102,
+    "positive_union_seed_mean": 0.024697752611166596
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "sinr_decodability",
+    "category": "PSSCH",
+    "subset": "valid_paths",
+    "matched_total": 31208,
+    "seed_values": [
+      0.021924603174603173,
+      0.022078416444613627,
+      0.023728813559322035
+    ],
+    "seed_mean": 0.022577277726179613,
+    "positive_union_seed_mean": 0.022965019288786977
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "sinr_decodability",
+    "category": "PSSCH",
+    "subset": "NLOSv_valid_paths",
+    "matched_total": 2829,
+    "seed_values": [
+      0.17035398230088494,
+      0.15036045314109167,
+      0.15932914046121593
+    ],
+    "seed_mean": 0.1600145253010642,
+    "positive_union_seed_mean": 0.1627061206592397
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "actual_decoding",
+    "category": "PSCCH",
+    "subset": "all",
+    "matched_total": 12576,
+    "seed_values": [
+      0.014925373134328358,
+      0.01275992438563327,
+      0.006012950971322849
+    ],
+    "seed_mean": 0.011232749497094826,
+    "positive_union_seed_mean": 0.01136087006124413
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "sinr_decodability_same_payload",
+    "category": "PSCCH",
+    "subset": "all",
+    "matched_total": 12576,
+    "seed_values": [
+      0.019651741293532338,
+      0.02339319470699433,
+      0.018732654949121186
+    ],
+    "seed_mean": 0.020592530316549285,
+    "positive_union_seed_mean": 0.021051415975840565
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "actual_decoding",
+    "category": "PSSCH",
+    "subset": "all",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  },
+  {
+    "group": "blockage-wall",
+    "metric": "sinr_decodability_same_payload",
+    "category": "PSSCH",
+    "subset": "all",
+    "matched_total": 0,
+    "seed_values": [],
+    "seed_mean": null,
+    "positive_union_seed_mean": null
+  }
+]

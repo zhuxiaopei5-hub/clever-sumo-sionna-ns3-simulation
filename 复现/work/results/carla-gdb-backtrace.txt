@@ -1,0 +1,1451 @@
+"on" or "off" expected.
+"on" or "off" expected.
+Signal        Stop	Print	Pass to program	Description
+SIGSEGV       Yes	Yes	No		Segmentation fault
+Starting program: /workspace/CARLA_0.9.12/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping CarlaUE4 -quality-level=Low -windowed -ResX=800 -ResY=600 -nosound
+warning: Error disabling address space randomization: Function not implemented
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x7b4d16bbf640 (LWP 5863)]
+[New Thread 0x7b4d163ff640 (LWP 5864)]
+[New Thread 0x7b4d1638f640 (LWP 5865)]
+[New Thread 0x7b4d15f18640 (LWP 5866)]
+[New Thread 0x7b4d155ff640 (LWP 5867)]
+[New Thread 0x7b4d1559e640 (LWP 5868)]
+[New Thread 0x7b4d1553d640 (LWP 5869)]
+[New Thread 0x7b4d154dc640 (LWP 5870)]
+[New Thread 0x7b4d151ff640 (LWP 5871)]
+[New Thread 0x7b4d1519e640 (LWP 5872)]
+[New Thread 0x7b4d1513d640 (LWP 5873)]
+[New Thread 0x7b4d14dff640 (LWP 5874)]
+[New Thread 0x7b4d14d9e640 (LWP 5875)]
+[New Thread 0x7b4d149ff640 (LWP 5876)]
+[New Thread 0x7b4d1499e640 (LWP 5877)]
+[New Thread 0x7b4d1493d640 (LWP 5878)]
+[New Thread 0x7b4d148dc640 (LWP 5879)]
+[New Thread 0x7b4d1356e640 (LWP 5880)]
+[New Thread 0x7b4d1350d640 (LWP 5881)]
+[New Thread 0x7b4d134ac640 (LWP 5882)]
+[New Thread 0x7b4d103db640 (LWP 5883)]
+[New Thread 0x7b4d1037a640 (LWP 5884)]
+[New Thread 0x7b4d10319640 (LWP 5885)]
+[New Thread 0x7b4d102b8640 (LWP 5886)]
+[New Thread 0x7b4d10257640 (LWP 5887)]
+[New Thread 0x7b4d101f6640 (LWP 5888)]
+[New Thread 0x7b4d10195640 (LWP 5889)]
+[New Thread 0x7b4d10134640 (LWP 5890)]
+[New Thread 0x7b4d100d3640 (LWP 5891)]
+[New Thread 0x7b4d10072640 (LWP 5892)]
+[New Thread 0x7b4d10011640 (LWP 5893)]
+[New Thread 0x7b4d0ffb0640 (LWP 5894)]
+[New Thread 0x7b4d0ff4f640 (LWP 5895)]
+[New Thread 0x7b4d0feee640 (LWP 5896)]
+[New Thread 0x7b4d1342f640 (LWP 5897)]
+[New Thread 0x7b4d119dd640 (LWP 5898)]
+[New Thread 0x7b4d119bc640 (LWP 5899)]
+[New Thread 0x7b4d1199b640 (LWP 5900)]
+[New Thread 0x7b4d1197a640 (LWP 5901)]
+[New Thread 0x7b4d11959640 (LWP 5902)]
+[New Thread 0x7b4d11938640 (LWP 5903)]
+[New Thread 0x7b4d11917640 (LWP 5904)]
+[New Thread 0x7b4d118f6640 (LWP 5905)]
+[New Thread 0x7b4d118d5640 (LWP 5906)]
+[New Thread 0x7b4d118b4640 (LWP 5907)]
+[New Thread 0x7b4d11893640 (LWP 5908)]
+[New Thread 0x7b4d11872640 (LWP 5909)]
+[Detaching after vfork from child process 5910]
+[New Thread 0x7b4d11851640 (LWP 5912)]
+[New Thread 0x7b4d11830640 (LWP 5913)]
+[New Thread 0x7b4d10fbe640 (LWP 5914)]
+[New Thread 0x7b4d10f9d640 (LWP 5915)]
+[New Thread 0x7b4d10f7c640 (LWP 5916)]
+[New Thread 0x7b4d10f5b640 (LWP 5917)]
+[New Thread 0x7b4d0d4da640 (LWP 5918)]
+[New Thread 0x7b4cd0d79640 (LWP 5919)]
+[New Thread 0x7b4ccbfff640 (LWP 5920)]
+[New Thread 0x7b4cc37ee640 (LWP 5921)]
+[New Thread 0x7b4cbaea5640 (LWP 5922)]
+[New Thread 0x7b4cddd7e640 (LWP 5923)]
+[New Thread 0x7b4cc3fff640 (LWP 5924)]
+[New Thread 0x7b4cde8af640 (LWP 5925)]
+[New Thread 0x7b4cde88e640 (LWP 5926)]
+[New Thread 0x7b4cddcfd640 (LWP 5927)]
+[New Thread 0x7b4cddcdc640 (LWP 5928)]
+[New Thread 0x7b4cddcbb640 (LWP 5929)]
+[New Thread 0x7b4cddc9a640 (LWP 5930)]
+[New Thread 0x7b4cdc8cf640 (LWP 5931)]
+[New Thread 0x7b4cdc8ae640 (LWP 5932)]
+[New Thread 0x7b4cdc88d640 (LWP 5933)]
+[New Thread 0x7b4cdc86c640 (LWP 5934)]
+[New Thread 0x7b4cdc84b640 (LWP 5935)]
+[New Thread 0x7b4cdc82a640 (LWP 5936)]
+[New Thread 0x7b4cdc809640 (LWP 5937)]
+[New Thread 0x7b4cb3fff640 (LWP 5938)]
+[New Thread 0x7b4cb17fe640 (LWP 5939)]
+[New Thread 0x7b4cb0ffd640 (LWP 5940)]
+[New Thread 0x7b4ca266c640 (LWP 5941)]
+[New Thread 0x7b4c9fc5d640 (LWP 5942)]
+[New Thread 0x7b4c8b870640 (LWP 5943)]
+[New Thread 0x7b4c7e1fb640 (LWP 5944)]
+[New Thread 0x7b4c7ba7d640 (LWP 5945)]
+[New Thread 0x7b4c7b27c640 (LWP 5946)]
+[New Thread 0x7b4c79e5e640 (LWP 5947)]
+[New Thread 0x7b4c7965d640 (LWP 5948)]
+[New Thread 0x7b4c721dd640 (LWP 5949)]
+[New Thread 0x7b4c7128d640 (LWP 5950)]
+[New Thread 0x7b4c70a8c640 (LWP 5951)]
+[New Thread 0x7b4c6f10e640 (LWP 5952)]
+[New Thread 0x7b4c5036a640 (LWP 5953)]
+[New Thread 0x7b4c4fb69640 (LWP 5954)]
+[New Thread 0x7b4c4f368640 (LWP 5955)]
+[New Thread 0x7b4c4eb67640 (LWP 5956)]
+[Thread 0x7b4cde8af640 (LWP 5925) exited]
+[Thread 0x7b4cc3fff640 (LWP 5924) exited]
+[New Thread 0x7b4cc3fff640 (LWP 5957)]
+[New Thread 0x7b4cde8af640 (LWP 5958)]
+[New Thread 0x7b4c4c41c640 (LWP 5959)]
+[Thread 0x7b4cbaea5640 (LWP 5922) exited]
+
+Thread 4 "TaskGraphNP 2" received signal SIGSEGV, Segmentation fault.
+[Switching to Thread 0x7b4d1638f640 (LWP 5865)]
+0x00000000053e0b35 in UTexture2D::GetNumResidentMips (this=0x7b4c767a8800) at Runtime/Engine/Private/Texture2D.cpp:213
+213	Runtime/Engine/Private/Texture2D.cpp: No such file or directory.
+#0  0x00000000053e0b35 in UTexture2D::GetNumResidentMips (this=0x7b4c767a8800) at Runtime/Engine/Private/Texture2D.cpp:213
+#1  0x000000000463d681 in FLandscapeRenderSystem::FetchHeightmapLODBiases (this=0x7b4c75300880) at Runtime/Landscape/Private/LandscapeRender.cpp:988
+#2  FLandscapeRenderSystem::FGetSectionLODBiasesTask::AnyThreadTask (this=<optimized out>) at Runtime/Landscape/Public/LandscapeRender.h:640
+#3  0x000000000465a53c in FLandscapeRenderSystem::FGetSectionLODBiasesTask::DoTask (this=0x7b4b6ffe89d0, CurrentThread=7, MyCompletionGraphEvent=...) at Runtime/Landscape/Public/LandscapeRender.h:645
+#4  TGraphTask<FLandscapeRenderSystem::FGetSectionLODBiasesTask>::ExecuteTask (this=0x7b4b6ffe89c0, NewTasks=..., CurrentThread=7) at Runtime/Core/Public/Async/TaskGraphInterfaces.h:886
+#5  0x0000000002fc16a9 in FBaseGraphTask::Execute (this=0x2e002f002e002e, NewTasks=..., CurrentThread=3801721) at Runtime/Core/Public/Async/TaskGraphInterfaces.h:524
+#6  FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1065
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fa300, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4c767a8800) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10460000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10460000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#12 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 96 (Thread 0x7b4c4c41c640 (LWP 5959) "WSI swapchain q"):
+#0  __futex_abstimed_wait_common64 (private=-1403874800, cancel=true, abstime=0x7b4c4c41b340, op=137, expected=0, futex_word=0x7b4cac529378) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=-1403874800, abstime=0x7b4c4c41b340, clockid=367621422, expected=0, futex_word=0x7b4cac529378) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cac529378, expected=expected@entry=0, clockid=clockid@entry=1, abstime=abstime@entry=0x7b4c4c41b340, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6ae5b in __pthread_cond_wait_common (abstime=0x7b4c4c41b340, clockid=1, mutex=0x7b4cac529328, cond=0x7b4cac529350) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_timedwait64 (cond=0x7b4cac529350, mutex=0x7b4cac529328, abstime=0x7b4c4c41b340) at ./nptl/pthread_cond_wait.c:652
+#5  0x00007b4cdbf9c87d in ?? () from /usr/lib/x86_64-linux-gnu/libvulkan_radeon.so
+#6  0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#7  0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 95 (Thread 0x7b4cde8af640 (LWP 5958) "RTHeartBeat 1"):
+#0  0x00007b4d15abc7b8 in __GI___clock_nanosleep (clock_id=clock_id@entry=0, flags=flags@entry=0, req=req@entry=0x7b4cde8ae230, rem=rem@entry=0x0) at ../sysdeps/unix/sysv/linux/clock_nanosleep.c:78
+#1  0x00007b4d15ac1637 in __GI___nanosleep (req=req@entry=0x7b4cde8ae230, rem=rem@entry=0x0) at ../sysdeps/unix/sysv/linux/nanosleep.c:25
+#2  0x00007b4d15af307f in usleep (useconds=<optimized out>) at ../sysdeps/posix/usleep.c:31
+#3  0x0000000002fec135 in FGenericPlatformProcess::SleepNoStats (Seconds=0) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:332
+#4  FGenericPlatformProcess::Sleep (Seconds=<optimized out>) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:324
+#5  0x00000000045b9eab in FRenderingThreadTickHeartbeat::Run (this=<optimized out>) at Runtime/RenderCore/Private/RenderingThread.cpp:584
+#6  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4bb3ce0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#7  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4bb3ce0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#8  0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 94 (Thread 0x7b4cc3fff640 (LWP 5957) "RenderThread 1"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fa5f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fa5f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fa5f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fa5a0, cond=0x7b4d135fa5c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fa5c8, mutex=0x7b4d135fa5a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fa580, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc3dda in FNamedTaskThread::ProcessTasksNamedThread (this=<optimized out>, QueueIndex=<optimized out>, bAllowStall=true) at Runtime/Core/Private/Async/TaskGraph.cpp:686
+#7  0x0000000002fc25ae in FNamedTaskThread::ProcessTasksUntilQuit (this=0x7b4d136684d0, QueueIndex=1) at Runtime/Core/Private/Async/TaskGraph.cpp:600
+#8  0x0000000002fc092e in FTaskGraphImplementation::ProcessThreadUntilRequestReturn (this=<optimized out>, CurrentThread=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1473
+#9  FTaskGraphImplementation::WaitUntilTasksComplete (this=0x7b4d136cf010, Tasks=..., CurrentThreadIfKnown=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1524
+#10 0x000000000265385c in FTaskGraphInterface::WaitUntilTaskCompletes (this=0x7b4d136cf010, Task=..., CurrentThreadIfKnown=ENamedThreads::ActualRenderingThread_Local) at Runtime/Core/Public/Async/TaskGraphInterfaces.h:383
+#11 0x000000000463c7d9 in FLandscapeRenderSystem::BeginRenderView (this=0x7b4c75300880, View=0x7b4c2d4f8010) at Runtime/Landscape/Private/LandscapeRender.cpp:877
+(More stack frames follow...)
+
+Thread 93 (Thread 0x7b4c4eb67640 (LWP 5956) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c84f77f98) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c84f77f98) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c84f77f98, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c84f77f38, cond=0x7b4c84f77f70) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c84f77f70, mutex=0x7b4c84f77f38) at ./nptl/pthread_cond_wait.c:627
+#5  0x00000000027a13d3 in boost::asio::detail::posix_event::wait<boost::asio::detail::conditionally_enabled_mutex::scoped_lock> (this=0x7b4c84f77f70, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/posix_event.hpp:106
+#6  boost::asio::detail::conditionally_enabled_event::wait (this=0x7b4c84f77f68, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/conditionally_enabled_event.hpp:89
+#7  boost::asio::detail::scheduler::do_run_one (this=0x7b4c84f77f00, lock=..., this_thread=..., ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:455
+#8  0x00000000027a0fd1 in boost::asio::detail::scheduler::run (this=0x7b4c84f77f00, ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:200
+#9  0x00000000027a0e46 in boost::asio::io_context::run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/impl/io_context.ipp:63
+#10 carla::ThreadPool::Run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:64
+#11 0x00000000027a0da7 in carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}::operator()() const (this=0x7b4c738c0de8) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:52
+(More stack frames follow...)
+
+Thread 92 (Thread 0x7b4c4f368640 (LWP 5955) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c84f77f9c) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c84f77f9c) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c84f77f9c, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c84f77f38, cond=0x7b4c84f77f70) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c84f77f70, mutex=0x7b4c84f77f38) at ./nptl/pthread_cond_wait.c:627
+#5  0x00000000027a13d3 in boost::asio::detail::posix_event::wait<boost::asio::detail::conditionally_enabled_mutex::scoped_lock> (this=0x7b4c84f77f70, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/posix_event.hpp:106
+#6  boost::asio::detail::conditionally_enabled_event::wait (this=0x7b4c84f77f68, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/conditionally_enabled_event.hpp:89
+#7  boost::asio::detail::scheduler::do_run_one (this=0x7b4c84f77f00, lock=..., this_thread=..., ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:455
+#8  0x00000000027a0fd1 in boost::asio::detail::scheduler::run (this=0x7b4c84f77f00, ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:200
+#9  0x00000000027a0e46 in boost::asio::io_context::run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/impl/io_context.ipp:63
+#10 carla::ThreadPool::Run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:64
+#11 0x00000000027a0da7 in carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}::operator()() const (this=0x7b4cbf7e0748) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:52
+(More stack frames follow...)
+
+Thread 91 (Thread 0x7b4c4fb69640 (LWP 5954) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c84f77f9c) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c84f77f9c) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c84f77f9c, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c84f77f38, cond=0x7b4c84f77f70) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c84f77f70, mutex=0x7b4c84f77f38) at ./nptl/pthread_cond_wait.c:627
+#5  0x00000000027a13d3 in boost::asio::detail::posix_event::wait<boost::asio::detail::conditionally_enabled_mutex::scoped_lock> (this=0x7b4c84f77f70, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/posix_event.hpp:106
+#6  boost::asio::detail::conditionally_enabled_event::wait (this=0x7b4c84f77f68, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/conditionally_enabled_event.hpp:89
+#7  boost::asio::detail::scheduler::do_run_one (this=0x7b4c84f77f00, lock=..., this_thread=..., ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:455
+#8  0x00000000027a0fd1 in boost::asio::detail::scheduler::run (this=0x7b4c84f77f00, ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:200
+#9  0x00000000027a0e46 in boost::asio::io_context::run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/impl/io_context.ipp:63
+#10 carla::ThreadPool::Run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:64
+#11 0x00000000027a0da7 in carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}::operator()() const (this=0x7b4c738c0958) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:52
+(More stack frames follow...)
+
+Thread 90 (Thread 0x7b4c5036a640 (LWP 5953) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c84f77f98) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c84f77f98) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c84f77f98, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c84f77f38, cond=0x7b4c84f77f70) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c84f77f70, mutex=0x7b4c84f77f38) at ./nptl/pthread_cond_wait.c:627
+#5  0x00000000027a13d3 in boost::asio::detail::posix_event::wait<boost::asio::detail::conditionally_enabled_mutex::scoped_lock> (this=0x7b4c84f77f70, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/posix_event.hpp:106
+#6  boost::asio::detail::conditionally_enabled_event::wait (this=0x7b4c84f77f68, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/conditionally_enabled_event.hpp:89
+#7  boost::asio::detail::scheduler::do_run_one (this=0x7b4c84f77f00, lock=..., this_thread=..., ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:455
+#8  0x00000000027a0fd1 in boost::asio::detail::scheduler::run (this=0x7b4c84f77f00, ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:200
+#9  0x00000000027a0e46 in boost::asio::io_context::run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/impl/io_context.ipp:63
+#10 carla::ThreadPool::Run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:64
+#11 0x00000000027a0da7 in carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}::operator()() const (this=0x7b4c943abf48) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:52
+(More stack frames follow...)
+
+Thread 89 (Thread 0x7b4c6f10e640 (LWP 5952) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c84f77f98) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c84f77f98) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c84f77f98, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c84f77f38, cond=0x7b4c84f77f70) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c84f77f70, mutex=0x7b4c84f77f38) at ./nptl/pthread_cond_wait.c:627
+#5  0x00000000027a13d3 in boost::asio::detail::posix_event::wait<boost::asio::detail::conditionally_enabled_mutex::scoped_lock> (this=0x7b4c84f77f70, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/posix_event.hpp:106
+#6  boost::asio::detail::conditionally_enabled_event::wait (this=0x7b4c84f77f68, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/conditionally_enabled_event.hpp:89
+#7  boost::asio::detail::scheduler::do_run_one (this=0x7b4c84f77f00, lock=..., this_thread=..., ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:455
+#8  0x00000000027a0fd1 in boost::asio::detail::scheduler::run (this=0x7b4c84f77f00, ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:200
+#9  0x00000000027a0e46 in boost::asio::io_context::run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/impl/io_context.ipp:63
+#10 carla::ThreadPool::Run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:64
+#11 0x00000000027a0da7 in carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}::operator()() const (this=0x7b4c738c0618) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:52
+(More stack frames follow...)
+
+Thread 88 (Thread 0x7b4c70a8c640 (LWP 5951) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c84f77f98) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c84f77f98) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c84f77f98, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c84f77f38, cond=0x7b4c84f77f70) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c84f77f70, mutex=0x7b4c84f77f38) at ./nptl/pthread_cond_wait.c:627
+#5  0x00000000027a13d3 in boost::asio::detail::posix_event::wait<boost::asio::detail::conditionally_enabled_mutex::scoped_lock> (this=0x7b4c84f77f70, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/posix_event.hpp:106
+#6  boost::asio::detail::conditionally_enabled_event::wait (this=0x7b4c84f77f68, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/conditionally_enabled_event.hpp:89
+#7  boost::asio::detail::scheduler::do_run_one (this=0x7b4c84f77f00, lock=..., this_thread=..., ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:455
+#8  0x00000000027a0fd1 in boost::asio::detail::scheduler::run (this=0x7b4c84f77f00, ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:200
+#9  0x00000000027a0e46 in boost::asio::io_context::run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/impl/io_context.ipp:63
+#10 carla::ThreadPool::Run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:64
+#11 0x00000000027a0da7 in carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}::operator()() const (this=0x7b4c738c0228) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:52
+(More stack frames follow...)
+
+Thread 87 (Thread 0x7b4c7128d640 (LWP 5950) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c84f77f98) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c84f77f98) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c84f77f98, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c84f77f38, cond=0x7b4c84f77f70) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c84f77f70, mutex=0x7b4c84f77f38) at ./nptl/pthread_cond_wait.c:627
+#5  0x00000000027a13d3 in boost::asio::detail::posix_event::wait<boost::asio::detail::conditionally_enabled_mutex::scoped_lock> (this=0x7b4c84f77f70, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/posix_event.hpp:106
+#6  boost::asio::detail::conditionally_enabled_event::wait (this=0x7b4c84f77f68, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/conditionally_enabled_event.hpp:89
+#7  boost::asio::detail::scheduler::do_run_one (this=0x7b4c84f77f00, lock=..., this_thread=..., ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:455
+#8  0x00000000027a0fd1 in boost::asio::detail::scheduler::run (this=0x7b4c84f77f00, ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:200
+#9  0x00000000027a0e46 in boost::asio::io_context::run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/impl/io_context.ipp:63
+#10 carla::ThreadPool::Run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:64
+#11 0x00000000027a0da7 in carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}::operator()() const (this=0x7b4c9525fe98) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:52
+(More stack frames follow...)
+
+Thread 86 (Thread 0x7b4c721dd640 (LWP 5949) "CarlaUE4-Linux-"):
+#0  0x00007b4d15afcebe in epoll_wait (epfd=19, events=0x7b4c721dbbc0, maxevents=128, timeout=-1) at ../sysdeps/unix/sysv/linux/epoll_wait.c:30
+#1  0x00000000027a170b in boost::asio::detail::epoll_reactor::run (this=0x7b4c94a37160, usec=<optimized out>, ops=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/epoll_reactor.ipp:471
+#2  0x00000000027a12f3 in boost::asio::detail::scheduler::do_run_one (this=0x7b4c84f77f00, lock=..., this_thread=..., ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:431
+#3  0x00000000027a0fd1 in boost::asio::detail::scheduler::run (this=0x7b4c84f77f00, ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:200
+#4  0x00000000027a0e46 in boost::asio::io_context::run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/impl/io_context.ipp:63
+#5  carla::ThreadPool::Run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:64
+#6  0x00000000027a0da7 in carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}::operator()() const (this=0x7b4cbf7e3b88) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:52
+#7  std::__1::__invoke<carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}>(carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}&&) (__f=...) at ThirdParty/Linux/LibCxx/include/c++/v1/type_traits:3539
+#8  std::__1::__thread_execute<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struct> >, carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}>(std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struct> >, carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}>&, std::__1::__tuple_indices<>) (__t=...) at ThirdParty/Linux/LibCxx/include/c++/v1/thread:273
+#9  std::__1::__thread_proxy<std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struct> >, carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}> >(void*) (__vp=0x7b4cbf7e3b80) at ThirdParty/Linux/LibCxx/include/c++/v1/thread:284
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 85 (Thread 0x7b4c7965d640 (LWP 5948) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c84f77f98) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c84f77f98) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c84f77f98, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c84f77f38, cond=0x7b4c84f77f70) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c84f77f70, mutex=0x7b4c84f77f38) at ./nptl/pthread_cond_wait.c:627
+#5  0x00000000027a13d3 in boost::asio::detail::posix_event::wait<boost::asio::detail::conditionally_enabled_mutex::scoped_lock> (this=0x7b4c84f77f70, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/posix_event.hpp:106
+#6  boost::asio::detail::conditionally_enabled_event::wait (this=0x7b4c84f77f68, lock=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/conditionally_enabled_event.hpp:89
+#7  boost::asio::detail::scheduler::do_run_one (this=0x7b4c84f77f00, lock=..., this_thread=..., ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:455
+#8  0x00000000027a0fd1 in boost::asio::detail::scheduler::run (this=0x7b4c84f77f00, ec=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/detail/impl/scheduler.ipp:200
+#9  0x00000000027a0e46 in boost::asio::io_context::run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/boost/asio/impl/io_context.ipp:63
+#10 carla::ThreadPool::Run (this=<optimized out>) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:64
+#11 0x00000000027a0da7 in carla::ThreadPool::AsyncRun(unsigned long)::{lambda()#1}::operator()() const (this=0x7b4c9525f098) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/ThreadPool.h:52
+(More stack frames follow...)
+
+Thread 84 (Thread 0x7b4c79e5e640 (LWP 5947) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c94a32e84) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c94a32e84) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c94a32e84, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c94a32e30, cond=0x7b4c94a32e58) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c94a32e58, mutex=0x7b4c94a32e30) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000005ba75f2 in void clmdep_asio::detail::posix_event::wait<clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex> >(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&) ()
+#6  0x0000000005ba6d49 in clmdep_asio::detail::task_io_service::do_run_one(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&, clmdep_asio::detail::task_io_service_thread_info&, std::__1::error_code const&) ()
+#7  0x0000000005ba68d9 in clmdep_asio::detail::task_io_service::run(std::__1::error_code&) ()
+#8  0x0000000005b9b3c1 in clmdep_asio::io_service::run() ()
+#9  0x0000000005b9ac4a in rpc::server::async_run(unsigned long)::$_0::operator()() const ()
+#10 0x0000000005b9abcd in decltype ((std::__1::forward<rpc::server::async_run(unsigned long)::$_0&>({parm#1}))()) std::__1::__invoke<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+#11 0x0000000005b9ab7d in void std::__1::__invoke_void_return_wrapper<void>::__call<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+(More stack frames follow...)
+
+Thread 83 (Thread 0x7b4c7b27c640 (LWP 5946) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c94a32e80) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c94a32e80) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c94a32e80, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c94a32e30, cond=0x7b4c94a32e58) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c94a32e58, mutex=0x7b4c94a32e30) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000005ba75f2 in void clmdep_asio::detail::posix_event::wait<clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex> >(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&) ()
+#6  0x0000000005ba6d49 in clmdep_asio::detail::task_io_service::do_run_one(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&, clmdep_asio::detail::task_io_service_thread_info&, std::__1::error_code const&) ()
+#7  0x0000000005ba68d9 in clmdep_asio::detail::task_io_service::run(std::__1::error_code&) ()
+#8  0x0000000005b9b3c1 in clmdep_asio::io_service::run() ()
+#9  0x0000000005b9ac4a in rpc::server::async_run(unsigned long)::$_0::operator()() const ()
+#10 0x0000000005b9abcd in decltype ((std::__1::forward<rpc::server::async_run(unsigned long)::$_0&>({parm#1}))()) std::__1::__invoke<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+#11 0x0000000005b9ab7d in void std::__1::__invoke_void_return_wrapper<void>::__call<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+(More stack frames follow...)
+
+Thread 82 (Thread 0x7b4c7ba7d640 (LWP 5945) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c94a32e80) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c94a32e80) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c94a32e80, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c94a32e30, cond=0x7b4c94a32e58) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c94a32e58, mutex=0x7b4c94a32e30) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000005ba75f2 in void clmdep_asio::detail::posix_event::wait<clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex> >(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&) ()
+#6  0x0000000005ba6d49 in clmdep_asio::detail::task_io_service::do_run_one(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&, clmdep_asio::detail::task_io_service_thread_info&, std::__1::error_code const&) ()
+#7  0x0000000005ba68d9 in clmdep_asio::detail::task_io_service::run(std::__1::error_code&) ()
+#8  0x0000000005b9b3c1 in clmdep_asio::io_service::run() ()
+#9  0x0000000005b9ac4a in rpc::server::async_run(unsigned long)::$_0::operator()() const ()
+#10 0x0000000005b9abcd in decltype ((std::__1::forward<rpc::server::async_run(unsigned long)::$_0&>({parm#1}))()) std::__1::__invoke<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+#11 0x0000000005b9ab7d in void std::__1::__invoke_void_return_wrapper<void>::__call<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+(More stack frames follow...)
+
+Thread 81 (Thread 0x7b4c7e1fb640 (LWP 5944) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c94a32e84) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c94a32e84) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c94a32e84, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c94a32e30, cond=0x7b4c94a32e58) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c94a32e58, mutex=0x7b4c94a32e30) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000005ba75f2 in void clmdep_asio::detail::posix_event::wait<clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex> >(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&) ()
+#6  0x0000000005ba6d49 in clmdep_asio::detail::task_io_service::do_run_one(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&, clmdep_asio::detail::task_io_service_thread_info&, std::__1::error_code const&) ()
+#7  0x0000000005ba68d9 in clmdep_asio::detail::task_io_service::run(std::__1::error_code&) ()
+#8  0x0000000005b9b3c1 in clmdep_asio::io_service::run() ()
+#9  0x0000000005b9ac4a in rpc::server::async_run(unsigned long)::$_0::operator()() const ()
+#10 0x0000000005b9abcd in decltype ((std::__1::forward<rpc::server::async_run(unsigned long)::$_0&>({parm#1}))()) std::__1::__invoke<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+#11 0x0000000005b9ab7d in void std::__1::__invoke_void_return_wrapper<void>::__call<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+(More stack frames follow...)
+
+Thread 80 (Thread 0x7b4c8b870640 (LWP 5943) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c766d4ae8) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c766d4ae8) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c766d4ae8, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c766d4a98, cond=0x7b4c766d4ac0) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c766d4ac0, mutex=0x7b4c766d4a98) at ./nptl/pthread_cond_wait.c:627
+#5  0x00000000068f148f in std::__1::condition_variable::wait(std::__1::unique_lock<std::__1::mutex>&) ()
+#6  0x00000000068f217b in std::__1::__assoc_sub_state::__sub_wait(std::__1::unique_lock<std::__1::mutex>&) ()
+#7  0x000000000274efac in std::__1::__assoc_state<carla::rpc::Response<carla::rpc::EpisodeSettings> >::move (this=0x7b4c766d4a80) at ThirdParty/Linux/LibCxx/include/c++/v1/future:692
+#8  0x000000000274e4df in std::__1::future<carla::rpc::Response<carla::rpc::EpisodeSettings> >::get (this=0x7b4c8b86e9c0) at ThirdParty/Linux/LibCxx/include/c++/v1/future:1175
+#9  carla::rpc::detail::FunctionWrapper<carla::rpc::Response<carla::rpc::EpisodeSettings> (*)()>::WrapSyncCall<FCarlaServer::FPimpl::BindActions()::$_22&>(boost::asio::io_context&, FCarlaServer::FPimpl::BindActions()::$_22&)::{lambda(carla::rpc::Metadata)#1}::operator()(carla::rpc::Metadata) const (this=<optimized out>, metadata=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/carla/rpc/Server.h:120
+#10 rpc::detail::call_helper<0ul>::call<carla::rpc::detail::FunctionWrapper<carla::rpc::Response<carla::rpc::EpisodeSettings> (*)()>::WrapSyncCall<FCarlaServer::FPimpl::BindActions()::$_22&>(boost::asio::io_context&, FCarlaServer::FPimpl::BindActions()::$_22&)::{lambda(carla::rpc::Metadata)#1}, carla::rpc::Metadata, carla::rpc::Metadata&>(carla::rpc::detail::FunctionWrapper<carla::rpc::Response<carla::rpc::EpisodeSettings> (*)()>::WrapSyncCall<FCarlaServer::FPimpl::BindActions()::$_22&>(boost::asio::io_context&, FCarlaServer::FPimpl::BindActions()::$_22&)::{lambda(carla::rpc::Metadata)#1}, std::__1::tuple<carla::rpc::Metadata>&, carla::rpc::Metadata&) (f=..., args_f=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/rpc/detail/call.h:75
+#11 rpc::detail::call_helper<1ul>::call<carla::rpc::detail::FunctionWrapper<carla::rpc::Response<carla::rpc::EpisodeSettings> (*)()>::WrapSyncCall<FCarlaServer::FPimpl::BindActions()::$_22&>(boost::asio::io_context&, FCarlaServer::FPimpl::BindActions()::$_22&)::{lambda(carla::rpc::Metadata)#1}, carla::rpc::Metadata>(carla::rpc::detail::FunctionWrapper<carla::rpc::Response<carla::rpc::EpisodeSettings> (*)()>::WrapSyncCall<FCarlaServer::FPimpl::BindActions()::$_22&>(boost::asio::io_context&, FCarlaServer::FPimpl::BindActions()::$_22&)::{lambda(carla::rpc::Metadata)#1}, std::__1::tuple<carla::rpc::Metadata>&) (f=..., args_t=...) at /home/jenkins/workspace/carla_0.9.12/Unreal/CarlaUE4/Plugins/Carla/CarlaDependencies/include/rpc/detail/call.h:56
+(More stack frames follow...)
+
+Thread 79 (Thread 0x7b4c9fc5d640 (LWP 5942) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c94a32e80) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c94a32e80) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c94a32e80, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c94a32e30, cond=0x7b4c94a32e58) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c94a32e58, mutex=0x7b4c94a32e30) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000005ba75f2 in void clmdep_asio::detail::posix_event::wait<clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex> >(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&) ()
+#6  0x0000000005ba6d49 in clmdep_asio::detail::task_io_service::do_run_one(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&, clmdep_asio::detail::task_io_service_thread_info&, std::__1::error_code const&) ()
+#7  0x0000000005ba68d9 in clmdep_asio::detail::task_io_service::run(std::__1::error_code&) ()
+#8  0x0000000005b9b3c1 in clmdep_asio::io_service::run() ()
+#9  0x0000000005b9ac4a in rpc::server::async_run(unsigned long)::$_0::operator()() const ()
+#10 0x0000000005b9abcd in decltype ((std::__1::forward<rpc::server::async_run(unsigned long)::$_0&>({parm#1}))()) std::__1::__invoke<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+#11 0x0000000005b9ab7d in void std::__1::__invoke_void_return_wrapper<void>::__call<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+(More stack frames follow...)
+
+Thread 78 (Thread 0x7b4ca266c640 (LWP 5941) "CarlaUE4-Linux-"):
+#0  0x00007b4d15afcebe in epoll_wait (epfd=15, events=0x7b4ca266aa00, maxevents=128, timeout=-1) at ../sysdeps/unix/sysv/linux/epoll_wait.c:30
+#1  0x0000000005ba70fa in clmdep_asio::detail::epoll_reactor::run(bool, clmdep_asio::detail::op_queue<clmdep_asio::detail::task_io_service_operation>&) ()
+#2  0x0000000005ba6c45 in clmdep_asio::detail::task_io_service::do_run_one(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&, clmdep_asio::detail::task_io_service_thread_info&, std::__1::error_code const&) ()
+#3  0x0000000005ba68d9 in clmdep_asio::detail::task_io_service::run(std::__1::error_code&) ()
+#4  0x0000000005b9b3c1 in clmdep_asio::io_service::run() ()
+#5  0x0000000005b9ac4a in rpc::server::async_run(unsigned long)::$_0::operator()() const ()
+#6  0x0000000005b9abcd in decltype ((std::__1::forward<rpc::server::async_run(unsigned long)::$_0&>({parm#1}))()) std::__1::__invoke<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+#7  0x0000000005b9ab7d in void std::__1::__invoke_void_return_wrapper<void>::__call<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+#8  0x0000000005b9ab4d in std::__1::__function::__alloc_func<rpc::server::async_run(unsigned long)::$_0, std::__1::allocator<rpc::server::async_run(unsigned long)::$_0>, void ()>::operator()() ()
+#9  0x0000000005b99c99 in std::__1::__function::__func<rpc::server::async_run(unsigned long)::$_0, std::__1::allocator<rpc::server::async_run(unsigned long)::$_0>, void ()>::operator()() ()
+#10 0x0000000005ba8635 in std::__1::__function::__value_func<void ()>::operator()() const ()
+#11 0x0000000005ba85f5 in std::__1::function<void ()>::operator()() const ()
+(More stack frames follow...)
+
+Thread 77 (Thread 0x7b4cb0ffd640 (LWP 5940) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c94a32e84) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c94a32e84) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c94a32e84, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c94a32e30, cond=0x7b4c94a32e58) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c94a32e58, mutex=0x7b4c94a32e30) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000005ba75f2 in void clmdep_asio::detail::posix_event::wait<clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex> >(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&) ()
+#6  0x0000000005ba6d49 in clmdep_asio::detail::task_io_service::do_run_one(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&, clmdep_asio::detail::task_io_service_thread_info&, std::__1::error_code const&) ()
+#7  0x0000000005ba68d9 in clmdep_asio::detail::task_io_service::run(std::__1::error_code&) ()
+#8  0x0000000005b9b3c1 in clmdep_asio::io_service::run() ()
+#9  0x0000000005b9ac4a in rpc::server::async_run(unsigned long)::$_0::operator()() const ()
+#10 0x0000000005b9abcd in decltype ((std::__1::forward<rpc::server::async_run(unsigned long)::$_0&>({parm#1}))()) std::__1::__invoke<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+#11 0x0000000005b9ab7d in void std::__1::__invoke_void_return_wrapper<void>::__call<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+(More stack frames follow...)
+
+Thread 76 (Thread 0x7b4cb17fe640 (LWP 5939) "CarlaUE4-Linux-"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4c94a32e80) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4c94a32e80) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4c94a32e80, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4c94a32e30, cond=0x7b4c94a32e58) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4c94a32e58, mutex=0x7b4c94a32e30) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000005ba75f2 in void clmdep_asio::detail::posix_event::wait<clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex> >(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&) ()
+#6  0x0000000005ba6d49 in clmdep_asio::detail::task_io_service::do_run_one(clmdep_asio::detail::scoped_lock<clmdep_asio::detail::posix_mutex>&, clmdep_asio::detail::task_io_service_thread_info&, std::__1::error_code const&) ()
+#7  0x0000000005ba68d9 in clmdep_asio::detail::task_io_service::run(std::__1::error_code&) ()
+#8  0x0000000005b9b3c1 in clmdep_asio::io_service::run() ()
+#9  0x0000000005b9ac4a in rpc::server::async_run(unsigned long)::$_0::operator()() const ()
+#10 0x0000000005b9abcd in decltype ((std::__1::forward<rpc::server::async_run(unsigned long)::$_0&>({parm#1}))()) std::__1::__invoke<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+#11 0x0000000005b9ab7d in void std::__1::__invoke_void_return_wrapper<void>::__call<rpc::server::async_run(unsigned long)::$_0&>(rpc::server::async_run(unsigned long)::$_0&) ()
+(More stack frames follow...)
+
+Thread 75 (Thread 0x7b4cb3fff640 (LWP 5938) "FAsyncPurge"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x7b4cb3ffe2e8, op=393, expected=0, futex_word=0x7b4cbe650e74) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x7b4cb3ffe2e8, clockid=0, expected=0, futex_word=0x7b4cbe650e74) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe650e74, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x7b4cb3ffe2e8, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6ae5b in __pthread_cond_wait_common (abstime=0x7b4cb3ffe2e8, clockid=0, mutex=0x7b4cbe650e20, cond=0x7b4cbe650e48) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_timedwait64 (cond=0x7b4cbe650e48, mutex=0x7b4cbe650e20, abstime=0x7b4cb3ffe2e8) at ./nptl/pthread_cond_wait.c:652
+#5  0x0000000002fecd28 in FPThreadEvent::Wait (this=0x7b4cbe650e00, WaitTime=15, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:422
+#6  0x00000000032af22a in FAsyncPurge::Run (this=0x7b4d0f259600) at Runtime/CoreUObject/Private/UObject/GarbageCollection.cpp:531
+#7  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e670000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#8  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e670000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#9  0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#10 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 74 (Thread 0x7b4cdc809640 (LWP 5937) "PoolThread 28"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4cbe845470) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4cbe845470) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe845470, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4cbe845420, cond=0x7b4cbe845448) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4cbe845448, mutex=0x7b4cbe845420) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4cbe845400, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4cbe845470) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e630000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e630000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 73 (Thread 0x7b4cdc82a640 (LWP 5936) "PoolThread 27"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4cbe8454f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4cbe8454f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe8454f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4cbe8454a0, cond=0x7b4cbe8454c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4cbe8454c8, mutex=0x7b4cbe8454a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4cbe845480, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4cbe8454f0) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e5f0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e5f0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 72 (Thread 0x7b4cdc84b640 (LWP 5935) "PoolThread 26"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4cbe845570) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4cbe845570) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe845570, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4cbe845520, cond=0x7b4cbe845548) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4cbe845548, mutex=0x7b4cbe845520) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4cbe845500, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4cbe845570) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e5b0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e5b0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 71 (Thread 0x7b4cdc86c640 (LWP 5934) "PoolThread 25"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4cbe8455f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4cbe8455f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe8455f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4cbe8455a0, cond=0x7b4cbe8455c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4cbe8455c8, mutex=0x7b4cbe8455a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4cbe845580, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4cbe8455f0) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e570000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e570000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 70 (Thread 0x7b4cdc88d640 (LWP 5933) "PoolThread 24"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4cbe845670) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4cbe845670) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe845670, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4cbe845620, cond=0x7b4cbe845648) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4cbe845648, mutex=0x7b4cbe845620) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4cbe845600, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4cbe845670) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e530000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e530000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 69 (Thread 0x7b4cdc8ae640 (LWP 5932) "PoolThread 23"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4cbe8456f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4cbe8456f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe8456f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4cbe8456a0, cond=0x7b4cbe8456c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4cbe8456c8, mutex=0x7b4cbe8456a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4cbe845680, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4cbe8456f0) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e4f0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e4f0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 68 (Thread 0x7b4cdc8cf640 (LWP 5931) "PoolThread 22"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4cbe845770) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4cbe845770) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe845770, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4cbe845720, cond=0x7b4cbe845748) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4cbe845748, mutex=0x7b4cbe845720) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4cbe845700, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4cbe845770) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e4b0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e4b0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 67 (Thread 0x7b4cddc9a640 (LWP 5930) "PoolThread 21"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4cbe8457f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4cbe8457f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe8457f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4cbe8457a0, cond=0x7b4cbe8457c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4cbe8457c8, mutex=0x7b4cbe8457a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4cbe845780, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4cbe8457f0) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e470000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e470000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 66 (Thread 0x7b4cddcbb640 (LWP 5929) "PoolThread 20"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4cbe845870) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4cbe845870) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe845870, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4cbe845820, cond=0x7b4cbe845848) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4cbe845848, mutex=0x7b4cbe845820) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4cbe845800, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4cbe845870) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e430000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e430000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 65 (Thread 0x7b4cddcdc640 (LWP 5928) "PoolThread 19"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4cbe8458f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4cbe8458f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe8458f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4cbe8458a0, cond=0x7b4cbe8458c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4cbe8458c8, mutex=0x7b4cbe8458a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4cbe845880, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4cbe8458f0) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e3f0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e3f0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 64 (Thread 0x7b4cddcfd640 (LWP 5927) "PoolThread 18"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4cbe845970) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4cbe845970) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe845970, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4cbe845920, cond=0x7b4cbe845948) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4cbe845948, mutex=0x7b4cbe845920) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4cbe845900, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4cbe845970) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e3b0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e3b0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 63 (Thread 0x7b4cde88e640 (LWP 5926) "PoolThread 17"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4cbe8459f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4cbe8459f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe8459f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4cbe8459a0, cond=0x7b4cbe8459c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4cbe8459c8, mutex=0x7b4cbe8459a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4cbe845980, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4cbe8459f0) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e370000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e370000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 60 (Thread 0x7b4cddd7e640 (LWP 5923) "RHIThread"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fa9f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fa9f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fa9f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fa9a0, cond=0x7b4d135fa9c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fa9c8, mutex=0x7b4d135fa9a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fa980, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc3dda in FNamedTaskThread::ProcessTasksNamedThread (this=<optimized out>, QueueIndex=<optimized out>, bAllowStall=true) at Runtime/Core/Private/Async/TaskGraph.cpp:686
+#7  0x0000000002fc25ae in FNamedTaskThread::ProcessTasksUntilQuit (this=0x7b4d1366a4c0, QueueIndex=0) at Runtime/Core/Private/Async/TaskGraph.cpp:600
+#8  0x00000000045b395c in FRHIThread::Run (this=<optimized out>) at Runtime/RenderCore/Private/RenderingThread.cpp:319
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e2b0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e2b0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 58 (Thread 0x7b4cc37ee640 (LWP 5921) "FMediaTicker"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4cbe349570) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4cbe349570) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4cbe349570, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4cbe349520, cond=0x7b4cbe349548) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4cbe349548, mutex=0x7b4cbe349520) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4cbe349500, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000004adcd89 in FEvent::Wait (this=0x7b4cbe349570) at Runtime/Core/Public/HAL/Event.h:74
+#7  FMediaTicker::Run (this=0x7b4cbe80e438) at Runtime/Media/Private/MediaTicker.cpp:42
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e270000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e270000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 57 (Thread 0x7b4ccbfff640 (LWP 5920) "CarlaUE:disk$0"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x2163d2d0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x2163d2d0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x2163d2d0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x2163d280, cond=0x2163d2a8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x2163d2a8, mutex=0x2163d280) at ./nptl/pthread_cond_wait.c:627
+#5  0x00007b4cdc06201d in ?? () from /usr/lib/x86_64-linux-gnu/libvulkan_radeon.so
+#6  0x00007b4cdc02419b in ?? () from /usr/lib/x86_64-linux-gnu/libvulkan_radeon.so
+#7  0x00007b4cdc061f4b in ?? () from /usr/lib/x86_64-linux-gnu/libvulkan_radeon.so
+#8  0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 56 (Thread 0x7b4cd0d79640 (LWP 5919) "CarlaUE:disk$0"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x216391d0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x216391d0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x216391d0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x21639180, cond=0x216391a8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x216391a8, mutex=0x21639180) at ./nptl/pthread_cond_wait.c:627
+#5  0x00007b4cd115d85d in ?? () from /usr/lib/x86_64-linux-gnu/libvulkan_intel.so
+#6  0x00007b4cd1148e4b in ?? () from /usr/lib/x86_64-linux-gnu/libvulkan_intel.so
+#7  0x00007b4cd115d78b in ?? () from /usr/lib/x86_64-linux-gnu/libvulkan_intel.so
+#8  0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 55 (Thread 0x7b4d0d4da640 (LWP 5918) "SDLTimer"):
+#0  __futex_abstimed_wait_common64 (private=<optimized out>, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x215c9e10) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=<optimized out>, abstime=0x0, clockid=0, expected=0, futex_word=0x215c9e10) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x215c9e10, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=<optimized out>) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a73b9f in do_futex_wait (sem=sem@entry=0x215c9e10, abstime=0x0, clockid=0) at ./nptl/sem_waitcommon.c:111
+#4  0x00007b4d15a73c38 in __new_sem_wait_slow64 (sem=sem@entry=0x215c9e10, abstime=0x0, clockid=0) at ./nptl/sem_waitcommon.c:183
+#5  0x00007b4d15a73cb1 in __new_sem_wait (sem=sem@entry=0x215c9e10) at ./nptl/sem_wait.c:42
+#6  0x000000000631f362 in SDL_SemWait_REAL (sem=<optimized out>) at /SDL-gui-backend/src/thread/pthread/SDL_syssem.c:95
+#7  SDL_SemWaitTimeout_REAL (sem=0x215c9e10, timeout=4294967295) at /SDL-gui-backend/src/thread/pthread/SDL_syssem.c:126
+#8  0x000000000627f219 in SDL_TimerThread (_data=_data@entry=0x6d0c540 <SDL_timer_data>) at /SDL-gui-backend/src/timer/SDL_timer.c:201
+#9  0x000000000627ebef in SDL_RunThread (thread=0x215c9e40) at /SDL-gui-backend/src/thread/SDL_thread.c:276
+#10 0x000000000631eaf9 in RunThread (data=<optimized out>) at /SDL-gui-backend/src/thread/pthread/SDL_systhread.c:78
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 54 (Thread 0x7b4d10f5b640 (LWP 5917) "PoolThread 16"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d0f1cfc70) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d0f1cfc70) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d0f1cfc70, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d0f1cfc20, cond=0x7b4d0f1cfc48) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d0f1cfc48, mutex=0x7b4d0f1cfc20) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d0f1cfc00, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d0f1cfc70) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e1b0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e1b0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 53 (Thread 0x7b4d10f7c640 (LWP 5916) "PoolThread 15"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d0f1cfcf4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d0f1cfcf4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d0f1cfcf4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d0f1cfca0, cond=0x7b4d0f1cfcc8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d0f1cfcc8, mutex=0x7b4d0f1cfca0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d0f1cfc80, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d0f1cfcf4) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e170000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e170000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 52 (Thread 0x7b4d10f9d640 (LWP 5915) "PoolThread 14"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d0f1cfd70) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d0f1cfd70) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d0f1cfd70, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d0f1cfd20, cond=0x7b4d0f1cfd48) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d0f1cfd48, mutex=0x7b4d0f1cfd20) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d0f1cfd00, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d0f1cfd70) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e130000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e130000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 51 (Thread 0x7b4d10fbe640 (LWP 5914) "PoolThread 13"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d0f1cfe74) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d0f1cfe74) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d0f1cfe74, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d0f1cfe20, cond=0x7b4d0f1cfe48) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d0f1cfe48, mutex=0x7b4d0f1cfe20) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d0f1cfe00, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d0f1cfe74) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e0f0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e0f0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 50 (Thread 0x7b4d11830640 (LWP 5913) "OnlineA-ance(1)"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x7b4d1182f2e8, op=393, expected=0, futex_word=0x7b4d0f1ce7f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x7b4d1182f2e8, clockid=6, expected=0, futex_word=0x7b4d0f1ce7f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d0f1ce7f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x7b4d1182f2e8, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6ae5b in __pthread_cond_wait_common (abstime=0x7b4d1182f2e8, clockid=0, mutex=0x7b4d0f1ce7a0, cond=0x7b4d0f1ce7c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_timedwait64 (cond=0x7b4d0f1ce7c8, mutex=0x7b4d0f1ce7a0, abstime=0x7b4d1182f2e8) at ./nptl/pthread_cond_wait.c:652
+#5  0x0000000002fecd28 in FPThreadEvent::Wait (this=0x7b4d0f1ce780, WaitTime=50, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:422
+#6  0x0000000002df3bdf in FOnlineAsyncTaskManager::Run (this=0x7b4d0f1f5500) at /home/jenkins/UnrealEngine_4.26/Engine/Plugins/Online/OnlineSubsystem/Source/Private/OnlineAsyncTaskManager.cpp:64
+#7  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e0b0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#8  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e0b0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#9  0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#10 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 49 (Thread 0x7b4d11851640 (LWP 5912) "HttpManager"):
+#0  0x00007b4d15abc7b8 in __GI___clock_nanosleep (clock_id=clock_id@entry=0, flags=flags@entry=0, req=req@entry=0x7b4d11850290, rem=rem@entry=0x0) at ../sysdeps/unix/sysv/linux/clock_nanosleep.c:78
+#1  0x00007b4d15ac1637 in __GI___nanosleep (req=req@entry=0x7b4d11850290, rem=rem@entry=0x0) at ../sysdeps/unix/sysv/linux/nanosleep.c:25
+#2  0x00007b4d15af307f in usleep (useconds=<optimized out>) at ../sysdeps/posix/usleep.c:31
+#3  0x000000000436ab64 in FHttpThread::Run (this=0x7b4d0f1e9700) at Runtime/Online/HTTP/Private/HttpThread.cpp:137
+#4  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0e070000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#5  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0e070000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#6  0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#7  0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 48 (Thread 0x7b4d11872640 (LWP 5909) "PoolThread 12"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d13ef2170) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d13ef2170) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d13ef2170, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d13ef2120, cond=0x7b4d13ef2148) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d13ef2148, mutex=0x7b4d13ef2120) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d13ef2100, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d13ef2170) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0dff0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0dff0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 47 (Thread 0x7b4d11893640 (LWP 5908) "PoolThread 11"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135ffc70) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135ffc70) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135ffc70, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135ffc20, cond=0x7b4d135ffc48) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135ffc48, mutex=0x7b4d135ffc20) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135ffc00, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d135ffc70) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0dfb0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0dfb0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 46 (Thread 0x7b4d118b4640 (LWP 5907) "PoolThread 10"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d13ef51f4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d13ef51f4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d13ef51f4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d13ef51a0, cond=0x7b4d13ef51c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d13ef51c8, mutex=0x7b4d13ef51a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d13ef5180, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d13ef51f4) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d0df70000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d0df70000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 45 (Thread 0x7b4d118d5640 (LWP 5906) "PoolThread 9"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135ffff4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135ffff4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135ffff4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fffa0, cond=0x7b4d135fffc8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fffc8, mutex=0x7b4d135fffa0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fff80, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d135ffff4) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10ea0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10ea0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 44 (Thread 0x7b4d118f6640 (LWP 5905) "PoolThread 8"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d13ef4170) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d13ef4170) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d13ef4170, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d13ef4120, cond=0x7b4d13ef4148) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d13ef4148, mutex=0x7b4d13ef4120) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d13ef4100, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d13ef4170) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10e60000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10e60000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 43 (Thread 0x7b4d11917640 (LWP 5904) "PoolThread 7"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d13ef6370) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d13ef6370) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d13ef6370, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d13ef6320, cond=0x7b4d13ef6348) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d13ef6348, mutex=0x7b4d13ef6320) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d13ef6300, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d13ef6370) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10e20000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10e20000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 42 (Thread 0x7b4d11938640 (LWP 5903) "PoolThread 6"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fec70) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fec70) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fec70, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fec20, cond=0x7b4d135fec48) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fec48, mutex=0x7b4d135fec20) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fec00, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d135fec70) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10de0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10de0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 41 (Thread 0x7b4d11959640 (LWP 5902) "PoolThread 5"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d13ef20f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d13ef20f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d13ef20f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d13ef20a0, cond=0x7b4d13ef20c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d13ef20c8, mutex=0x7b4d13ef20a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d13ef2080, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d13ef20f0) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10da0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10da0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 40 (Thread 0x7b4d1197a640 (LWP 5901) "PoolThread 4"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d13ef5270) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d13ef5270) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d13ef5270, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d13ef5220, cond=0x7b4d13ef5248) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d13ef5248, mutex=0x7b4d13ef5220) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d13ef5200, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d13ef5270) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10d60000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10d60000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 39 (Thread 0x7b4d1199b640 (LWP 5900) "PoolThread 3"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135ffcf0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135ffcf0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135ffcf0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135ffca0, cond=0x7b4d135ffcc8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135ffcc8, mutex=0x7b4d135ffca0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135ffc80, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d135ffcf0) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10d20000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10d20000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 38 (Thread 0x7b4d119bc640 (LWP 5899) "PoolThread 2"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d13ef30f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d13ef30f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d13ef30f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d13ef30a0, cond=0x7b4d13ef30c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d13ef30c8, mutex=0x7b4d13ef30a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d13ef3080, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d13ef30f0) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10ce0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10ce0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 37 (Thread 0x7b4d119dd640 (LWP 5898) "PoolThread 1"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135feaf0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135feaf0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135feaf0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135feaa0, cond=0x7b4d135feac8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135feac8, mutex=0x7b4d135feaa0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fea80, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d135feaf0) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10ca0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10ca0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 36 (Thread 0x7b4d1342f640 (LWP 5897) "PoolThread 0"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135f11f4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135f11f4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135f11f4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135f11a0, cond=0x7b4d135f11c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135f11c8, mutex=0x7b4d135f11a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135f1180, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000003022023 in FEvent::Wait (this=0x7b4d135f11f4) at Runtime/Core/Public/HAL/Event.h:74
+#7  FQueuedThread::Run (this=<optimized out>) at Runtime/Core/Private/HAL/ThreadingBase.cpp:980
+#8  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10c60000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#9  0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10c60000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#10 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#11 0x00007b4d15afd8e0 in clone3 () at ../sysdeps/unix/sysv/linux/x86_64/clone3.S:81
+
+Thread 35 (Thread 0x7b4d0feee640 (LWP 5896) "StatsThread"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fa8f4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fa8f4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fa8f4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fa8a0, cond=0x7b4d135fa8c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fa8c8, mutex=0x7b4d135fa8a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fa880, WaitTime=4294967295, bIgnoreThreadIdleStats=false) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc3dda in FNamedTaskThread::ProcessTasksNamedThread (this=<optimized out>, QueueIndex=<optimized out>, bAllowStall=true) at Runtime/Core/Private/Async/TaskGraph.cpp:686
+#7  0x0000000002fc25ae in FNamedTaskThread::ProcessTasksUntilQuit (this=0x7b4d13669ba0, QueueIndex=0) at Runtime/Core/Private/Async/TaskGraph.cpp:600
+#8  0x000000000315c617 in FStatsThread::Run (this=<optimized out>) at Runtime/Core/Private/Stats/Stats2.cpp:905
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10c20000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10c20000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 34 (Thread 0x7b4d0ff4f640 (LWP 5895) "TaskGraphBP 32"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fc6f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fc6f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fc6f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fc6a0, cond=0x7b4d135fc6c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fc6c8, mutex=0x7b4d135fc6a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fc680, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fc700, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fc6f0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10be0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10be0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 33 (Thread 0x7b4d0ffb0640 (LWP 5894) "TaskGraphBP 31"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fc7f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fc7f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fc7f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fc7a0, cond=0x7b4d135fc7c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fc7c8, mutex=0x7b4d135fc7a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fc780, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fc800, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fc7f0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10ba0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10ba0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 32 (Thread 0x7b4d10011640 (LWP 5893) "TaskGraphBP 30"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fc8f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fc8f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fc8f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fc8a0, cond=0x7b4d135fc8c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fc8c8, mutex=0x7b4d135fc8a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fc880, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fc900, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fc8f0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10b60000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10b60000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 31 (Thread 0x7b4d10072640 (LWP 5892) "TaskGraphBP 29"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fc9f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fc9f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fc9f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fc9a0, cond=0x7b4d135fc9c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fc9c8, mutex=0x7b4d135fc9a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fc980, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fca00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fc9f0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10b20000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10b20000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 30 (Thread 0x7b4d100d3640 (LWP 5891) "TaskGraphBP 28"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fcaf0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fcaf0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fcaf0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fcaa0, cond=0x7b4d135fcac8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fcac8, mutex=0x7b4d135fcaa0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fca80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fcb00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fcaf0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10ae0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10ae0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 29 (Thread 0x7b4d10134640 (LWP 5890) "TaskGraphBP 27"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fcbf0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fcbf0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fcbf0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fcba0, cond=0x7b4d135fcbc8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fcbc8, mutex=0x7b4d135fcba0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fcb80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fab00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fcbf0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10aa0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10aa0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 28 (Thread 0x7b4d10195640 (LWP 5889) "TaskGraphBP 26"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fabf0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fabf0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fabf0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135faba0, cond=0x7b4d135fabc8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fabc8, mutex=0x7b4d135faba0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fab80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fac00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fabf0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10a60000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10a60000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 27 (Thread 0x7b4d101f6640 (LWP 5888) "TaskGraphBP 25"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135facf0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135facf0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135facf0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135faca0, cond=0x7b4d135facc8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135facc8, mutex=0x7b4d135faca0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fac80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fad00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135facf0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10a20000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10a20000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 26 (Thread 0x7b4d10257640 (LWP 5887) "TaskGraphBP 24"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fadf0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fadf0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fadf0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fada0, cond=0x7b4d135fadc8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fadc8, mutex=0x7b4d135fada0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fad80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fae00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fadf0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d109e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d109e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 25 (Thread 0x7b4d102b8640 (LWP 5886) "TaskGraphBP 23"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135faef0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135faef0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135faef0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135faea0, cond=0x7b4d135faec8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135faec8, mutex=0x7b4d135faea0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fae80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135faf00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135faef0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d109a0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d109a0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 24 (Thread 0x7b4d10319640 (LWP 5885) "TaskGraphBP 22"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135faff0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135faff0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135faff0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fafa0, cond=0x7b4d135fafc8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fafc8, mutex=0x7b4d135fafa0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135faf80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fb000, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135faff0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10960000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10960000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 23 (Thread 0x7b4d1037a640 (LWP 5884) "TaskGraphHP 21"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fb0f4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fb0f4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fb0f4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fb0a0, cond=0x7b4d135fb0c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fb0c8, mutex=0x7b4d135fb0a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fb080, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fb100, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fb0f4) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10920000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10920000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 22 (Thread 0x7b4d103db640 (LWP 5883) "TaskGraphHP 20"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fb1f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fb1f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fb1f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fb1a0, cond=0x7b4d135fb1c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fb1c8, mutex=0x7b4d135fb1a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fb180, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fb200, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fb1f0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d108e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d108e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 21 (Thread 0x7b4d134ac640 (LWP 5882) "TaskGraphHP 19"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fb2f4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fb2f4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fb2f4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fb2a0, cond=0x7b4d135fb2c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fb2c8, mutex=0x7b4d135fb2a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fb280, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fb300, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fb2f4) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d108a0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d108a0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 20 (Thread 0x7b4d1350d640 (LWP 5881) "TaskGraphHP 18"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fb3f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fb3f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fb3f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fb3a0, cond=0x7b4d135fb3c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fb3c8, mutex=0x7b4d135fb3a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fb380, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fb400, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fb3f0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10860000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10860000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 19 (Thread 0x7b4d1356e640 (LWP 5880) "TaskGraphHP 17"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fb4f4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fb4f4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fb4f4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fb4a0, cond=0x7b4d135fb4c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fb4c8, mutex=0x7b4d135fb4a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fb480, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fb500, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fb4f4) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10820000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10820000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 18 (Thread 0x7b4d148dc640 (LWP 5879) "TaskGraphHP 16"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fb5f4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fb5f4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fb5f4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fb5a0, cond=0x7b4d135fb5c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fb5c8, mutex=0x7b4d135fb5a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fb580, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fb600, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fb5f4) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d107e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d107e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 17 (Thread 0x7b4d1493d640 (LWP 5878) "TaskGraphHP 15"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fb6f4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fb6f4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fb6f4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fb6a0, cond=0x7b4d135fb6c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fb6c8, mutex=0x7b4d135fb6a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fb680, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fb700, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fb6f4) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d107a0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d107a0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 16 (Thread 0x7b4d1499e640 (LWP 5877) "TaskGraphHP 14"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fb7f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fb7f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fb7f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fb7a0, cond=0x7b4d135fb7c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fb7c8, mutex=0x7b4d135fb7a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fb780, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fb800, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fb7f0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10760000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10760000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 15 (Thread 0x7b4d149ff640 (LWP 5876) "TaskGraphHP 13"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fb8f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fb8f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fb8f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fb8a0, cond=0x7b4d135fb8c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fb8c8, mutex=0x7b4d135fb8a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fb880, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fb900, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fb8f0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10720000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10720000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 14 (Thread 0x7b4d14d9e640 (LWP 5875) "TaskGraphHP 12"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fb9f4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fb9f4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fb9f4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fb9a0, cond=0x7b4d135fb9c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fb9c8, mutex=0x7b4d135fb9a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fb980, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fba00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fb9f4) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d106e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d106e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 13 (Thread 0x7b4d14dff640 (LWP 5874) "TaskGraphHP 11"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fbaf0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fbaf0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fbaf0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fbaa0, cond=0x7b4d135fbac8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fbac8, mutex=0x7b4d135fbaa0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fba80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fbb00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fbaf0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d106a0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d106a0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 12 (Thread 0x7b4d1513d640 (LWP 5873) "TaskGraphNP 10"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135f9af0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135f9af0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135f9af0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135f9aa0, cond=0x7b4d135f9ac8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135f9ac8, mutex=0x7b4d135f9aa0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135f9a80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135f9b00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135f9af0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10660000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10660000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 11 (Thread 0x7b4d1519e640 (LWP 5872) "TaskGraphNP 9"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135f9bf0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135f9bf0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135f9bf0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135f9ba0, cond=0x7b4d135f9bc8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135f9bc8, mutex=0x7b4d135f9ba0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135f9b80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135f9c00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135f9bf0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10620000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10620000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 10 (Thread 0x7b4d151ff640 (LWP 5871) "TaskGraphNP 8"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135f9cf0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135f9cf0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135f9cf0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135f9ca0, cond=0x7b4d135f9cc8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135f9cc8, mutex=0x7b4d135f9ca0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135f9c80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135f9d00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135f9cf0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d105e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d105e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 9 (Thread 0x7b4d154dc640 (LWP 5870) "TaskGraphNP 7"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135f9df4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135f9df4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135f9df4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135f9da0, cond=0x7b4d135f9dc8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135f9dc8, mutex=0x7b4d135f9da0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135f9d80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135f9e00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135f9df4) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d105a0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d105a0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 8 (Thread 0x7b4d1553d640 (LWP 5869) "TaskGraphNP 6"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135f9ef0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135f9ef0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135f9ef0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135f9ea0, cond=0x7b4d135f9ec8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135f9ec8, mutex=0x7b4d135f9ea0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135f9e80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135f9f00, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135f9ef0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10560000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10560000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 7 (Thread 0x7b4d1559e640 (LWP 5868) "TaskGraphNP 5"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135f9ff0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135f9ff0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135f9ff0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135f9fa0, cond=0x7b4d135f9fc8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135f9fc8, mutex=0x7b4d135f9fa0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135f9f80, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fa000, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135f9ff0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10520000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10520000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 6 (Thread 0x7b4d155ff640 (LWP 5867) "TaskGraphNP 4"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fa0f4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fa0f4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fa0f4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fa0a0, cond=0x7b4d135fa0c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fa0c8, mutex=0x7b4d135fa0a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fa080, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fa100, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fa0f4) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d104e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d104e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 5 (Thread 0x7b4d15f18640 (LWP 5866) "TaskGraphNP 3"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fa1f4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fa1f4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fa1f4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fa1a0, cond=0x7b4d135fa1c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fa1c8, mutex=0x7b4d135fa1a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fa180, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fa200, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fa1f4) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d104a0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d104a0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 4 (Thread 0x7b4d1638f640 (LWP 5865) "TaskGraphNP 2"):
+#0  0x00000000053e0b35 in UTexture2D::GetNumResidentMips (this=0x7b4c767a8800) at Runtime/Engine/Private/Texture2D.cpp:213
+#1  0x000000000463d681 in FLandscapeRenderSystem::FetchHeightmapLODBiases (this=0x7b4c75300880) at Runtime/Landscape/Private/LandscapeRender.cpp:988
+#2  FLandscapeRenderSystem::FGetSectionLODBiasesTask::AnyThreadTask (this=<optimized out>) at Runtime/Landscape/Public/LandscapeRender.h:640
+#3  0x000000000465a53c in FLandscapeRenderSystem::FGetSectionLODBiasesTask::DoTask (this=0x7b4b6ffe89d0, CurrentThread=7, MyCompletionGraphEvent=...) at Runtime/Landscape/Public/LandscapeRender.h:645
+#4  TGraphTask<FLandscapeRenderSystem::FGetSectionLODBiasesTask>::ExecuteTask (this=0x7b4b6ffe89c0, NewTasks=..., CurrentThread=7) at Runtime/Core/Public/Async/TaskGraphInterfaces.h:886
+#5  0x0000000002fc16a9 in FBaseGraphTask::Execute (this=0x2e002f002e002e, NewTasks=..., CurrentThread=3801721) at Runtime/Core/Public/Async/TaskGraphInterfaces.h:524
+#6  FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1065
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fa300, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4c767a8800) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10460000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10460000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 3 (Thread 0x7b4d163ff640 (LWP 5864) "TaskGraphNP 1"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fa3f0) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fa3f0) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fa3f0, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fa3a0, cond=0x7b4d135fa3c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fa3c8, mutex=0x7b4d135fa3a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fa380, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fa400, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fa3f0) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d10420000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d10420000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)
+
+Thread 2 (Thread 0x7b4d16bbf640 (LWP 5863) "TaskGraphNP 0"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x7b4d135fa4f4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (cancel=true, private=0, abstime=0x0, clockid=0, expected=0, futex_word=0x7b4d135fa4f4) at ./nptl/futex-internal.c:87
+#2  __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x7b4d135fa4f4, expected=expected@entry=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x00007b4d15a6aa01 in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x7b4d135fa4a0, cond=0x7b4d135fa4c8) at ./nptl/pthread_cond_wait.c:503
+#4  ___pthread_cond_wait (cond=0x7b4d135fa4c8, mutex=0x7b4d135fa4a0) at ./nptl/pthread_cond_wait.c:627
+#5  0x0000000002fecc8b in FPThreadEvent::Wait (this=0x7b4d135fa480, WaitTime=4294967295, bIgnoreThreadIdleStats=true) at Runtime/Core/Private/GenericPlatform/GenericPlatformProcess.cpp:413
+#6  0x0000000002fc1eb4 in FTaskThreadAnyThread::ProcessTasks (this=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:1038
+#7  0x0000000002fc0ca8 in FTaskThreadAnyThread::ProcessTasksUntilQuit (this=0x7b4d135fa500, QueueIndex=<optimized out>) at Runtime/Core/Private/Async/TaskGraph.cpp:887
+#8  0x0000000002fc0b99 in FTaskThreadBase::Run (this=0x7b4d135fa4f4) at Runtime/Core/Private/Async/TaskGraph.cpp:540
+#9  0x000000000301dd43 in FRunnableThreadPThread::Run (this=0x7b4d103e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.cpp:25
+#10 0x0000000002fffea0 in FRunnableThreadPThread::_ThreadProc (pThis=0x7b4d103e0000) at Runtime/Core/Private/HAL/PThreadRunnableThread.h:185
+#11 0x00007b4d15a6ba83 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+(More stack frames follow...)

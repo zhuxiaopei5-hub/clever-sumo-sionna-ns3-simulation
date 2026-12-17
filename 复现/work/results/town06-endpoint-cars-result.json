@@ -1,0 +1,10 @@
+{
+  "scene": "/workspace/town06-sionna/rf-dynamic-slots/scene.xml",
+  "antenna_height_above_carla_ground_m": 1.5,
+  "proxy_mesh_center_height_above_carla_ground_m": 0.9,
+  "empty_los": 1,
+  "tx_body_only_los": 0,
+  "both_endpoint_bodies_los": 0,
+  "endpoint_bodies_and_midpoint_blocker_los": 0,
+  "endpoint_bodies_blocker_aside_los": 0
+}

@@ -1,0 +1,2 @@
+18:11:10 attempt=1 code=143 server_died=1 stalled=1
+19:41:19 attempt=2 code=124 server_died=0 stalled=0

@@ -1,0 +1,2 @@
+OBSERVER_READY: waiting for new CARLA ticks; actors= [204, 214, 224, 234, 244, 245]
+OBSERVER_STOPPED: rows= 2394 output= /workspace/results/town06-4way-pilot-20s-metrics-20261102-114054/vehicle-state.csv

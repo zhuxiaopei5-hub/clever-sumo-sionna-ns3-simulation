@@ -1,0 +1,143 @@
+[
+  {
+    "group": "native-d5",
+    "case": "A3",
+    "seed": 1,
+    "restarts": 0,
+    "events": []
+  },
+  {
+    "group": "native-d5",
+    "case": "A3",
+    "seed": 2,
+    "restarts": 1,
+    "events": [
+      "21:55:17 server=1 reason=exit code -6 pending=CALC_REQUEST_DELAY:veh10,veh2,DIAG_TIME_NS=15450003054"
+    ]
+  },
+  {
+    "group": "native-d5",
+    "case": "A3",
+    "seed": 3,
+    "restarts": 0,
+    "events": []
+  },
+  {
+    "group": "native-d5",
+    "case": "B",
+    "seed": 1,
+    "restarts": 0,
+    "events": []
+  },
+  {
+    "group": "native-d5",
+    "case": "B",
+    "seed": 2,
+    "restarts": 0,
+    "events": []
+  },
+  {
+    "group": "native-d5",
+    "case": "B",
+    "seed": 3,
+    "restarts": 1,
+    "events": [
+      "23:45:50 server=1 reason=exit code -6 pending=CALC_REQUEST_LOS:veh3,veh1,DIAG_TIME_NS=42550082140"
+    ]
+  },
+  {
+    "group": "native-d5",
+    "case": "C",
+    "seed": 1,
+    "restarts": 0,
+    "events": []
+  },
+  {
+    "group": "native-d5",
+    "case": "C",
+    "seed": 2,
+    "restarts": 1,
+    "events": [
+      "22:27:57 server=1 reason=exit code -6 pending=CALC_REQUEST_LOS:veh3,veh7,DIAG_TIME_NS=33030082140"
+    ]
+  },
+  {
+    "group": "native-d5",
+    "case": "C",
+    "seed": 3,
+    "restarts": 1,
+    "events": [
+      "23:11:27 server=1 reason=exit code -6 pending=CALC_REQUEST_PATHGAIN:veh1,veh18,DIAG_TIME_NS=18551267858"
+    ]
+  },
+  {
+    "group": "urban-nlosv-d5",
+    "case": "A3",
+    "seed": 1,
+    "restarts": 0,
+    "events": []
+  },
+  {
+    "group": "urban-nlosv-d5",
+    "case": "A3",
+    "seed": 2,
+    "restarts": 0,
+    "events": []
+  },
+  {
+    "group": "urban-nlosv-d5",
+    "case": "A3",
+    "seed": 3,
+    "restarts": 4,
+    "events": [
+      "01:42:37 server=1 reason=exit code -6 pending=CALC_REQUEST_DELAY:veh6,veh2,DIAG_TIME_NS=6380012514",
+      "01:55:45 server=2 reason=exit code -6 pending=CALC_REQUEST_PATHGAIN:veh7,veh1,DIAG_TIME_NS=19025767858",
+      "02:05:41 server=3 reason=exit code -6 pending=CALC_REQUEST_PATHGAIN:veh5,veh1,DIAG_TIME_NS=25103000000",
+      "02:25:05 server=4 reason=exit code -6 pending=CALC_REQUEST_PATHGAIN:veh3,veh1,DIAG_TIME_NS=37921250000"
+    ]
+  },
+  {
+    "group": "urban-nlosv-d5",
+    "case": "B",
+    "seed": 1,
+    "restarts": 0,
+    "events": []
+  },
+  {
+    "group": "urban-nlosv-d5",
+    "case": "B",
+    "seed": 2,
+    "restarts": 0,
+    "events": []
+  },
+  {
+    "group": "urban-nlosv-d5",
+    "case": "B",
+    "seed": 3,
+    "restarts": 0,
+    "events": []
+  },
+  {
+    "group": "urban-nlosv-d5",
+    "case": "C",
+    "seed": 1,
+    "restarts": 0,
+    "events": []
+  },
+  {
+    "group": "urban-nlosv-d5",
+    "case": "C",
+    "seed": 2,
+    "restarts": 0,
+    "events": []
+  },
+  {
+    "group": "urban-nlosv-d5",
+    "case": "C",
+    "seed": 3,
+    "restarts": 1,
+    "events": [
+      "02:35:20 server=1 reason=exit code -6 pending=CALC_REQUEST_PATHGAIN:veh3,veh18,DIAG_TIME_NS=15522000000"
+    ]
+  }
+]

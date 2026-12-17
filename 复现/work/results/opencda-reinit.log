@@ -1,0 +1,13 @@
+OpenCDA Version: 0.1.3
+[91m Town06 is not found in your CARLA repo! Please download all town maps to your CARLA repo![0m
+Simulation finished.
+Traceback (most recent call last):
+  File "opencda.py", line 90, in <module>
+    main()
+  File "opencda.py", line 85, in main
+    scenario_runner(opt, scene_dict)
+  File "/home/sim/OpenCDA/opencda/scenario_testing/ms_van3t_example.py", line 39, in run_scenario
+    carla_port=opt.port)
+  File "/home/sim/OpenCDA/opencda/scenario_testing/utils/sim_api.py", line 205, in __init__
+    if not self.world:
+AttributeError: 'ScenarioManager' object has no attribute 'world'

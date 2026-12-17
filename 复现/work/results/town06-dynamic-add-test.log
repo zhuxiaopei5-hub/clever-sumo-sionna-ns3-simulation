@@ -1,0 +1,12 @@
+加载静态 Town06 场景……
+场景加载完成：3.40 秒；初始对象数：1
+Traceback (most recent call last):
+  File "/workspace/town06-sionna/test-town06-dynamic-add.py", line 45, in <module>
+    scene.add(car)
+  File "/home/sim/venvs/sionna101/lib/python3.10/site-packages/sionna/rt/scene.py", line 305, in add
+    raise ValueError(
+ValueError: Cannot add object of type <class 'sionna.rt.scene_object.SceneObject'> to the scene. The input must be a Transmitter, Receiver, or RadioMaterialBase.
+jit_registry_shutdown(): leaking 4 instances of type "mitsuba::BSDF".
+jit_registry_shutdown(): leaking 1 instances of type "mitsuba::Shape".
+jit_malloc_shutdown(): leaked
+ - host-async memory: 896 MiB in 7 allocations

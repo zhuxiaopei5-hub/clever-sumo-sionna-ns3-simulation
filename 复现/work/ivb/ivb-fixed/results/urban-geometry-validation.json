@@ -1,0 +1,147 @@
+{
+  "traffic_states_sampled": 43,
+  "NR_link_classifications": {
+    "LOS": 957,
+    "NLOSv": 109,
+    "NLOS-static": 869
+  },
+  "body_ground_height_max_error_m": 0.0,
+  "static_materials": {
+    "Plane": "itu_concrete",
+    "no-name-1": "itu_concrete"
+  },
+  "NR_links_with_vehicle_blockage": {
+    "veh1->veh5": {
+      "NLOSv": 4,
+      "LOS": 35,
+      "NLOS-static": 4
+    },
+    "veh1->veh9": {
+      "NLOS-static": 6,
+      "LOS": 36,
+      "NLOSv": 1
+    },
+    "veh1->veh15": {
+      "NLOS-static": 30,
+      "LOS": 12,
+      "NLOSv": 1
+    },
+    "veh1->veh17": {
+      "NLOSv": 2,
+      "LOS": 11,
+      "NLOS-static": 30
+    },
+    "veh3->veh5": {
+      "LOS": 34,
+      "NLOSv": 2,
+      "NLOS-static": 7
+    },
+    "veh3->veh9": {
+      "NLOS-static": 3,
+      "LOS": 39,
+      "NLOSv": 1
+    },
+    "veh3->veh11": {
+      "NLOS-static": 37,
+      "LOS": 5,
+      "NLOSv": 1
+    },
+    "veh3->veh15": {
+      "NLOS-static": 27,
+      "LOS": 15,
+      "NLOSv": 1
+    },
+    "veh5->veh7": {
+      "LOS": 21,
+      "NLOS-static": 19,
+      "NLOSv": 3
+    },
+    "veh5->veh11": {
+      "NLOS-static": 21,
+      "LOS": 19,
+      "NLOSv": 3
+    },
+    "veh5->veh13": {
+      "LOS": 25,
+      "NLOS-static": 17,
+      "NLOSv": 1
+    },
+    "veh5->veh15": {
+      "NLOS-static": 23,
+      "LOS": 19,
+      "NLOSv": 1
+    },
+    "veh7->veh11": {
+      "LOS": 40,
+      "NLOSv": 3
+    },
+    "veh7->veh13": {
+      "NLOS-static": 14,
+      "LOS": 22,
+      "NLOSv": 7
+    },
+    "veh7->veh15": {
+      "LOS": 42,
+      "NLOSv": 1
+    },
+    "veh7->veh17": {
+      "LOS": 27,
+      "NLOSv": 16
+    },
+    "veh7->veh19": {
+      "LOS": 35,
+      "NLOSv": 5,
+      "NLOS-static": 3
+    },
+    "veh9->veh11": {
+      "LOS": 10,
+      "NLOS-static": 30,
+      "NLOSv": 3
+    },
+    "veh9->veh15": {
+      "LOS": 19,
+      "NLOS-static": 23,
+      "NLOSv": 1
+    },
+    "veh9->veh17": {
+      "LOS": 15,
+      "NLOSv": 3,
+      "NLOS-static": 25
+    },
+    "veh11->veh13": {
+      "NLOS-static": 30,
+      "LOS": 12,
+      "NLOSv": 1
+    },
+    "veh11->veh15": {
+      "LOS": 41,
+      "NLOSv": 2
+    },
+    "veh11->veh17": {
+      "NLOS-static": 3,
+      "LOS": 29,
+      "NLOSv": 11
+    },
+    "veh13->veh15": {
+      "NLOS-static": 36,
+      "NLOSv": 1,
+      "LOS": 6
+    },
+    "veh13->veh17": {
+      "LOS": 16,
+      "NLOS-static": 14,
+      "NLOSv": 13
+    },
+    "veh15->veh17": {
+      "LOS": 20,
+      "NLOSv": 6,
+      "NLOS-static": 17
+    },
+    "veh17->veh19": {
+      "NLOS-static": 5,
+      "LOS": 23,
+      "NLOSv": 15
+    }
+  },
+  "note": "Offline direct-segment geometry validation on saved traffic states; not a radio-performance result or exact time-duration estimate."
+}

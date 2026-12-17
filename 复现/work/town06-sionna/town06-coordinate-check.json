@@ -1,0 +1,13 @@
+{
+  "source_waypoints": "town06-carla-road-points.json",
+  "road_geometry_source": "rf-compute/scene.xml; shape IDs starting mesh-Road_Road_Town06",
+  "sample_count": 2769,
+  "road_surface_meshes": 333,
+  "road_surface_triangles": 71498,
+  "best_mapping": "(x_carla, -y_carla, z_carla); meters",
+  "xy_covered_after_y_flip": 2748,
+  "coverage_percent": 99.2416,
+  "xy_covered_identity": 268,
+  "method": "XY point-in-triangle on exported road surfaces; barycentric tolerance 1e-5",
+  "scope": "Static coordinate check; 21 points not covered by this named road subset are not yet resolved; dynamic vehicle mapping and radio calibration not validated."
+}

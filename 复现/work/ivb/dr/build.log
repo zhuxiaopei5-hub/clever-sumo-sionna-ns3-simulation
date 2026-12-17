@@ -1,0 +1,7 @@
+[0/2] Re-checking globbed directories...
+[1/2] Building CXX object src/nr/CMakeFiles/libnr-obj.dir/model/nr-spectrum-phy.cc.o
+/home/sim/VaN3Twin/ns-3-dev/src/nr/model/nr-spectrum-phy.cc: In member function 'void ns3::NrSpectrumPhy::RxSlPscch(std::vector<unsigned int>)':
+/home/sim/VaN3Twin/ns-3-dev/src/nr/model/nr-spectrum-phy.cc:2091:15: warning: unused variable 'count' [-Wunused-variable]
+ 2091 |           int count = 0;
+      |               ^~~~~
+[2/2] Linking CXX shared library ../build/lib/libns3-dev-nr-optimized.so

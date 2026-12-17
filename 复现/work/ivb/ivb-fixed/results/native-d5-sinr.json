@@ -1,0 +1,62 @@
+{
+  "group": "/workspace/ivb/ivb-fixed/runs/native-d5",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "cohorts_by_seed": {
+    "1": [],
+    "2": [],
+    "3": []
+  },
+  "statistics": {
+    "A3": {
+      "nonfinite_excluded": {
+        "rx-pooled": 0,
+        "rx-nr": 0,
+        "pssch": 0
+      },
+      "sample_counts": {
+        "rx-pooled:all": 160233,
+        "rx-pooled:frequent": 0,
+        "rx-nr:all": 90525,
+        "rx-nr:frequent": 0,
+        "pssch:all": 278250,
+        "pssch:frequent": 0
+      }
+    },
+    "B": {
+      "nonfinite_excluded": {
+        "rx-pooled": 0,
+        "rx-nr": 0,
+        "pssch": 0
+      },
+      "sample_counts": {
+        "rx-pooled:all": 152364,
+        "rx-pooled:frequent": 0,
+        "rx-nr:all": 88352,
+        "rx-nr:frequent": 0,
+        "pssch:all": 278280,
+        "pssch:frequent": 0
+      }
+    },
+    "C": {
+      "nonfinite_excluded": {
+        "rx-pooled": 0,
+        "rx-nr": 0,
+        "pssch": 0
+      },
+      "sample_counts": {
+        "rx-pooled:all": 161885,
+        "rx-pooled:frequent": 0,
+        "rx-nr:all": 82724,
+        "rx-nr:frequent": 0,
+        "pssch:all": 251025,
+        "pssch:frequent": 0
+      }
+    }
+  },
+  "histogram_bin_width_db": 2,
+  "note": "Raw histograms; no Gaussian fitting. Successful packets and buffered PSSCH candidates are different populations."
+}

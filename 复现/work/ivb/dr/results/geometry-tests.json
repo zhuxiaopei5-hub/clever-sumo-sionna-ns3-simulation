@@ -1,0 +1,23 @@
+{
+  "vehicle_blocked": {
+    "classification": "NLOSv",
+    "blockers": [
+      2
+    ],
+    "static_shapes": []
+  },
+  "truck_moved_clear": {
+    "classification": "LOS",
+    "blockers": [],
+    "static_shapes": []
+  },
+  "static_building": {
+    "classification": "NLOS-static",
+    "blockers": [],
+    "static_shapes": [
+      "merged-shapes"
+    ]
+  },
+  "nested_zero_padded_path_counts": "passed",
+  "audit_version": 2
+}

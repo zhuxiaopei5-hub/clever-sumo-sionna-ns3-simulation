@@ -1,0 +1,360 @@
+Number of vehicles: 6
+Datarate: OfdmRate12MbpsBW10MHz
+OpenCDAClient::startSimulation()
+I do have a GRPC_CHANNEL_CONNECTING in WHILE -> 1
+I do have a GRPC_CHANNEL_READY in WHILE -> 2
+No socket connection to Sionna detected, establishing now... 
+Establishing local connection to Sionna at localhost:8103...
+SUCCESS! ns-3 is now locally connected to Sionna
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 413, rx_id: 412, ns3_pathgain: -77.8351, sionna_pathgain: -68.714, LOS: [True]
+ns3_ms: 0.000039, sionna_ms: 0.000039, tx_id: 413, rx_id: 402, ns3_pathgain: -79.9589, sionna_pathgain: -71.8688, LOS: [True]
+ns3_ms: 0.000074, sionna_ms: 0.000074, tx_id: 413, rx_id: 392, ns3_pathgain: -88.1622, sionna_pathgain: -81.1282, LOS: [True]
+ns3_ms: 0.000134, sionna_ms: 0.000134, tx_id: 413, rx_id: 382, ns3_pathgain: -95.9133, sionna_pathgain: -95.7101, LOS: [True]
+ns3_ms: 0.000229, sionna_ms: 0.000229, tx_id: 413, rx_id: 372, ns3_pathgain: -102.924, sionna_pathgain: -95.9357, LOS: [True]
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 412, rx_id: 413, ns3_pathgain: -77.8351, sionna_pathgain: -68.714, LOS: [True]
+ns3_ms: 0.000024, sionna_ms: 0.000024, tx_id: 412, rx_id: 402, ns3_pathgain: -73.6423, sionna_pathgain: -66.5655, LOS: [True]
+ns3_ms: 0.000040, sionna_ms: 0.000040, tx_id: 412, rx_id: 392, ns3_pathgain: -80.3223, sionna_pathgain: -72.6875, LOS: [True]
+ns3_ms: 0.000165, sionna_ms: 0.000165, tx_id: 412, rx_id: 382, ns3_pathgain: -98.6841, sionna_pathgain: -112.957, LOS: [True]
+ns3_ms: 0.000260, sionna_ms: 0.000260, tx_id: 412, rx_id: 372, ns3_pathgain: -104.577, sionna_pathgain: -85.6721, LOS: [True]
+ns3_ms: 0.000039, sionna_ms: 0.000039, tx_id: 402, rx_id: 413, ns3_pathgain: -79.9589, sionna_pathgain: -72.7005, LOS: [True]
+ns3_ms: 0.000024, sionna_ms: 0.000024, tx_id: 402, rx_id: 412, ns3_pathgain: -73.6423, sionna_pathgain: -66.5655, LOS: [True]
+ns3_ms: 0.000048, sionna_ms: 0.000048, tx_id: 402, rx_id: 392, ns3_pathgain: -82.504, sionna_pathgain: -74.3365, LOS: [True]
+ns3_ms: 0.000171, sionna_ms: 0.000171, tx_id: 402, rx_id: 382, ns3_pathgain: -99.1659, sionna_pathgain: -116.425, LOS: [True]
+ns3_ms: 0.000267, sionna_ms: 0.000267, tx_id: 402, rx_id: 372, ns3_pathgain: -104.936, sionna_pathgain: -94.2191, LOS: [True]
+ns3_ms: 0.000074, sionna_ms: 0.000074, tx_id: 392, rx_id: 413, ns3_pathgain: -88.1622, sionna_pathgain: -81.128, LOS: [True]
+ns3_ms: 0.000040, sionna_ms: 0.000040, tx_id: 392, rx_id: 412, ns3_pathgain: -80.3223, sionna_pathgain: -72.6874, LOS: [True]
+ns3_ms: 0.000048, sionna_ms: 0.000048, tx_id: 392, rx_id: 402, ns3_pathgain: -82.504, sionna_pathgain: -74.3365, LOS: [True]
+ns3_ms: 0.000205, sionna_ms: 0.000205, tx_id: 392, rx_id: 382, ns3_pathgain: -101.481, sionna_pathgain: -85.2606, LOS: [True]
+ns3_ms: 0.000298, sionna_ms: 0.000298, tx_id: 392, rx_id: 372, ns3_pathgain: -106.394, sionna_pathgain: -94.2859, LOS: [True]
+ns3_ms: 0.000134, sionna_ms: 0.000134, tx_id: 382, rx_id: 413, ns3_pathgain: -95.9133, sionna_pathgain: -95.7102, LOS: [True]
+ns3_ms: 0.000165, sionna_ms: 0.000165, tx_id: 382, rx_id: 412, ns3_pathgain: -98.6841, sionna_pathgain: -112.958, LOS: [True]
+ns3_ms: 0.000171, sionna_ms: 0.000171, tx_id: 382, rx_id: 402, ns3_pathgain: -99.1659, sionna_pathgain: -116.426, LOS: [True]
+ns3_ms: 0.000205, sionna_ms: 0.000205, tx_id: 382, rx_id: 392, ns3_pathgain: -101.481, sionna_pathgain: -85.2602, LOS: [True]
+ns3_ms: 0.000096, sionna_ms: 0.000096, tx_id: 382, rx_id: 372, ns3_pathgain: -91.5591, sionna_pathgain: -85.8358, LOS: [True]
+ns3_ms: 0.000229, sionna_ms: 0.000229, tx_id: 372, rx_id: 413, ns3_pathgain: -102.924, sionna_pathgain: -99.6082, LOS: [True]
+ns3_ms: 0.000260, sionna_ms: 0.000260, tx_id: 372, rx_id: 412, ns3_pathgain: -104.577, sionna_pathgain: -97.9098, LOS: [True]
+ns3_ms: 0.000267, sionna_ms: 0.000267, tx_id: 372, rx_id: 402, ns3_pathgain: -104.936, sionna_pathgain: -97.5286, LOS: [True]
+ns3_ms: 0.000298, sionna_ms: 0.000298, tx_id: 372, rx_id: 392, ns3_pathgain: -106.394, sionna_pathgain: -86.8833, LOS: [True]
+ns3_ms: 0.000096, sionna_ms: 0.000096, tx_id: 372, rx_id: 382, ns3_pathgain: -91.5591, sionna_pathgain: -85.8358, LOS: [True]
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 412, rx_id: 413, ns3_pathgain: -77.8345, sionna_pathgain: -68.714, LOS: [True]
+ns3_ms: 0.000024, sionna_ms: 0.000024, tx_id: 412, rx_id: 402, ns3_pathgain: -73.6211, sionna_pathgain: -66.5655, LOS: [True]
+ns3_ms: 0.000040, sionna_ms: 0.000040, tx_id: 412, rx_id: 392, ns3_pathgain: -80.275, sionna_pathgain: -72.6875, LOS: [True]
+ns3_ms: 0.000165, sionna_ms: 0.000165, tx_id: 412, rx_id: 382, ns3_pathgain: -98.6962, sionna_pathgain: -112.957, LOS: [True]
+ns3_ms: 0.000261, sionna_ms: 0.000260, tx_id: 412, rx_id: 372, ns3_pathgain: -104.654, sionna_pathgain: -85.6721, LOS: [True]
+[0.13777] 402 received a new CAM from vehicle 412 --> GeoPosition: [0.0030813, -0.0012651] CartesianPosition: [343.009, 140.83]
+[0.13777] 413 received a new CAM from vehicle 412 --> GeoPosition: [0.0030813, -0.0012651] CartesianPosition: [343.009, 140.83]
+[0.13777] 392 received a new CAM from vehicle 412 --> GeoPosition: [0.0030813, -0.0012651] CartesianPosition: [343.009, 140.83]
+[0.137771] 372 received a new CAM from vehicle 412 --> GeoPosition: [0.0030813, -0.0012651] CartesianPosition: [343.009, 140.83]
+Time: 0.15 Avg. Accuracy: -nan
+Time: 0.15 Avg. Accuracy: -nan
+Time: 0.15 Avg. Accuracy: -nan
+Time: 0.15 Avg. Accuracy: -nan
+Time: 0.25 Avg. Accuracy: -nan
+Time: 0.25 Avg. Accuracy: -nan
+Time: 0.25 Avg. Accuracy: -nan
+Time: 0.25 Avg. Accuracy: -nan
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 412, rx_id: 413, ns3_pathgain: -77.8323, sionna_pathgain: -70.0593, LOS: [True]
+ns3_ms: 0.000024, sionna_ms: 0.000024, tx_id: 412, rx_id: 402, ns3_pathgain: -73.5287, sionna_pathgain: -66.5135, LOS: [True]
+ns3_ms: 0.000040, sionna_ms: 0.000040, tx_id: 412, rx_id: 392, ns3_pathgain: -80.0509, sionna_pathgain: -72.5355, LOS: [True]
+ns3_ms: 0.000166, sionna_ms: 0.000166, tx_id: 412, rx_id: 382, ns3_pathgain: -98.7529, sionna_pathgain: -113.398, LOS: [True]
+ns3_ms: 0.000267, sionna_ms: 0.000261, tx_id: 412, rx_id: 372, ns3_pathgain: -104.963, sionna_pathgain: -97.4382, LOS: [True]
+[0.33777] 402 received a new CAM from vehicle 412 --> GeoPosition: [0.0031314, -0.0012653] CartesianPosition: [348.586, 140.853]
+[0.33777] 413 received a new CAM from vehicle 412 --> GeoPosition: [0.0031314, -0.0012653] CartesianPosition: [348.586, 140.853]
+[0.33777] 392 received a new CAM from vehicle 412 --> GeoPosition: [0.0031314, -0.0012653] CartesianPosition: [348.586, 140.853]
+[0.337771] 372 received a new CAM from vehicle 412 --> GeoPosition: [0.0031314, -0.0012653] CartesianPosition: [348.586, 140.853]
+Time: 0.35 Avg. Accuracy: -nan
+Time: 0.35 Avg. Accuracy: -nan
+Time: 0.35 Avg. Accuracy: -nan
+Time: 0.35 Avg. Accuracy: -nan
+ns3_ms: 0.000038, sionna_ms: 0.000038, tx_id: 402, rx_id: 413, ns3_pathgain: -79.6113, sionna_pathgain: -71.5598, LOS: [True]
+ns3_ms: 0.000024, sionna_ms: 0.000024, tx_id: 402, rx_id: 412, ns3_pathgain: -73.5041, sionna_pathgain: -66.4572, LOS: [True]
+ns3_ms: 0.000048, sionna_ms: 0.000048, tx_id: 402, rx_id: 392, ns3_pathgain: -82.5038, sionna_pathgain: -72.235, LOS: [True]
+ns3_ms: 0.000171, sionna_ms: 0.000171, tx_id: 402, rx_id: 382, ns3_pathgain: -99.1666, sionna_pathgain: -88.3604, LOS: [True]
+ns3_ms: 0.000275, sionna_ms: 0.000281, tx_id: 402, rx_id: 372, ns3_pathgain: -105.335, sionna_pathgain: -97.0767, LOS: [True]
+[0.37337] 412 received a new CAM from vehicle 402 --> GeoPosition: [0.0031576, -0.0013283] CartesianPosition: [351.502, 147.866]
+[0.37337] 413 received a new CAM from vehicle 402 --> GeoPosition: [0.0031576, -0.0013283] CartesianPosition: [351.502, 147.866]
+[0.37337] 392 received a new CAM from vehicle 402 --> GeoPosition: [0.0031576, -0.0013283] CartesianPosition: [351.502, 147.866]
+[0.373371] 382 received a new CAM from vehicle 402 --> GeoPosition: [0.0031576, -0.0013283] CartesianPosition: [351.502, 147.866]
+[0.373371] 372 received a new CAM from vehicle 402 --> GeoPosition: [0.0031576, -0.0013283] CartesianPosition: [351.502, 147.866]
+Time: 0.45 Avg. Accuracy: -nan
+Time: 0.45 Avg. Accuracy: -nan
+Time: 0.45 Avg. Accuracy: -nan
+Time: 0.45 Avg. Accuracy: -nan
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 413, rx_id: 412, ns3_pathgain: -77.8307, sionna_pathgain: -70.0587, LOS: [True]
+ns3_ms: 0.000038, sionna_ms: 0.000038, tx_id: 413, rx_id: 402, ns3_pathgain: -79.4657, sionna_pathgain: -71.5599, LOS: [True]
+ns3_ms: 0.000072, sionna_ms: 0.000073, tx_id: 413, rx_id: 392, ns3_pathgain: -87.9029, sionna_pathgain: -80.8946, LOS: [True]
+ns3_ms: 0.000135, sionna_ms: 0.000135, tx_id: 413, rx_id: 382, ns3_pathgain: -96.0629, sionna_pathgain: -96.085, LOS: [True]
+ns3_ms: 0.000241, sionna_ms: 0.000232, tx_id: 413, rx_id: 372, ns3_pathgain: -103.624, sionna_pathgain: -99.3262, LOS: [True]
+[0.454251] 412 received a new CAM from vehicle 413 --> GeoPosition: [0.003085, -0.0012965] CartesianPosition: [343.421, 144.326]
+[0.454251] 402 received a new CAM from vehicle 413 --> GeoPosition: [0.003085, -0.0012965] CartesianPosition: [343.421, 144.326]
+[0.454251] 392 received a new CAM from vehicle 413 --> GeoPosition: [0.003085, -0.0012965] CartesianPosition: [343.421, 144.326]
+[0.454251] 382 received a new CAM from vehicle 413 --> GeoPosition: [0.003085, -0.0012965] CartesianPosition: [343.421, 144.326]
+[0.454251] 372 received a new CAM from vehicle 413 --> GeoPosition: [0.003085, -0.0012965] CartesianPosition: [343.421, 144.326]
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 412, rx_id: 413, ns3_pathgain: -77.8302, sionna_pathgain: -70.0581, LOS: [True]
+ns3_ms: 0.000024, sionna_ms: 0.000024, tx_id: 412, rx_id: 402, ns3_pathgain: -73.4296, sionna_pathgain: -66.399, LOS: [True]
+ns3_ms: 0.000039, sionna_ms: 0.000039, tx_id: 412, rx_id: 392, ns3_pathgain: -79.7683, sionna_pathgain: -72.1537, LOS: [True]
+ns3_ms: 0.000167, sionna_ms: 0.000167, tx_id: 412, rx_id: 382, ns3_pathgain: -98.8227, sionna_pathgain: -86.9705, LOS: [True]
+ns3_ms: 0.000274, sionna_ms: 0.000277, tx_id: 412, rx_id: 372, ns3_pathgain: -105.273, sionna_pathgain: -95.4965, LOS: [True]
+[0.53777] 402 received a new CAM from vehicle 412 --> GeoPosition: [0.0031819, -0.0012655] CartesianPosition: [354.207, 140.875]
+[0.53777] 413 received a new CAM from vehicle 412 --> GeoPosition: [0.0031819, -0.0012655] CartesianPosition: [354.207, 140.875]
+[0.53777] 392 received a new CAM from vehicle 412 --> GeoPosition: [0.0031819, -0.0012655] CartesianPosition: [354.207, 140.875]
+[0.537771] 382 received a new CAM from vehicle 412 --> GeoPosition: [0.0031819, -0.0012655] CartesianPosition: [354.207, 140.875]
+[0.537771] 372 received a new CAM from vehicle 412 --> GeoPosition: [0.0031819, -0.0012655] CartesianPosition: [354.207, 140.875]
+Time: 0.55 Avg. Accuracy: -nan
+Time: 0.55 Avg. Accuracy: -nan
+Time: 0.55 Avg. Accuracy: -nan
+Time: 0.55 Avg. Accuracy: -nan
+ns3_ms: 0.000136, sionna_ms: 0.000135, tx_id: 382, rx_id: 413, ns3_pathgain: -96.1107, sionna_pathgain: -96.328, LOS: [True]
+ns3_ms: 0.000167, sionna_ms: 0.000167, tx_id: 382, rx_id: 412, ns3_pathgain: -98.8424, sionna_pathgain: -81.8358, LOS: [True]
+ns3_ms: 0.000171, sionna_ms: 0.000171, tx_id: 382, rx_id: 402, ns3_pathgain: -99.1672, sionna_pathgain: -116.458, LOS: [True]
+ns3_ms: 0.000205, sionna_ms: 0.000205, tx_id: 382, rx_id: 392, ns3_pathgain: -101.482, sionna_pathgain: -89.3728, LOS: [True]
+ns3_ms: 0.000109, sionna_ms: 0.000111, tx_id: 382, rx_id: 372, ns3_pathgain: -93.3116, sionna_pathgain: -89.6434, LOS: [True]
+[0.564816] 372 received a new CAM from vehicle 382 --> GeoPosition: [0.0027454, -0.0012952] CartesianPosition: [305.617, 144.181]
+[0.564816] 413 received a new CAM from vehicle 382 --> GeoPosition: [0.0027454, -0.0012952] CartesianPosition: [305.617, 144.181]
+[0.564816] 412 received a new CAM from vehicle 382 --> GeoPosition: [0.0027454, -0.0012952] CartesianPosition: [305.617, 144.181]
+[0.564816] 392 received a new CAM from vehicle 382 --> GeoPosition: [0.0027454, -0.0012952] CartesianPosition: [305.617, 144.181]
+Time: 0.65 Avg. Accuracy: -nan
+Time: 0.65 Avg. Accuracy: -nan
+Time: 0.65 Avg. Accuracy: -nan
+Time: 0.65 Avg. Accuracy: -nan
+ns3_ms: 0.000071, sionna_ms: 0.000071, tx_id: 392, rx_id: 413, ns3_pathgain: -87.7275, sionna_pathgain: -80.55, LOS: [True]
+ns3_ms: 0.000038, sionna_ms: 0.000038, tx_id: 392, rx_id: 412, ns3_pathgain: -79.5162, sionna_pathgain: -71.917, LOS: [True]
+ns3_ms: 0.000048, sionna_ms: 0.000048, tx_id: 392, rx_id: 402, ns3_pathgain: -82.504, sionna_pathgain: -74.3422, LOS: [True]
+ns3_ms: 0.000205, sionna_ms: 0.000205, tx_id: 392, rx_id: 382, ns3_pathgain: -101.483, sionna_pathgain: -85.249, LOS: [True]
+ns3_ms: 0.000315, sionna_ms: 0.000315, tx_id: 392, rx_id: 372, ns3_pathgain: -107.101, sionna_pathgain: -96.0344, LOS: [True]
+[0.683301] 412 received a new CAM from vehicle 392 --> GeoPosition: [0.0033174, -0.0012346] CartesianPosition: [369.291, 137.435]
+[0.683301] 402 received a new CAM from vehicle 392 --> GeoPosition: [0.0033174, -0.0012346] CartesianPosition: [369.291, 137.435]
+[0.683301] 413 received a new CAM from vehicle 392 --> GeoPosition: [0.0033174, -0.0012346] CartesianPosition: [369.291, 137.435]
+[0.683301] 382 received a new CAM from vehicle 392 --> GeoPosition: [0.0033174, -0.0012346] CartesianPosition: [369.291, 137.435]
+[0.683302] 372 received a new CAM from vehicle 392 --> GeoPosition: [0.0033174, -0.0012346] CartesianPosition: [369.291, 137.435]
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 412, rx_id: 413, ns3_pathgain: -77.8284, sionna_pathgain: -70.058, LOS: [True]
+ns3_ms: 0.000024, sionna_ms: 0.000024, tx_id: 412, rx_id: 402, ns3_pathgain: -73.3339, sionna_pathgain: -66.3434, LOS: [True]
+ns3_ms: 0.000038, sionna_ms: 0.000038, tx_id: 412, rx_id: 392, ns3_pathgain: -79.4243, sionna_pathgain: -71.917, LOS: [True]
+ns3_ms: 0.000168, sionna_ms: 0.000168, tx_id: 412, rx_id: 382, ns3_pathgain: -98.9074, sionna_pathgain: -115.21, LOS: [True]
+ns3_ms: 0.000280, sionna_ms: 0.000279, tx_id: 412, rx_id: 372, ns3_pathgain: -105.583, sionna_pathgain: -85.7365, LOS: [True]
+[0.73777] 402 received a new CAM from vehicle 412 --> GeoPosition: [0.0032329, -0.0012657] CartesianPosition: [359.885, 140.897]
+[0.73777] 413 received a new CAM from vehicle 412 --> GeoPosition: [0.0032329, -0.0012657] CartesianPosition: [359.885, 140.897]
+[0.73777] 392 received a new CAM from vehicle 412 --> GeoPosition: [0.0032329, -0.0012657] CartesianPosition: [359.885, 140.897]
+[0.737771] 372 received a new CAM from vehicle 412 --> GeoPosition: [0.0032329, -0.0012657] CartesianPosition: [359.885, 140.897]
+Time: 0.75 Avg. Accuracy: -nan
+Time: 0.75 Avg. Accuracy: -nan
+Time: 0.75 Avg. Accuracy: -nan
+Time: 0.75 Avg. Accuracy: -nan
+ns3_ms: 0.000036, sionna_ms: 0.000037, tx_id: 402, rx_id: 413, ns3_pathgain: -78.9332, sionna_pathgain: -71.1354, LOS: [True]
+ns3_ms: 0.000024, sionna_ms: 0.000024, tx_id: 402, rx_id: 412, ns3_pathgain: -73.312, sionna_pathgain: -66.3434, LOS: [True]
+ns3_ms: 0.000048, sionna_ms: 0.000048, tx_id: 402, rx_id: 392, ns3_pathgain: -82.5041, sionna_pathgain: -74.3423, LOS: [True]
+ns3_ms: 0.000171, sionna_ms: 0.000171, tx_id: 402, rx_id: 382, ns3_pathgain: -99.1706, sionna_pathgain: -116.462, LOS: [True]
+ns3_ms: 0.000286, sionna_ms: 0.000283, tx_id: 402, rx_id: 372, ns3_pathgain: -105.848, sionna_pathgain: -95.1531, LOS: [True]
+[0.77337] 412 received a new CAM from vehicle 402 --> GeoPosition: [0.0032538, -0.0013287] CartesianPosition: [362.211, 147.91]
+[0.77337] 413 received a new CAM from vehicle 402 --> GeoPosition: [0.0032538, -0.0013287] CartesianPosition: [362.211, 147.91]
+[0.77337] 392 received a new CAM from vehicle 402 --> GeoPosition: [0.0032538, -0.0013287] CartesianPosition: [362.211, 147.91]
+[0.773371] 372 received a new CAM from vehicle 402 --> GeoPosition: [0.0032538, -0.0013287] CartesianPosition: [362.211, 147.91]
+Time: 0.85 Avg. Accuracy: -nan
+Time: 0.85 Avg. Accuracy: -nan
+Time: 0.85 Avg. Accuracy: -nan
+Time: 0.85 Avg. Accuracy: -nan
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 413, rx_id: 412, ns3_pathgain: -77.8271, sionna_pathgain: -68.712, LOS: [True]
+ns3_ms: 0.000036, sionna_ms: 0.000036, tx_id: 413, rx_id: 402, ns3_pathgain: -78.7221, sionna_pathgain: -70.8732, LOS: [True]
+ns3_ms: 0.000070, sionna_ms: 0.000070, tx_id: 413, rx_id: 392, ns3_pathgain: -87.5203, sionna_pathgain: -80.352, LOS: [True]
+ns3_ms: 0.000137, sionna_ms: 0.000137, tx_id: 413, rx_id: 382, ns3_pathgain: -96.2829, sionna_pathgain: -101.708, LOS: [True]
+ns3_ms: 0.000255, sionna_ms: 0.000250, tx_id: 413, rx_id: 372, ns3_pathgain: -104.322, sionna_pathgain: -98.1705, LOS: [True]
+[0.854251] 412 received a new CAM from vehicle 413 --> GeoPosition: [0.0031872, -0.001297] CartesianPosition: [354.797, 144.381]
+[0.854251] 402 received a new CAM from vehicle 413 --> GeoPosition: [0.0031872, -0.001297] CartesianPosition: [354.797, 144.381]
+[0.854251] 392 received a new CAM from vehicle 413 --> GeoPosition: [0.0031872, -0.001297] CartesianPosition: [354.797, 144.381]
+[0.854251] 382 received a new CAM from vehicle 413 --> GeoPosition: [0.0031872, -0.001297] CartesianPosition: [354.797, 144.381]
+[0.854251] 372 received a new CAM from vehicle 413 --> GeoPosition: [0.0031872, -0.001297] CartesianPosition: [354.797, 144.381]
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 412, rx_id: 413, ns3_pathgain: -77.8266, sionna_pathgain: -68.712, LOS: [True]
+ns3_ms: 0.000023, sionna_ms: 0.000024, tx_id: 412, rx_id: 402, ns3_pathgain: -73.2541, sionna_pathgain: -66.291, LOS: [True]
+ns3_ms: 0.000036, sionna_ms: 0.000037, tx_id: 412, rx_id: 392, ns3_pathgain: -79.0148, sionna_pathgain: -71.6539, LOS: [True]
+ns3_ms: 0.000169, sionna_ms: 0.000169, tx_id: 412, rx_id: 382, ns3_pathgain: -99.0078, sionna_pathgain: -115.73, LOS: [True]
+ns3_ms: 0.000287, sionna_ms: 0.000281, tx_id: 412, rx_id: 372, ns3_pathgain: -105.894, sionna_pathgain: -85.7537, LOS: [True]
+[0.93777] 402 received a new CAM from vehicle 412 --> GeoPosition: [0.0032843, -0.0012659] CartesianPosition: [365.607, 140.919]
+[0.93777] 413 received a new CAM from vehicle 412 --> GeoPosition: [0.0032843, -0.0012659] CartesianPosition: [365.607, 140.919]
+[0.93777] 392 received a new CAM from vehicle 412 --> GeoPosition: [0.0032843, -0.0012659] CartesianPosition: [365.607, 140.919]
+[0.937771] 372 received a new CAM from vehicle 412 --> GeoPosition: [0.0032843, -0.0012659] CartesianPosition: [365.607, 140.919]
+Time: 0.95 Avg. Accuracy: -nan
+Time: 0.95 Avg. Accuracy: -nan
+Time: 0.95 Avg. Accuracy: -nan
+Time: 0.95 Avg. Accuracy: -nan
+ns3_ms: 0.000258, sionna_ms: 0.000264, tx_id: 372, rx_id: 413, ns3_pathgain: -104.497, sionna_pathgain: -93.4836, LOS: [True]
+ns3_ms: 0.000289, sionna_ms: 0.000295, tx_id: 372, rx_id: 412, ns3_pathgain: -105.972, sionna_pathgain: -86.7854, LOS: [True]
+ns3_ms: 0.000292, sionna_ms: 0.000298, tx_id: 372, rx_id: 402, ns3_pathgain: -106.098, sionna_pathgain: -86.8667, LOS: [True]
+ns3_ms: 0.000323, sionna_ms: 0.000330, tx_id: 372, rx_id: 392, ns3_pathgain: -107.44, sionna_pathgain: -87.7444, LOS: [True]
+ns3_ms: 0.000120, sionna_ms: 0.000126, tx_id: 372, rx_id: 382, ns3_pathgain: -94.5506, sionna_pathgain: -93.8564, LOS: [True]
+[0.9608] 382 received a new CAM from vehicle 372 --> GeoPosition: [0.0025191, -0.0012628] CartesianPosition: [280.425, 140.574]
+[0.9608] 413 received a new CAM from vehicle 372 --> GeoPosition: [0.0025191, -0.0012628] CartesianPosition: [280.425, 140.574]
+[0.9608] 412 received a new CAM from vehicle 372 --> GeoPosition: [0.0025191, -0.0012628] CartesianPosition: [280.425, 140.574]
+[0.9608] 402 received a new CAM from vehicle 372 --> GeoPosition: [0.0025191, -0.0012628] CartesianPosition: [280.425, 140.574]
+[0.9608] 392 received a new CAM from vehicle 372 --> GeoPosition: [0.0025191, -0.0012628] CartesianPosition: [280.425, 140.574]
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 412, rx_id: 413, ns3_pathgain: -77.8258, sionna_pathgain: -70.0576, LOS: [True]
+ns3_ms: 0.000023, sionna_ms: 0.000023, tx_id: 412, rx_id: 402, ns3_pathgain: -73.2245, sionna_pathgain: -66.2501, LOS: [True]
+ns3_ms: 0.000036, sionna_ms: 0.000036, tx_id: 412, rx_id: 392, ns3_pathgain: -78.7839, sionna_pathgain: -71.3463, LOS: [True]
+ns3_ms: 0.000170, sionna_ms: 0.000170, tx_id: 412, rx_id: 382, ns3_pathgain: -99.0636, sionna_pathgain: -116.019, LOS: [True]
+ns3_ms: 0.000291, sionna_ms: 0.000295, tx_id: 412, rx_id: 372, ns3_pathgain: -106.05, sionna_pathgain: -94.6049, LOS: [True]
+Time: 1.05 Avg. Accuracy: -nan
+Time: 1.05 Avg. Accuracy: -nan
+Time: 1.05 Avg. Accuracy: -nan
+Time: 1.05 Avg. Accuracy: -nan
+ns3_ms: 0.000261, sionna_ms: 0.000252, tx_id: 372, rx_id: 413, ns3_pathgain: -104.671, sionna_pathgain: -92.7831, LOS: [True]
+ns3_ms: 0.000292, sionna_ms: 0.000283, tx_id: 372, rx_id: 412, ns3_pathgain: -106.128, sionna_pathgain: -96.7799, LOS: [True]
+ns3_ms: 0.000294, sionna_ms: 0.000286, tx_id: 372, rx_id: 402, ns3_pathgain: -106.221, sionna_pathgain: -86.5011, LOS: [True]
+ns3_ms: 0.000326, sionna_ms: 0.000317, tx_id: 372, rx_id: 392, ns3_pathgain: -107.551, sionna_pathgain: -100.54, LOS: [True]
+ns3_ms: 0.000123, sionna_ms: 0.000114, tx_id: 372, rx_id: 382, ns3_pathgain: -94.8416, sionna_pathgain: -90.4644, LOS: [True]
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 412, rx_id: 413, ns3_pathgain: -77.8249, sionna_pathgain: -70.0576, LOS: [True]
+ns3_ms: 0.000023, sionna_ms: 0.000023, tx_id: 412, rx_id: 402, ns3_pathgain: -73.2049, sionna_pathgain: -66.2242, LOS: [True]
+ns3_ms: 0.000035, sionna_ms: 0.000035, tx_id: 412, rx_id: 392, ns3_pathgain: -78.5348, sionna_pathgain: -71.0112, LOS: [True]
+ns3_ms: 0.000171, sionna_ms: 0.000171, tx_id: 412, rx_id: 382, ns3_pathgain: -99.1204, sionna_pathgain: -87.2996, LOS: [True]
+ns3_ms: 0.000294, sionna_ms: 0.000297, tx_id: 412, rx_id: 372, ns3_pathgain: -106.206, sionna_pathgain: -95.2621, LOS: [True]
+[1.13777] 402 received a new CAM from vehicle 412 --> GeoPosition: [0.0033362, -0.0012661] CartesianPosition: [371.384, 140.942]
+[1.13777] 413 received a new CAM from vehicle 412 --> GeoPosition: [0.0033362, -0.0012661] CartesianPosition: [371.384, 140.942]
+[1.13777] 392 received a new CAM from vehicle 412 --> GeoPosition: [0.0033362, -0.0012661] CartesianPosition: [371.384, 140.942]
+[1.13777] 382 received a new CAM from vehicle 412 --> GeoPosition: [0.0033362, -0.0012661] CartesianPosition: [371.384, 140.942]
+[1.13777] 372 received a new CAM from vehicle 412 --> GeoPosition: [0.0033362, -0.0012661] CartesianPosition: [371.384, 140.942]
+Time: 1.15 Avg. Accuracy: -nan
+Time: 1.15 Avg. Accuracy: -nan
+Time: 1.15 Avg. Accuracy: -nan
+Time: 1.15 Avg. Accuracy: -nan
+ns3_ms: 0.000140, sionna_ms: 0.000139, tx_id: 382, rx_id: 413, ns3_pathgain: -96.4898, sionna_pathgain: -97.7408, LOS: [True]
+ns3_ms: 0.000171, sionna_ms: 0.000171, tx_id: 382, rx_id: 412, ns3_pathgain: -99.1487, sionna_pathgain: -87.2996, LOS: [True]
+ns3_ms: 0.000172, sionna_ms: 0.000172, tx_id: 382, rx_id: 402, ns3_pathgain: -99.1808, sionna_pathgain: -88.4012, LOS: [True]
+ns3_ms: 0.000205, sionna_ms: 0.000205, tx_id: 382, rx_id: 392, ns3_pathgain: -101.493, sionna_pathgain: -101.424, LOS: [True]
+ns3_ms: 0.000126, sionna_ms: 0.000127, tx_id: 382, rx_id: 372, ns3_pathgain: -95.1306, sionna_pathgain: -94.1755, LOS: [True]
+[1.16482] 372 received a new CAM from vehicle 382 --> GeoPosition: [0.0028893, -0.0012957] CartesianPosition: [321.635, 144.237]
+[1.16482] 413 received a new CAM from vehicle 382 --> GeoPosition: [0.0028893, -0.0012957] CartesianPosition: [321.635, 144.237]
+[1.16482] 412 received a new CAM from vehicle 382 --> GeoPosition: [0.0028893, -0.0012957] CartesianPosition: [321.635, 144.237]
+[1.16482] 402 received a new CAM from vehicle 382 --> GeoPosition: [0.0028893, -0.0012957] CartesianPosition: [321.635, 144.237]
+[1.16482] 392 received a new CAM from vehicle 382 --> GeoPosition: [0.0028893, -0.0012957] CartesianPosition: [321.635, 144.237]
+ns3_ms: 0.000034, sionna_ms: 0.000034, tx_id: 402, rx_id: 413, ns3_pathgain: -77.9784, sionna_pathgain: -70.2559, LOS: [True]
+ns3_ms: 0.000023, sionna_ms: 0.000023, tx_id: 402, rx_id: 412, ns3_pathgain: -73.1995, sionna_pathgain: -66.2242, LOS: [True]
+ns3_ms: 0.000048, sionna_ms: 0.000048, tx_id: 402, rx_id: 392, ns3_pathgain: -82.5041, sionna_pathgain: -74.3462, LOS: [True]
+ns3_ms: 0.000172, sionna_ms: 0.000172, tx_id: 402, rx_id: 382, ns3_pathgain: -99.1808, sionna_pathgain: -88.4011, LOS: [True]
+ns3_ms: 0.000297, sionna_ms: 0.000299, tx_id: 402, rx_id: 372, ns3_pathgain: -106.342, sionna_pathgain: -95.9812, LOS: [True]
+[1.17337] 412 received a new CAM from vehicle 402 --> GeoPosition: [0.0033501, -0.0013291] CartesianPosition: [372.931, 147.955]
+[1.17337] 413 received a new CAM from vehicle 402 --> GeoPosition: [0.0033501, -0.0013291] CartesianPosition: [372.931, 147.955]
+[1.17337] 392 received a new CAM from vehicle 402 --> GeoPosition: [0.0033501, -0.0013291] CartesianPosition: [372.931, 147.955]
+[1.17337] 382 received a new CAM from vehicle 402 --> GeoPosition: [0.0033501, -0.0013291] CartesianPosition: [372.931, 147.955]
+[1.17337] 372 received a new CAM from vehicle 402 --> GeoPosition: [0.0033501, -0.0013291] CartesianPosition: [372.931, 147.955]
+ns3_ms: 0.000033, sionna_ms: 0.000034, tx_id: 402, rx_id: 413, ns3_pathgain: -77.8374, sionna_pathgain: -70.2559, LOS: [True]
+ns3_ms: 0.000023, sionna_ms: 0.000023, tx_id: 402, rx_id: 412, ns3_pathgain: -73.1975, sionna_pathgain: -66.2242, LOS: [True]
+ns3_ms: 0.000048, sionna_ms: 0.000048, tx_id: 402, rx_id: 392, ns3_pathgain: -82.5041, sionna_pathgain: -74.3462, LOS: [True]
+ns3_ms: 0.000172, sionna_ms: 0.000172, tx_id: 402, rx_id: 382, ns3_pathgain: -99.18, sionna_pathgain: -88.4011, LOS: [True]
+ns3_ms: 0.000299, sionna_ms: 0.000299, tx_id: 402, rx_id: 372, ns3_pathgain: -106.403, sionna_pathgain: -95.9812, LOS: [True]
+Time: 1.25 Avg. Accuracy: -nan
+Time: 1.25 Avg. Accuracy: -nan
+Time: 1.25 Avg. Accuracy: -nan
+Time: 1.25 Avg. Accuracy: -nan
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 413, rx_id: 412, ns3_pathgain: -77.8234, sionna_pathgain: -70.0572, LOS: [True]
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 413, rx_id: 402, ns3_pathgain: -77.6912, sionna_pathgain: -69.8937, LOS: [True]
+ns3_ms: 0.000067, sionna_ms: 0.000067, tx_id: 413, rx_id: 392, ns3_pathgain: -87.0057, sionna_pathgain: -75.6678, LOS: [True]
+ns3_ms: 0.000140, sionna_ms: 0.000140, tx_id: 413, rx_id: 382, ns3_pathgain: -96.5607, sionna_pathgain: -98.171, LOS: [True]
+ns3_ms: 0.000269, sionna_ms: 0.000269, tx_id: 413, rx_id: 372, ns3_pathgain: -105.018, sionna_pathgain: -85.9663, LOS: [True]
+[1.25425] 412 received a new CAM from vehicle 413 --> GeoPosition: [0.0032912, -0.0012974] CartesianPosition: [366.375, 144.426]
+[1.25425] 402 received a new CAM from vehicle 413 --> GeoPosition: [0.0032912, -0.0012974] CartesianPosition: [366.375, 144.426]
+[1.25425] 392 received a new CAM from vehicle 413 --> GeoPosition: [0.0032912, -0.0012974] CartesianPosition: [366.375, 144.426]
+[1.25425] 382 received a new CAM from vehicle 413 --> GeoPosition: [0.0032912, -0.0012974] CartesianPosition: [366.375, 144.426]
+[1.25425] 372 received a new CAM from vehicle 413 --> GeoPosition: [0.0032912, -0.0012974] CartesianPosition: [366.375, 144.426]
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 412, rx_id: 413, ns3_pathgain: -77.8229, sionna_pathgain: -70.0572, LOS: [True]
+ns3_ms: 0.000023, sionna_ms: 0.000023, tx_id: 412, rx_id: 402, ns3_pathgain: -73.2043, sionna_pathgain: -66.2201, LOS: [True]
+ns3_ms: 0.000034, sionna_ms: 0.000034, tx_id: 412, rx_id: 392, ns3_pathgain: -77.978, sionna_pathgain: -70.6399, LOS: [True]
+ns3_ms: 0.000172, sionna_ms: 0.000172, tx_id: 412, rx_id: 382, ns3_pathgain: -99.236, sionna_pathgain: -87.3934, LOS: [True]
+ns3_ms: 0.000301, sionna_ms: 0.000299, tx_id: 412, rx_id: 372, ns3_pathgain: -106.517, sionna_pathgain: -86.9134, LOS: [True]
+[1.33777] 402 received a new CAM from vehicle 412 --> GeoPosition: [0.0033885, -0.0012663] CartesianPosition: [377.206, 140.964]
+[1.33777] 413 received a new CAM from vehicle 412 --> GeoPosition: [0.0033885, -0.0012663] CartesianPosition: [377.206, 140.964]
+[1.33777] 392 received a new CAM from vehicle 412 --> GeoPosition: [0.0033885, -0.0012663] CartesianPosition: [377.206, 140.964]
+[1.33777] 382 received a new CAM from vehicle 412 --> GeoPosition: [0.0033885, -0.0012663] CartesianPosition: [377.206, 140.964]
+[1.33777] 372 received a new CAM from vehicle 412 --> GeoPosition: [0.0033885, -0.0012663] CartesianPosition: [377.206, 140.964]
+Time: 1.35 Avg. Accuracy: -nan
+Time: 1.35 Avg. Accuracy: -nan
+Time: 1.35 Avg. Accuracy: -nan
+Time: 1.35 Avg. Accuracy: -nan
+ns3_ms: 0.000067, sionna_ms: 0.000067, tx_id: 392, rx_id: 413, ns3_pathgain: -86.855, sionna_pathgain: -79.6305, LOS: [True]
+ns3_ms: 0.000033, sionna_ms: 0.000034, tx_id: 392, rx_id: 412, ns3_pathgain: -77.8259, sionna_pathgain: -70.6399, LOS: [True]
+ns3_ms: 0.000048, sionna_ms: 0.000048, tx_id: 392, rx_id: 402, ns3_pathgain: -82.504, sionna_pathgain: -74.3486, LOS: [True]
+ns3_ms: 0.000205, sionna_ms: 0.000205, tx_id: 392, rx_id: 382, ns3_pathgain: -101.49, sionna_pathgain: -89.4017, LOS: [True]
+ns3_ms: 0.000334, sionna_ms: 0.000332, tx_id: 392, rx_id: 372, ns3_pathgain: -107.879, sionna_pathgain: -87.8012, LOS: [True]
+[1.3833] 412 received a new CAM from vehicle 392 --> GeoPosition: [0.0034858, -0.0012353] CartesianPosition: [388.037, 137.513]
+[1.3833] 402 received a new CAM from vehicle 392 --> GeoPosition: [0.0034858, -0.0012353] CartesianPosition: [388.037, 137.513]
+[1.3833] 413 received a new CAM from vehicle 392 --> GeoPosition: [0.0034858, -0.0012353] CartesianPosition: [388.037, 137.513]
+[1.3833] 382 received a new CAM from vehicle 392 --> GeoPosition: [0.0034858, -0.0012353] CartesianPosition: [388.037, 137.513]
+[1.3833] 372 received a new CAM from vehicle 392 --> GeoPosition: [0.0034858, -0.0012353] CartesianPosition: [388.037, 137.513]
+ns3_ms: 0.000141, sionna_ms: 0.000140, tx_id: 382, rx_id: 413, ns3_pathgain: -96.6351, sionna_pathgain: -98.1712, LOS: [True]
+ns3_ms: 0.000173, sionna_ms: 0.000172, tx_id: 382, rx_id: 412, ns3_pathgain: -99.2666, sionna_pathgain: -87.3934, LOS: [True]
+ns3_ms: 0.000172, sionna_ms: 0.000172, tx_id: 382, rx_id: 402, ns3_pathgain: -99.1772, sionna_pathgain: -85.7238, LOS: [True]
+ns3_ms: 0.000205, sionna_ms: 0.000205, tx_id: 382, rx_id: 392, ns3_pathgain: -101.49, sionna_pathgain: -98.1362, LOS: [True]
+ns3_ms: 0.000131, sionna_ms: 0.000129, tx_id: 382, rx_id: 372, ns3_pathgain: -95.6956, sionna_pathgain: -83.4579, LOS: [True]
+Time: 1.45 Avg. Accuracy: -nan
+Time: 1.45 Avg. Accuracy: -nan
+Time: 1.45 Avg. Accuracy: -nan
+Time: 1.45 Avg. Accuracy: -nan
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 413, rx_id: 412, ns3_pathgain: -77.8206, sionna_pathgain: -70.0563, LOS: [True]
+ns3_ms: 0.000031, sionna_ms: 0.000032, tx_id: 413, rx_id: 402, ns3_pathgain: -76.8772, sionna_pathgain: -69.4949, LOS: [True]
+ns3_ms: 0.000065, sionna_ms: 0.000066, tx_id: 413, rx_id: 392, ns3_pathgain: -86.6114, sionna_pathgain: -79.3345, LOS: [True]
+ns3_ms: 0.000142, sionna_ms: 0.000142, tx_id: 413, rx_id: 382, ns3_pathgain: -96.7552, sionna_pathgain: -98.6418, LOS: [True]
+ns3_ms: 0.000278, sionna_ms: 0.000271, tx_id: 413, rx_id: 372, ns3_pathgain: -105.451, sionna_pathgain: -97.2833, LOS: [True]
+Time: 1.55 Avg. Accuracy: -nan
+Time: 1.55 Avg. Accuracy: -nan
+Time: 1.55 Avg. Accuracy: -nan
+Time: 1.55 Avg. Accuracy: -nan
+ns3_ms: 0.000031, sionna_ms: 0.000031, tx_id: 402, rx_id: 413, ns3_pathgain: -76.6969, sionna_pathgain: -69.059, LOS: [True]
+ns3_ms: 0.000024, sionna_ms: 0.000024, tx_id: 402, rx_id: 412, ns3_pathgain: -73.3002, sionna_pathgain: -66.3015, LOS: [True]
+ns3_ms: 0.000048, sionna_ms: 0.000048, tx_id: 402, rx_id: 392, ns3_pathgain: -82.5039, sionna_pathgain: -74.3496, LOS: [True]
+ns3_ms: 0.000171, sionna_ms: 0.000171, tx_id: 402, rx_id: 382, ns3_pathgain: -99.1764, sionna_pathgain: -116.423, LOS: [True]
+ns3_ms: 0.000308, sionna_ms: 0.000314, tx_id: 402, rx_id: 372, ns3_pathgain: -106.818, sionna_pathgain: -96.7753, LOS: [True]
+[1.57337] 412 received a new CAM from vehicle 402 --> GeoPosition: [0.0034463, -0.0013295] CartesianPosition: [383.64, 147.999]
+[1.57337] 413 received a new CAM from vehicle 402 --> GeoPosition: [0.0034463, -0.0013295] CartesianPosition: [383.64, 147.999]
+[1.57337] 392 received a new CAM from vehicle 402 --> GeoPosition: [0.0034463, -0.0013295] CartesianPosition: [383.64, 147.999]
+[1.57337] 372 received a new CAM from vehicle 402 --> GeoPosition: [0.0034463, -0.0013295] CartesianPosition: [383.64, 147.999]
+ns3_ms: 0.000065, sionna_ms: 0.000065, tx_id: 392, rx_id: 413, ns3_pathgain: -86.5255, sionna_pathgain: -79.0223, LOS: [True]
+ns3_ms: 0.000032, sionna_ms: 0.000032, tx_id: 392, rx_id: 412, ns3_pathgain: -77.162, sionna_pathgain: -69.7834, LOS: [True]
+ns3_ms: 0.000048, sionna_ms: 0.000048, tx_id: 392, rx_id: 402, ns3_pathgain: -82.5039, sionna_pathgain: -74.3496, LOS: [True]
+ns3_ms: 0.000205, sionna_ms: 0.000205, tx_id: 392, rx_id: 382, ns3_pathgain: -101.49, sionna_pathgain: -85.2363, LOS: [True]
+ns3_ms: 0.000340, sionna_ms: 0.000346, tx_id: 392, rx_id: 372, ns3_pathgain: -108.093, sionna_pathgain: -88.1721, LOS: [True]
+Time: 1.65 Avg. Accuracy: -nan
+Time: 1.65 Avg. Accuracy: -nan
+Time: 1.65 Avg. Accuracy: -nan
+Time: 1.65 Avg. Accuracy: -nan
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 413, rx_id: 412, ns3_pathgain: -77.8189, sionna_pathgain: -70.0564, LOS: [True]
+ns3_ms: 0.000030, sionna_ms: 0.000031, tx_id: 413, rx_id: 402, ns3_pathgain: -76.3173, sionna_pathgain: -69.059, LOS: [True]
+ns3_ms: 0.000064, sionna_ms: 0.000065, tx_id: 413, rx_id: 392, ns3_pathgain: -86.3461, sionna_pathgain: -75.2813, LOS: [True]
+ns3_ms: 0.000144, sionna_ms: 0.000143, tx_id: 413, rx_id: 382, ns3_pathgain: -96.8843, sionna_pathgain: -85.3326, LOS: [True]
+ns3_ms: 0.000283, sionna_ms: 0.000273, tx_id: 413, rx_id: 372, ns3_pathgain: -105.71, sionna_pathgain: -97.2018, LOS: [True]
+[1.65425] 402 received a new CAM from vehicle 413 --> GeoPosition: [0.003397, -0.0012978] CartesianPosition: [378.152, 144.47]
+[1.65425] 412 received a new CAM from vehicle 413 --> GeoPosition: [0.003397, -0.0012978] CartesianPosition: [378.152, 144.47]
+[1.65425] 392 received a new CAM from vehicle 413 --> GeoPosition: [0.003397, -0.0012978] CartesianPosition: [378.152, 144.47]
+[1.65425] 382 received a new CAM from vehicle 413 --> GeoPosition: [0.003397, -0.0012978] CartesianPosition: [378.152, 144.47]
+[1.65425] 372 received a new CAM from vehicle 413 --> GeoPosition: [0.003397, -0.0012978] CartesianPosition: [378.152, 144.47]
+ns3_ms: 0.000033, sionna_ms: 0.000033, tx_id: 412, rx_id: 413, ns3_pathgain: -77.8182, sionna_pathgain: -70.055, LOS: [True]
+ns3_ms: 0.000024, sionna_ms: 0.000024, tx_id: 412, rx_id: 402, ns3_pathgain: -73.4229, sionna_pathgain: -66.4004, LOS: [True]
+ns3_ms: 0.000030, sionna_ms: 0.000030, tx_id: 412, rx_id: 392, ns3_pathgain: -76.6014, sionna_pathgain: -69.299, LOS: [True]
+ns3_ms: 0.000176, sionna_ms: 0.000176, tx_id: 412, rx_id: 382, ns3_pathgain: -99.5061, sionna_pathgain: -112.693, LOS: [True]
+ns3_ms: 0.000316, sionna_ms: 0.000319, tx_id: 412, rx_id: 372, ns3_pathgain: -107.139, sionna_pathgain: -87.464, LOS: [True]
+[1.73777] 402 received a new CAM from vehicle 412 --> GeoPosition: [0.0034945, -0.0012668] CartesianPosition: [389.006, 141.02]
+[1.73777] 392 received a new CAM from vehicle 412 --> GeoPosition: [0.0034945, -0.0012668] CartesianPosition: [389.006, 141.02]
+[1.73777] 413 received a new CAM from vehicle 412 --> GeoPosition: [0.0034945, -0.0012668] CartesianPosition: [389.006, 141.02]
+[1.73777] 372 received a new CAM from vehicle 412 --> GeoPosition: [0.0034945, -0.0012668] CartesianPosition: [389.006, 141.02]
+Time: 1.75 Avg. Accuracy: -nan
+Time: 1.75 Avg. Accuracy: -nan
+Time: 1.75 Avg. Accuracy: -nan
+Time: 1.75 Avg. Accuracy: -nan
+ns3_ms: 0.000145, sionna_ms: 0.000144, tx_id: 382, rx_id: 413, ns3_pathgain: -96.9745, sionna_pathgain: -99.7723, LOS: [True]
+ns3_ms: 0.000176, sionna_ms: 0.000176, tx_id: 382, rx_id: 412, ns3_pathgain: -99.5432, sionna_pathgain: -112.692, LOS: [True]
+ns3_ms: 0.000172, sionna_ms: 0.000172, tx_id: 382, rx_id: 402, ns3_pathgain: -99.1772, sionna_pathgain: -116.407, LOS: [True]
+ns3_ms: 0.000205, sionna_ms: 0.000205, tx_id: 382, rx_id: 392, ns3_pathgain: -101.49, sionna_pathgain: -85.2324, LOS: [True]
+ns3_ms: 0.000142, sionna_ms: 0.000144, tx_id: 382, rx_id: 372, ns3_pathgain: -96.7488, sionna_pathgain: -99.9739, LOS: [True]
+[1.76482] 413 received a new CAM from vehicle 382 --> GeoPosition: [0.0030337, -0.0012963] CartesianPosition: [337.71, 144.303]
+[1.76482] 372 received a new CAM from vehicle 382 --> GeoPosition: [0.0030337, -0.0012963] CartesianPosition: [337.71, 144.303]
+[1.76482] 392 received a new CAM from vehicle 382 --> GeoPosition: [0.0030337, -0.0012963] CartesianPosition: [337.71, 144.303]
+Time: 1.85 Avg. Accuracy: -nan
+Time: 1.85 Avg. Accuracy: -nan
+Time: 1.85 Avg. Accuracy: -nan
+Time: 1.85 Avg. Accuracy: -nan
+INFO-413,CAM-SENT:4,CAM-RECEIVED:18,CPM-SENT: 1,CPM-RECEIVED5
+INFO-412,CAM-SENT:8,CAM-RECEIVED:13,CPM-SENT: 1,CPM-RECEIVED5
+INFO-402,CAM-SENT:4,CAM-RECEIVED:16,CPM-SENT: 1,CPM-RECEIVED5
+INFO-392,CAM-SENT:2,CAM-RECEIVED:20,CPM-SENT: 1,CPM-RECEIVED5
+INFO-382,CAM-SENT:3,CAM-RECEIVED:12,CPM-SENT: 1,CPM-RECEIVED4
+INFO-372,CAM-SENT:1,CAM-RECEIVED:21,CPM-SENT: 1,CPM-RECEIVED5
+Time: 1.95 Avg. Accuracy: -nan
+Time: 1.95 Avg. Accuracy: -nan
+Time: 1.95 Avg. Accuracy: -nan
+Time: 1.95 Avg. Accuracy: -nan

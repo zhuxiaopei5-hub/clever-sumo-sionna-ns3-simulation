@@ -1,0 +1,6 @@
+*.zst binary
+*.csv -text
+*.ply -text
+*.patch -text
+*.png binary
+*.pdf binary

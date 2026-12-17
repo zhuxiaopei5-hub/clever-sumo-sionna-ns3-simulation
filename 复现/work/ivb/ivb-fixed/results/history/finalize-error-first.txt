@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/work/ivb/ivb-fixed/finalize_fixed.py", line 204, in <module>
+    try:main()
+        ~~~~^^
+  File "/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/work/ivb/ivb-fixed/finalize_fixed.py", line 188, in main
+    pair=analyze_pair(group,seed);data[group].append(pair);seen.add((group,seed));gc.collect()
+  File "/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/work/ivb/ivb-fixed/finalize_fixed.py", line 50, in analyze_pair
+    subprocess.run([sys.executable,str(HERE/'analyze_fixed.py'),str(base/f'B-seed{seed}'),
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        str(base/f'C-seed{seed}'),'--output',str(out)],check=True,stdout=subprocess.DEVNULL)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/work/ivb/ivb-fixed/analyze_fixed.py', '/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/work/ivb/ivb-fixed/runs/native-d5/B-seed1', '/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/work/ivb/ivb-fixed/runs/native-d5/C-seed1', '--output', '/home/zxp/Documents/Codex/2026-10-25/https-github-com-drivex-devs-van3twin/work/ivb/ivb-fixed/results/native-d5-seed1']' returned non-zero exit status 1.

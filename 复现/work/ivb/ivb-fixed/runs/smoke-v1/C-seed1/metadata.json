@@ -1,0 +1,121 @@
+{
+  "case": "C",
+  "seed": 1,
+  "sim_time": 6.0,
+  "depth": 5,
+  "scene": "/home/sim/VaN3Twin/ns-3-dev/src/sionna/scenarios/SionnaCircleScenario/scene.xml",
+  "scene_sha256": "03936cff1a22770dd9dfdb9595f391e180567541a37a316f57e27677d1b2dfc5",
+  "binary_sha256": "6c427a60155990f4677093453bf07260b08b9727d835b94693015fa3ea82221b",
+  "binary_variant": "original-max-loss-120",
+  "patch_manifest": [
+    {
+      "path": "src/wifi/model/yans-wifi-channel.cc",
+      "before_sha256": "1e8c0d620db8a0d9cd26fbe715f337875037aafcb9f4712135d8fda5d58d998e",
+      "after_sha256": "92116ab74b4dc38df52459dbb59675828aa13cc50e7b025776c0980adcc06ccc"
+    },
+    {
+      "path": "src/spectrum/model/multi-model-spectrum-channel.cc",
+      "before_sha256": "f571ac5815e2872878d0b634e000153cf33b9d7ca9e33599aa149b16f6e8a75e",
+      "after_sha256": "b280898c0634e6d162b27a7edbf10d155960285aef82f70ebb97bf52bc21d74d"
+    },
+    {
+      "path": "src/automotive/model/TxTracker/txTracker.cc",
+      "before_sha256": "1f454c03a4ca91b49e044a90cbc2e48ce614f554957a303b5530a3b3eb080ee4",
+      "after_sha256": "eee64f1db698292343c7fab9c35f46a3f093d666f42aae61d038677075a18496"
+    },
+    {
+      "path": "src/automotive/model/Facilities/caBasicService.cc",
+      "before_sha256": "cc898ecba83bfa970d3f4287823c908a0d1e71c0068d74bc62896d0a019f4daf",
+      "after_sha256": "2496a3b51bacdd94f11ede2a1c02c71530251bae56df34290590e7ca2f2bca60"
+    },
+    {
+      "path": "src/automotive/model/Facilities/cpBasicService.cc",
+      "before_sha256": "4954027b0cfe3f58a04b89daac09793917f37483a3db7f4d076cb0c6903b67fa",
+      "after_sha256": "f76a057e080d7b17ad54f3357075a0a29db1438da0c718445711b6744f1e1f91"
+    },
+    {
+      "path": "src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc",
+      "before_sha256": "e04c667bf5f79c6fe28db7fe8a0d3ccb0d81d81b50dd34dc540e3ba5f0c6850d",
+      "after_sha256": "49390ff3a93fde597eabdb3d29dd1da7c222a90cb5a66680ee8a8edf7cf9ade7"
+    },
+    {
+      "path": "src/automotive/model/TxTracker/ivb-diagnostics.h",
+      "before_sha256": "212ce530a8058c6863d5a93af81b82fef9d8a9270698efa592d96dea62a2c57c",
+      "after_sha256": "69ba8f6da21eee48690ddeddc495c3ca26954fce7c94e650b5fe99af6647445c"
+    }
+  ],
+  "base_patch_manifest": [
+    {
+      "path": "src/automotive/model/TxTracker/txTracker.cc",
+      "before_sha256": "8ea77d039926a9d801226da0c954974b5d7a5e2fbf558f4c773d7aae2666c61a",
+      "after_sha256": "1f454c03a4ca91b49e044a90cbc2e48ce614f554957a303b5530a3b3eb080ee4"
+    },
+    {
+      "path": "src/nr/model/nr-spectrum-phy.cc",
+      "before_sha256": "4897815b436e50a2ab61078cb3ef0a904cb7bda5373c540a4adfd9b36b276861",
+      "after_sha256": "57c9d6be8cc1a345d8561cfe73fdd62e9ebf65c65144c9a7c91bcf9bad6bf193"
+    },
+    {
+      "path": "src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc",
+      "before_sha256": "fdf6399e3641147d88fb52dcfe737739b78604c90acd76fb0464654d69217caf",
+      "after_sha256": "e04c667bf5f79c6fe28db7fe8a0d3ccb0d81d81b50dd34dc540e3ba5f0c6850d"
+    },
+    {
+      "path": "src/sionna/model/sionna-connection-handler.cc",
+      "before_sha256": "4d0ade83bbba0a3236ba2cb15da2f9b8a912ca08254bd2441e760a39021427fe",
+      "after_sha256": "58eb9cbde9015b7fc254a025fb2a3e0bd0332c2f638aa7e6370f4bb67cf8791f"
+    },
+    {
+      "path": "src/traci/model/traci-client.cc",
+      "before_sha256": "8507ea8a4971b5f50a7782e30228e0a2c6ce92ac00690bbc2f9b12e5d9c360f1",
+      "after_sha256": "aee537051fe8f5d27ce4eb64d76627f013a7a1bfb8b7bae57cbb92b07b65bd56"
+    }
+  ],
+  "experiment_revision": "physical-dispatch-and-semantic-message-v2",
+  "common_frequency_hz": 5900000000,
+  "runtime_libraries_sha256": {
+    "libns3-dev-automotive-optimized.so": "bb3bb70138dcc633b1298129fe3e12398e3b46a52d03debcc53346c28501219e",
+    "libns3-dev-nr-optimized.so": "3ae8bfc091d79cd892cf5e2c46811017931c5c1f5ab666a51208c9b15a27a8ef",
+    "libns3-dev-sionna-optimized.so": "ec0748076d37b4b53032ce6e6ef80f8f357e21ca5246fd38b16e492af6afccc5",
+    "libns3-dev-spectrum-optimized.so": "3a5c2f3cafaedb600c1b491bc16a63eeb342fafc08489938c29082638e294f38",
+    "libns3-dev-traci-optimized.so": "05b2f9fefca3dde27d1592f8ecb945228eb030083f9ef625ea0db11ad60e47f3",
+    "libns3-dev-wifi-optimized.so": "a36182e3c4ac11802fa5d31fdea1bae215e89b6cf2dcdb46577976bf9ee7d2ee"
+  },
+  "diagnostic_scripts_sha256": {
+    "run_diagnostics.py": "67e3b6107373309b58bf3b2e089636d04b6b4f0512d05154e6ff0003afd67abb",
+    "geometry.py": "0b6b5f3b88ef6644e1f4c01cc414e6abdb09d9183a291ae569d169e99b40aabf",
+    "sionna_server.py": "c206c84cccaa7ae3dc684d80d20824dc2926a647983e7de413ff0118e8e40402",
+    "sionna_proxy.py": "dd4f4d77b03b680c370a79c2fe8fa96b5d2f0e3120d23804cf1fcf8f15ed649c",
+    "ivb-diagnostics.h": "69ba8f6da21eee48690ddeddc495c3ca26954fce7c94e650b5fe99af6647445c"
+  },
+  "diagnostics": true,
+  "command": [
+    "/home/sim/VaN3Twin/ns-3-dev/build/src/automotive/examples/ns3-dev-v2v-coexistence-80211p-nrv2x-optimized",
+    "--sim-time=6.0",
+    "--RngRun=1",
+    "--rx-log=/workspace/ivb/ivb-fixed/runs/smoke-v1/C-seed1/rx.csv",
+    "--prr-prefix=/workspace/ivb/ivb-fixed/runs/smoke-v1/C-seed1/prr",
+    "--altitude=1.8",
+    "--interference=true",
+    "--sionna=true",
+    "--sionna-local-machine=true",
+    "--sionna-server-ip=127.0.0.1"
+  ],
+  "started_utc": "2026-11-14T12:24:41.249515+00:00",
+  "sumo_version": "Eclipse SUMO sumo Version 1.18.0",
+  "settings": {
+    "NODE_ALTITUDE": "1.8",
+    "VAN3TWIN_ANTENNA_Z": "1.05",
+    "VAN3TWIN_NODE_Z_IS_ANTENNA": "1",
+    "VAN3TWIN_FIX_LOS": "1",
+    "VAN3TWIN_NO_VELOCITY": "1",
+    "VAN3TWIN_DRJIT_THREADS": "4",
+    "IVB_COMMON_FREQUENCY_HZ": "5900000000",
+    "IVB_PATHLOSS_AUDIT": "1",
+    "IVB_DIAG_DIR": "/workspace/ivb/ivb-fixed/runs/smoke-v1/C-seed1",
+    "VAN3TWIN_SCENE": "/home/sim/VaN3Twin/ns-3-dev/src/sionna/scenarios/SionnaCircleScenario/scene.xml"
+  },
+  "exit_code": 0,
+  "wall_seconds": 15.216428407999047,
+  "finished_utc": "2026-11-14T12:24:56.493871+00:00"
+}

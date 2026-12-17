@@ -1,0 +1,12 @@
+{
+  "scene": "/workspace/town06-sionna/rf-dynamic-slots/scene.xml",
+  "slot_count": 20,
+  "test_scope": "XML-predeclared car meshes, moved with SceneObject.position/orientation",
+  "vehicle_mesh_is_calibrated": false,
+  "distance_m": 10.0000067509688,
+  "vehicle_yaw_rad": -2.0118356835953968,
+  "los_count_empty_slots": 1,
+  "los_count_slot1_blocking": 0,
+  "los_count_slot2_blocking": 0,
+  "los_count_after_both_moved_away": 1
+}

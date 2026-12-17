@@ -1,0 +1,23 @@
+{
+  "scene": "/workspace/town06-sionna/rf-car-blocker-test/scene.xml",
+  "test_scope": "one fixed low-poly car proxy translated in a static Town06 scene",
+  "dynamic_vehicle_motion": "single position update; no CARLA/UDP loop",
+  "tx_m": [
+    518.2708129882812,
+    -73.84598541259766,
+    1.5
+  ],
+  "rx_m": [
+    514.0020141601562,
+    -82.88907623291016,
+    1.5
+  ],
+  "proxy_shift_m": [
+    7.234467772283378,
+    -3.41503675701934,
+    0.0
+  ],
+  "los_count_before_move": 0,
+  "los_count_after_move": 1,
+  "vehicle_mesh_is_calibrated": false
+}

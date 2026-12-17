@@ -1,0 +1,33 @@
+Setting up the 802.11p channel @ 12 Mbit/s, 10 MHz, and tx power 0 dBm.
+Sumo: wait for socket: 1s
+CONTROL_EVENT,t=16.2462,veh=veh5,event=DENM_RX,max_kmh=40
+CONTROL_EVENT,t=17.2462,veh=veh5,event=DENM_RX,max_kmh=40
+CONTROL_EVENT,t=18.7462,veh=veh5,event=DENM_TIMEOUT,max_kmh=75
+CONTROL_EVENT,t=42.9086,veh=veh5,event=DENM_RX,max_kmh=40
+CONTROL_EVENT,t=43.9086,veh=veh5,event=DENM_RX,max_kmh=40
+CONTROL_EVENT,t=44.9086,veh=veh5,event=DENM_RX,max_kmh=40
+CONTROL_EVENT,t=46.4086,veh=veh5,event=DENM_TIMEOUT,max_kmh=75
+CONTROL_EVENT,t=58.5086,veh=veh5,event=DENM_RX,max_kmh=40
+CONTROL_EVENT,t=60.0086,veh=veh5,event=DENM_TIMEOUT,max_kmh=75
+CONTROL_EVENT,t=66.7842,veh=veh5,event=DENM_RX,max_kmh=40
+CONTROL_EVENT,t=68.2842,veh=veh5,event=DENM_TIMEOUT,max_kmh=75
+CONTROL_EVENT,t=93.3941,veh=veh5,event=DENM_RX,max_kmh=40
+CONTROL_EVENT,t=94.8941,veh=veh5,event=DENM_TIMEOUT,max_kmh=75
+INFO-veh1,CAM-SENT:544,DENM-RECEIVED:14
+INFO-veh2,CAM-SENT:615,DENM-RECEIVED:13
+INFO-veh3,CAM-SENT:534,DENM-RECEIVED:14
+INFO-veh4,CAM-SENT:582,DENM-RECEIVED:15
+INFO-veh5,CAM-SENT:527,DENM-RECEIVED:8
+INFO-veh7,CAM-SENT:534,DENM-RECEIVED:5
+INFO-veh6,CAM-SENT:554,DENM-RECEIVED:10
+INFO-veh9,CAM-SENT:547,DENM-RECEIVED:4
+INFO-veh8,CAM-SENT:498,DENM-RECEIVED:11
+INFO-veh10,CAM-SENT:575,DENM-RECEIVED:6
+Average PRR: 0.0308746
+Average latency (ms): 0.182465
+NS3_EXIT=0
+SUMO118_EXIT=0
+联动运行正常结束
+结果文件：/home/sim/VaN3Twin/ns-3-dev/results/v2i-20261027-153540.csv
+current_txpower_dBm,avg_PRR,avg_latency_ms
+0,0.0308746,0.182465

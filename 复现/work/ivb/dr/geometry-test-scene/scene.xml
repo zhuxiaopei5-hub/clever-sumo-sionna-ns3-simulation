@@ -1,0 +1,5 @@
+<scene version="2.1.0">
+<bsdf type="diffuse" id="mat-itu_concrete" name="mat-itu_concrete"/>
+<shape type="ply" id="mesh-Building" name="mesh-Building">
+<string name="filename" value="building.ply"/><ref id="mat-itu_concrete" name="bsdf"/>
+</shape></scene>

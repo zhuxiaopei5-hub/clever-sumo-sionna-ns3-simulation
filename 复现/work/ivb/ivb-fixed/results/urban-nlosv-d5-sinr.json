@@ -1,0 +1,68 @@
+{
+  "group": "/workspace/ivb/ivb-fixed/runs/urban-nlosv-d5",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "cohorts_by_seed": {
+    "1": [
+      "veh17"
+    ],
+    "2": [
+      "veh17"
+    ],
+    "3": [
+      "veh17"
+    ]
+  },
+  "statistics": {
+    "A3": {
+      "nonfinite_excluded": {
+        "rx-pooled": 0,
+        "rx-nr": 0,
+        "pssch": 0
+      },
+      "sample_counts": {
+        "rx-pooled:all": 155202,
+        "rx-pooled:frequent": 8957,
+        "rx-nr:all": 87016,
+        "rx-nr:frequent": 8957,
+        "pssch:all": 267976,
+        "pssch:frequent": 27800
+      }
+    },
+    "B": {
+      "nonfinite_excluded": {
+        "rx-pooled": 0,
+        "rx-nr": 0,
+        "pssch": 0
+      },
+      "sample_counts": {
+        "rx-pooled:all": 148835,
+        "rx-pooled:frequent": 8852,
+        "rx-nr:all": 85669,
+        "rx-nr:frequent": 8852,
+        "pssch:all": 272218,
+        "pssch:frequent": 28270
+      }
+    },
+    "C": {
+      "nonfinite_excluded": {
+        "rx-pooled": 0,
+        "rx-nr": 0,
+        "pssch": 0
+      },
+      "sample_counts": {
+        "rx-pooled:all": 126827,
+        "rx-pooled:frequent": 5904,
+        "rx-nr:all": 61234,
+        "rx-nr:frequent": 5904,
+        "pssch:all": 182666,
+        "pssch:frequent": 17780
+      }
+    }
+  },
+  "histogram_bin_width_db": 2,
+  "note": "Raw histograms; no Gaussian fitting. Successful packets and buffered PSSCH candidates are different populations."
+}

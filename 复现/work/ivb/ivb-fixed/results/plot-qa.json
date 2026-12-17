@@ -1,0 +1,15 @@
+{
+  "layout_preview_checked": true,
+  "empty_cohort_panel_checked": true,
+  "preview_data_discarded": true,
+  "formal_figures_use_only_completed_runs": true,
+  "formats": [
+    "PNG",
+    "SVG"
+  ],
+  "formal_figures_visually_checked": true,
+  "formal_groups": [
+    "native-d5",
+    "urban-nlosv-d5"
+  ]
+}

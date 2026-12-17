@@ -1,0 +1,761 @@
+Start running v2v-cam-exchange-sionna-80211p simulation
+A transmission power of 30 dBm  will be used.
+Starting simulation... 
+Sumo: wait for socket: 1s
+amdgpu: os_same_file_description couldn't determine if two DRM fds reference the same file description.
+If they do, bad things may happen!
+No socket connection to Sionna detected, establishing now... 
+Establishing local connection to Sionna at localhost:8103...
+SUCCESS! ns-3 is now locally connected to Sionna
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9094, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8765, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8357, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7873, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7309, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6661, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5931, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5116, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000020, sionna_ms: 0.000015, tx_id: veh2, rx_id: veh1, ns3_pathgain: -63.3217, sionna_pathgain: -61.0653, LOS: [True]
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8666, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000023, sionna_ms: 0.000015, tx_id: veh1, rx_id: veh2, ns3_pathgain: -64.7221, sionna_pathgain: -61.0653, LOS: [True]
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4241, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000027, sionna_ms: 0.000025, tx_id: veh1, rx_id: veh2, ns3_pathgain: -66.0613, sionna_pathgain: -65.4499, LOS: [True]
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3356, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000035, sionna_ms: 0.000030, tx_id: veh3, rx_id: veh1, ns3_pathgain: -68.2036, sionna_pathgain: -66.9967, LOS: [True]
+ns3_ms: 0.000012, sionna_ms: 0.000012, tx_id: veh3, rx_id: veh2, ns3_pathgain: -58.7864, sionna_pathgain: -58.7989, LOS: [True]
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9567, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000032, sionna_ms: 0.000026, tx_id: veh2, rx_id: veh1, ns3_pathgain: -67.4023, sionna_pathgain: -65.7013, LOS: [True]
+ns3_ms: 0.000012, sionna_ms: 0.000012, tx_id: veh2, rx_id: veh3, ns3_pathgain: -58.9799, sionna_pathgain: -58.7989, LOS: [True]
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8366, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000032, sionna_ms: 0.000026, tx_id: veh1, rx_id: veh2, ns3_pathgain: -67.5261, sionna_pathgain: -65.7013, LOS: [True]
+ns3_ms: 0.000037, sionna_ms: 0.000030, tx_id: veh1, rx_id: veh3, ns3_pathgain: -68.8374, sionna_pathgain: -66.9967, LOS: [True]
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2461, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000039, sionna_ms: 0.000030, tx_id: veh3, rx_id: veh1, ns3_pathgain: -69.2576, sionna_pathgain: -66.9967, LOS: [True]
+ns3_ms: 0.000012, sionna_ms: 0.000012, tx_id: veh3, rx_id: veh2, ns3_pathgain: -59.2396, sionna_pathgain: -58.7989, LOS: [True]
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9513, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000035, sionna_ms: 0.000036, tx_id: veh2, rx_id: veh1, ns3_pathgain: -68.1546, sionna_pathgain: -68.3941, LOS: [True]
+ns3_ms: 0.000013, sionna_ms: 0.000012, tx_id: veh2, rx_id: veh3, ns3_pathgain: -59.4104, sionna_pathgain: -58.7989, LOS: [True]
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.808, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000043, sionna_ms: 0.000040, tx_id: veh3, rx_id: veh1, ns3_pathgain: -70.0517, sionna_pathgain: -69.4843, LOS: [True]
+ns3_ms: 0.000013, sionna_ms: 0.000012, tx_id: veh3, rx_id: veh2, ns3_pathgain: -59.6627, sionna_pathgain: -58.7989, LOS: [True]
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9368, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000037, sionna_ms: 0.000036, tx_id: veh2, rx_id: veh1, ns3_pathgain: -68.7567, sionna_pathgain: -68.3941, LOS: [True]
+ns3_ms: 0.000013, sionna_ms: 0.000012, tx_id: veh2, rx_id: veh3, ns3_pathgain: -59.8288, sionna_pathgain: -58.7989, LOS: [True]
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7715, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000046, sionna_ms: 0.000040, tx_id: veh3, rx_id: veh1, ns3_pathgain: -70.6915, sionna_pathgain: -69.4843, LOS: [True]
+ns3_ms: 0.000014, sionna_ms: 0.000012, tx_id: veh3, rx_id: veh2, ns3_pathgain: -60.077, sionna_pathgain: -58.7989, LOS: [True]
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.9137, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000039, sionna_ms: 0.000045, tx_id: veh2, rx_id: veh1, ns3_pathgain: -69.2315, sionna_pathgain: -70.4932, LOS: [True]
+ns3_ms: 0.000014, sionna_ms: 0.000012, tx_id: veh2, rx_id: veh3, ns3_pathgain: -60.2378, sionna_pathgain: -58.7989, LOS: [True]
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7268, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000039, sionna_ms: 0.000045, tx_id: veh1, rx_id: veh2, ns3_pathgain: -69.2937, sionna_pathgain: -70.4932, LOS: [True]
+ns3_ms: 0.000048, sionna_ms: 0.000050, tx_id: veh1, rx_id: veh3, ns3_pathgain: -70.9889, sionna_pathgain: -71.4157, LOS: [True]
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.972, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000049, sionna_ms: 0.000050, tx_id: veh3, rx_id: veh1, ns3_pathgain: -71.2065, sionna_pathgain: -71.4157, LOS: [True]
+ns3_ms: 0.000014, sionna_ms: 0.000012, tx_id: veh3, rx_id: veh2, ns3_pathgain: -60.4685, sionna_pathgain: -58.7989, LOS: [True]
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.882, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000041, sionna_ms: 0.000045, tx_id: veh2, rx_id: veh1, ns3_pathgain: -69.6024, sionna_pathgain: -70.4932, LOS: [True]
+ns3_ms: 0.000015, sionna_ms: 0.000012, tx_id: veh2, rx_id: veh3, ns3_pathgain: -60.622, sionna_pathgain: -58.7989, LOS: [True]
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6745, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000052, sionna_ms: 0.000050, tx_id: veh3, rx_id: veh1, ns3_pathgain: -71.6174, sionna_pathgain: -71.4157, LOS: [True]
+ns3_ms: 0.000015, sionna_ms: 0.000019, tx_id: veh3, rx_id: veh2, ns3_pathgain: -60.8458, sionna_pathgain: -62.9862, LOS: [True]
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.8421, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000042, sionna_ms: 0.000036, tx_id: veh2, rx_id: veh1, ns3_pathgain: -69.8772, sionna_pathgain: -68.3941, LOS: [True]
+ns3_ms: 0.000015, sionna_ms: 0.000019, tx_id: veh2, rx_id: veh3, ns3_pathgain: -60.9919, sionna_pathgain: -62.9862, LOS: [True]
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6142, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000054, sionna_ms: 0.000060, tx_id: veh3, rx_id: veh1, ns3_pathgain: -71.9422, sionna_pathgain: -72.9949, LOS: [True]
+ns3_ms: 0.000016, sionna_ms: 0.000019, tx_id: veh3, rx_id: veh2, ns3_pathgain: -61.2069, sionna_pathgain: -62.9862, LOS: [True]
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7941, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000043, sionna_ms: 0.000045, tx_id: veh2, rx_id: veh1, ns3_pathgain: -70.0693, sionna_pathgain: -70.4933, LOS: [True]
+ns3_ms: 0.000016, sionna_ms: 0.000012, tx_id: veh2, rx_id: veh3, ns3_pathgain: -61.3476, sionna_pathgain: -58.806, LOS: [True]
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5461, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000043, sionna_ms: 0.000045, tx_id: veh1, rx_id: veh2, ns3_pathgain: -70.0914, sionna_pathgain: -70.4933, LOS: [True]
+ns3_ms: 0.000054, sionna_ms: 0.000050, tx_id: veh1, rx_id: veh3, ns3_pathgain: -72.0886, sionna_pathgain: -71.4189, LOS: [True]
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.6891, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000055, sionna_ms: 0.000050, tx_id: veh3, rx_id: veh1, ns3_pathgain: -72.1921, sionna_pathgain: -71.4189, LOS: [True]
+ns3_ms: 0.000016, sionna_ms: 0.000012, tx_id: veh3, rx_id: veh2, ns3_pathgain: -61.5559, sionna_pathgain: -58.806, LOS: [True]
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.7385, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000044, sionna_ms: 0.000045, tx_id: veh2, rx_id: veh1, ns3_pathgain: -70.183, sionna_pathgain: -70.4933, LOS: [True]
+ns3_ms: 0.000016, sionna_ms: 0.000012, tx_id: veh2, rx_id: veh3, ns3_pathgain: -61.6917, sionna_pathgain: -58.806, LOS: [True]
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.4701, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000056, sionna_ms: 0.000060, tx_id: veh3, rx_id: veh1, ns3_pathgain: -72.3722, sionna_pathgain: -72.9975, LOS: [True]
+ns3_ms: 0.000017, sionna_ms: 0.000019, tx_id: veh3, rx_id: veh2, ns3_pathgain: -61.896, sionna_pathgain: -63.062, LOS: [True]
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6748, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000044, sionna_ms: 0.000045, tx_id: veh2, rx_id: veh1, ns3_pathgain: -70.2164, sionna_pathgain: -70.4598, LOS: [True]
+ns3_ms: 0.000017, sionna_ms: 0.000019, tx_id: veh2, rx_id: veh3, ns3_pathgain: -62.0336, sionna_pathgain: -63.062, LOS: [True]
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.3854, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000057, sionna_ms: 0.000060, tx_id: veh3, rx_id: veh1, ns3_pathgain: -72.4901, sionna_pathgain: -72.9975, LOS: [True]
+ns3_ms: 0.000018, sionna_ms: 0.000019, tx_id: veh3, rx_id: veh2, ns3_pathgain: -62.2389, sionna_pathgain: -63.062, LOS: [True]
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.6033, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000044, sionna_ms: 0.000045, tx_id: veh2, rx_id: veh1, ns3_pathgain: -70.1742, sionna_pathgain: -70.4598, LOS: [True]
+ns3_ms: 0.000018, sionna_ms: 0.000012, tx_id: veh2, rx_id: veh3, ns3_pathgain: -62.374, sionna_pathgain: -58.8675, LOS: [True]
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.2922, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000044, sionna_ms: 0.000045, tx_id: veh1, rx_id: veh2, ns3_pathgain: -70.1611, sionna_pathgain: -70.4598, LOS: [True]
+ns3_ms: 0.000057, sionna_ms: 0.000050, tx_id: veh1, rx_id: veh3, ns3_pathgain: -72.5292, sionna_pathgain: -71.4154, LOS: [True]
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -89.3965, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000705, sionna_ms: 0.000714, tx_id: veh4, rx_id: veh1, ns3_pathgain: -113.062, sionna_pathgain: -94.4587, LOS: [True]
+ns3_ms: 0.000747, sionna_ms: 0.000747, tx_id: veh4, rx_id: veh2, ns3_pathgain: -114.067, sionna_pathgain: -94.8553, LOS: [True]
+ns3_ms: 0.000762, sionna_ms: 0.000764, tx_id: veh4, rx_id: veh3, ns3_pathgain: -114.418, sionna_pathgain: -95.0495, LOS: [True]
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -87.1383, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000057, sionna_ms: 0.000060, tx_id: veh3, rx_id: veh1, ns3_pathgain: -72.5482, sionna_pathgain: -72.9946, LOS: [True]
+ns3_ms: 0.000018, sionna_ms: 0.000019, tx_id: veh3, rx_id: veh2, ns3_pathgain: -62.5786, sionna_pathgain: -63.1248, LOS: [True]
+ns3_ms: 0.000761, sionna_ms: 0.000764, tx_id: veh3, rx_id: veh4, ns3_pathgain: -114.383, sionna_pathgain: -95.0495, LOS: [True]
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.5239, sionna_pathgain: -0, LOS: 0
+ns3_ms: 0.000043, sionna_ms: 0.000045, tx_id: veh2, rx_id: veh1, ns3_pathgain: -70.0531, sionna_pathgain: -70.4254, LOS: [True]
+ns3_ms: 0.000018, sionna_ms: 0.000019, tx_id: veh2, rx_id: veh3, ns3_pathgain: -62.715, sionna_pathgain: -63.1248, LOS: [True]
+ns3_ms: 0.000743, sionna_ms: 0.000747, tx_id: veh2, rx_id: veh4, ns3_pathgain: -113.972, sionna_pathgain: -94.8553, LOS: [True]
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+ns3_pathgain: -90.19, sionna_pathgain: -0, LOS: 0
+Run terminated...
+
+Total number of CAMs received: 54
+
+Metric Supervisor statistics for 802.11p
+Average PRR: 0
+Average latency (ms): 0.382557
+RX packet count (from PRR Supervisor): 54
+TX packet count (from PRR Supervisor): 35
+
+Simulation time: 5.14124 seconds

@@ -1,0 +1,27 @@
+{
+  "input_meshes": 86793,
+  "output_meshes": 1,
+  "vertices": 11774475,
+  "triangles": 11996577,
+  "bbox_min": [
+    -2891.5087890625,
+    -3127.973876953125,
+    -8.0
+  ],
+  "bbox_max": [
+    3400.064453125,
+    2876.612548828125,
+    347.3828125
+  ],
+  "vertex_fields": [
+    "x",
+    "y",
+    "z",
+    "nx",
+    "ny",
+    "nz",
+    "s",
+    "t"
+  ],
+  "operation": "concatenate vertices; offset triangle indices; no simplification or welding"
+}

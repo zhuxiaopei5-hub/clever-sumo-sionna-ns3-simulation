@@ -1,0 +1,33 @@
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("face_normal()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("compute_surface_interaction()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("pdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("bsdf()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+ad_call("eval_attribute_3()"): currently inside some other symbolic operation, forcefully running the vectorizd call in symbolic mode even though the feature flag was disabled.
+objects=6 materials=['itu_brick', 'itu_concrete', 'itu_metal']
+ok   every veh<N> has a car_<N> mesh (missing: [])
+ok   car_1 long axis on X, size [4.4, 1.8, 1.5]
+ok   car_2 long axis on X, size [4.4, 1.8, 1.5]
+ok   car_3 long axis on X, size [4.4, 1.8, 1.5]
+ok   car_4 long axis on X, size [4.4, 1.8, 1.5]
+ok   net has a projection (without one, distances are wrong and PRR is 0)
+road x -1.6..201.6, y -1.6..101.6; scene x -40.0..240.0, y -40.0..140.0
+ok   road samples on the ground at z=0: 100.0% of 120
+ok   road samples with open sky above the antenna: 100.0%
+car_1 after a move at SUMO angle 0: x 99.10..100.90, y 99.40..103.80, z 0.00..1.50
+ok   wheels on the ground (lowest point z=0.00 m)
+ok   SUMO angle 0 (north) points the long axis along Y
+ok   antenna at 1.80 m is not inside the 1.50 m body
+ok   ray tracing between two road points 25 m apart: 5 paths
+LOS present: True
+jit_registry_shutdown(): leaking 10 instances of type "mitsuba::BSDF".
+jit_registry_shutdown(): leaking 6 instances of type "mitsuba::Shape".
+jit_malloc_shutdown(): leaked
+ - host-async memory: 3.188 KiB in 21 allocations

@@ -1,0 +1,1 @@
+exit=0 wall=17s args: sim=20 rng=1 --interference=true

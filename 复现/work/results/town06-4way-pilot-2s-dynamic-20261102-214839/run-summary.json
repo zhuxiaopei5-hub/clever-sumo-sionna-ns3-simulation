@@ -1,0 +1,20 @@
+{
+  "purpose": "functional connectivity pilot",
+  "sim_time_s": 2.0,
+  "radio": "80211p",
+  "tx_power_dbm": 23,
+  "datarate_mbps": 12,
+  "penetration_rate": 1,
+  "metric_supervisor": false,
+  "sionna_enabled": true,
+  "scene_mode": "dynamic",
+  "scene": "/workspace/town06-sionna/rf-dynamic-slots/scene.xml",
+  "antenna_height_above_vehicle_ground_m": 2.0,
+  "channel_scope": "static Town06 with moving low-poly vehicle proxies; 2.0 m antennas; uncalibrated car material; no Doppler",
+  "ns3_exit": 0,
+  "sionna_csv_new_bytes": 9625,
+  "service_logs": "snapshots at the end of ns-3; services may remain active",
+  "observed_vehicle_count": 6,
+  "moving_vehicle_count_ge_1m": 6,
+  "mobility_observed": true
+}

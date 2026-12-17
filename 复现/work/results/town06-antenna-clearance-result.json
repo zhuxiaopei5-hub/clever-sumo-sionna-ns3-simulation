@@ -1,0 +1,37 @@
+{
+  "scene": "/workspace/town06-sionna/rf-dynamic-slots/scene.xml",
+  "proxy_roof_height_m": 1.8,
+  "antenna_reference": "CARLA ground z + listed height",
+  "cases": [
+    {
+      "antenna_height_m": 1.5,
+      "endpoint_bodies_los": 0,
+      "with_midpoint_car_los": 0,
+      "midpoint_car_aside_los": 0
+    },
+    {
+      "antenna_height_m": 1.8,
+      "endpoint_bodies_los": 0,
+      "with_midpoint_car_los": 0,
+      "midpoint_car_aside_los": 0
+    },
+    {
+      "antenna_height_m": 1.85,
+      "endpoint_bodies_los": 1,
+      "with_midpoint_car_los": 1,
+      "midpoint_car_aside_los": 1
+    },
+    {
+      "antenna_height_m": 1.9,
+      "endpoint_bodies_los": 1,
+      "with_midpoint_car_los": 1,
+      "midpoint_car_aside_los": 1
+    },
+    {
+      "antenna_height_m": 2.0,
+      "endpoint_bodies_los": 1,
+      "with_midpoint_car_los": 1,
+      "midpoint_car_aside_los": 1
+    }
+  ]
+}

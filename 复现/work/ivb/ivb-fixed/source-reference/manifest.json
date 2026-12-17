@@ -1,0 +1,394 @@
+{
+  "exported_at": "2026-11-15T06:46:20.818257+00:00",
+  "container": "van3twin-ivb",
+  "container_source": "/home/sim/VaN3Twin/ns-3-dev",
+  "purpose": "Read-only reference copy of the current core source; not a complete build tree. Critical patched files verified against the formal run patch manifests.",
+  "files": [
+    {
+      "path": "src/automotive/examples/v2v-coexistence-80211p-nrv2x.cc",
+      "module": "experiment",
+      "sha256": "b7170c1220ac1b58d5a137266ad3968b906f3e9c1fb3b6f54d9d69ea2b4d904a",
+      "bytes": 46265,
+      "matches_formal_patch_manifest": true
+    },
+    {
+      "path": "src/automotive/model/TxTracker/txTracker.cc",
+      "module": "coexistence",
+      "sha256": "eee64f1db698292343c7fab9c35f46a3f093d666f42aae61d038677075a18496",
+      "bytes": 19678,
+      "matches_formal_patch_manifest": true
+    },
+    {
+      "path": "src/automotive/model/TxTracker/txTracker.h",
+      "module": "coexistence",
+      "sha256": "5a8d09e7287391c66dfee634fb0bf5c94919f2d734cd6870942596e3092278a9",
+      "bytes": 4895,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/automotive/model/TxTracker/ivb-diagnostics.h",
+      "module": "coexistence",
+      "sha256": "2f3fd0a87f4ddb919eead96011ae2cca05e084628f2f3b0545d5d6bba6c3c53e",
+      "bytes": 7018,
+      "matches_formal_patch_manifest": true
+    },
+    {
+      "path": "src/wifi/model/yans-wifi-channel.cc",
+      "module": "coexistence",
+      "sha256": "92116ab74b4dc38df52459dbb59675828aa13cc50e7b025776c0980adcc06ccc",
+      "bytes": 6480,
+      "matches_formal_patch_manifest": true
+    },
+    {
+      "path": "src/spectrum/model/multi-model-spectrum-channel.cc",
+      "module": "coexistence",
+      "sha256": "b280898c0634e6d162b27a7edbf10d155960285aef82f70ebb97bf52bc21d74d",
+      "bytes": 18073,
+      "matches_formal_patch_manifest": true
+    },
+    {
+      "path": "src/automotive/model/Facilities/caBasicService.cc",
+      "module": "messages",
+      "sha256": "2496a3b51bacdd94f11ede2a1c02c71530251bae56df34290590e7ca2f2bca60",
+      "bytes": 50103,
+      "matches_formal_patch_manifest": true
+    },
+    {
+      "path": "src/automotive/model/Facilities/caBasicService.h",
+      "module": "messages",
+      "sha256": "abfcb989cc9135a4d95ed614519fc3c0e51ba9c117ddbbe8e9c35c86278c2511",
+      "bytes": 11974,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/automotive/model/Facilities/cpBasicService.cc",
+      "module": "messages",
+      "sha256": "f76a057e080d7b17ad54f3357075a0a29db1438da0c718445711b6744f1e1f91",
+      "bytes": 24437,
+      "matches_formal_patch_manifest": true
+    },
+    {
+      "path": "src/automotive/model/Facilities/cpBasicService.h",
+      "module": "messages",
+      "sha256": "e0f4c68579c2df2edd6def84cda8019046bb9f46e33b6628e6bdb2aa121ce439",
+      "bytes": 7355,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/automotive/model/Facilities/BSContainer.cc",
+      "module": "messages",
+      "sha256": "851182b49c332f1d5c844e42f6bad945918ae5c3fcc9d9c6bfea0141dd6329b9",
+      "bytes": 16137,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/automotive/model/Facilities/BSContainer.h",
+      "module": "messages",
+      "sha256": "9e3c1438b66f02cff74092b56e9f00a349b82d24d368e6084dd4f5b87f64b640",
+      "bytes": 6878,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/automotive/model/Facilities/vdpTraci.cc",
+      "module": "messages",
+      "sha256": "efd4fca54d59801d242078d8944eac9fb08f7c0e558b991319f22089b3813c7f",
+      "bytes": 16597,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/automotive/model/Facilities/vdpTraci.h",
+      "module": "messages",
+      "sha256": "3f9b8cbe4472d0f49289d342f29d44454389730af8e26f98d36ac6ed79425478",
+      "bytes": 7480,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/automotive/model/Facilities/vdp.h",
+      "module": "messages",
+      "sha256": "578c6b3b35a7633bf6a738fb1f8257c8dda03f29826966968bff51e02c08b8ad",
+      "bytes": 14286,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/automotive/model/Measurements/MetricSupervisor.cc",
+      "module": "metrics",
+      "sha256": "05eb35922af7b40e56069501bfb155a0bdbb0fb7d45f5a44dfb7bd97fca073c9",
+      "bytes": 32271,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/automotive/model/Measurements/MetricSupervisor.h",
+      "module": "metrics",
+      "sha256": "fde98379a0975ade1160231f81114fe73313004fea25754b3a6071f9b7b7a36d",
+      "bytes": 26238,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/nr/model/nr-spectrum-phy.cc",
+      "module": "nr-phy",
+      "sha256": "57c9d6be8cc1a345d8561cfe73fdd62e9ebf65c65144c9a7c91bcf9bad6bf193",
+      "bytes": 93698,
+      "matches_formal_patch_manifest": true
+    },
+    {
+      "path": "src/nr/model/nr-spectrum-phy.h",
+      "module": "nr-phy",
+      "sha256": "d8233d172980deaaaf3c5cbd223c298189da0f18b9a7012a3ca4b27f51663d31",
+      "bytes": 40641,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/nr/model/nr-interference.cc",
+      "module": "nr-phy",
+      "sha256": "3070bbced7b183e870145069457b7327c873e39f349927e8cebf62efb964d283",
+      "bytes": 9107,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/nr/model/nr-interference.h",
+      "module": "nr-phy",
+      "sha256": "09a2866e2832a177ba225e9b49e86f3cea2faa1216b6f50f2d6d5bdcad9d2aa4",
+      "bytes": 5776,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/nr/model/nr-sl-interference.cc",
+      "module": "nr-phy",
+      "sha256": "95cfddaf34147634fcb3a6dc88e015d9010641af7ed7e7969ffe1679f387b9e9",
+      "bytes": 7987,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/nr/model/nr-sl-interference.h",
+      "module": "nr-phy",
+      "sha256": "295a687790c9c0d3b72abe4ca331461ac4192756e60f625101a0b1e255e9c5ff",
+      "bytes": 5551,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/traci/model/traci-client.cc",
+      "module": "mobility-traci",
+      "sha256": "aee537051fe8f5d27ce4eb64d76627f013a7a1bfb8b7bae57cbb92b07b65bd56",
+      "bytes": 23775,
+      "matches_formal_patch_manifest": true
+    },
+    {
+      "path": "src/traci/model/traci-client.h",
+      "module": "mobility-traci",
+      "sha256": "c4168f6766fa96610883fa5b697ccd95836bdc16bf5f1af51ae7ed2184f61b93",
+      "bytes": 4329,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/traci/model/sumo-TraCIAPI.cc",
+      "module": "mobility-traci",
+      "sha256": "f901986eab18ca6fda6694c19bbf53bb26da516e7e83b5c4cb056ac7960006f0",
+      "bytes": 123422,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/traci/model/sumo-TraCIAPI.h",
+      "module": "mobility-traci",
+      "sha256": "9157622c556a7b8e16674fcb97520a5591cbcb7c95b9822f241d606fb9b90e3a",
+      "bytes": 46622,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/traci/model/sumo-socket.cc",
+      "module": "mobility-traci",
+      "sha256": "076b295a50055521ad2cee862c6a1de4e836a61bc0584c87a943e5edb3ba044f",
+      "bytes": 17462,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/traci/model/sumo-socket.h",
+      "module": "mobility-traci",
+      "sha256": "9ffdcd1201c2ee8f6dcf77b913ab377d0625d107ccdf293cba4d446a31841202",
+      "bytes": 4091,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/traci/model/sumo-storage.cc",
+      "module": "mobility-traci",
+      "sha256": "96f218b60e8b65e13f0c3251370a8e75c8eda2eb9e0adf9c7b55a76a31dc380b",
+      "bytes": 11859,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/traci/model/sumo-storage.h",
+      "module": "mobility-traci",
+      "sha256": "a52fae66b279894e733541dbc94abbb9b486b022106b1b93938cd196e3fd6d1b",
+      "bytes": 3935,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/traci/model/sumo-TraCIConstants.h",
+      "module": "mobility-traci",
+      "sha256": "b089c063019deaf847f1c0ce1eb8e81aa2d55ecfaaf0ed9a807d1b97b0bc0d2c",
+      "bytes": 29156,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/traci/model/sumo-TraCIDefs.h",
+      "module": "mobility-traci",
+      "sha256": "b9bbdc07afbf15602d7764012822a30dc7188e99dd46219705f73a8e79a36a80",
+      "bytes": 11077,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/sionna/sionna_v1_server_script.py",
+      "module": "ray-tracing",
+      "sha256": "f5de25a244fe78b26881ccd0c338c0eef69891d0dac2f913f1d13e5d4f18e06e",
+      "bytes": 30510,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/sionna/model/sionna-connection-handler.cc",
+      "module": "ray-tracing",
+      "sha256": "58eb9cbde9015b7fc254a025fb2a3e0bd0332c2f638aa7e6370f4bb67cf8791f",
+      "bytes": 13934,
+      "matches_formal_patch_manifest": true
+    },
+    {
+      "path": "src/sionna/model/sionna-connection-handler.h",
+      "module": "ray-tracing",
+      "sha256": "88d65c9a0f109a99ae5a50d5ff835001024f8b867b5dd7bc20b06d8f42f8bc37",
+      "bytes": 1597,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/sionna/helper/sionna-helper.cc",
+      "module": "ray-tracing",
+      "sha256": "d367d6861c060d941c9c3ab0974258fe15335c143dd34a6313e1043505bdd338",
+      "bytes": 115,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/sionna/helper/sionna-helper.h",
+      "module": "ray-tracing",
+      "sha256": "cfbd78748ade31dbd2f8086bd83fe27596b525092d7e08c564e505ba924485d2",
+      "bytes": 848,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/propagation/model/propagation-loss-model.cc",
+      "module": "propagation",
+      "sha256": "6a63da074547491a54569ed2acceba29a2d18118d11c1ba7a82af2e4957d5ac6",
+      "bytes": 33874,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/propagation/model/propagation-loss-model.h",
+      "module": "propagation",
+      "sha256": "b4e0ea88eb1cda91ad91bd076a70465d6638d38271f65a8735348c66521a0311",
+      "bytes": 26980,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/propagation/model/propagation-delay-model.cc",
+      "module": "propagation",
+      "sha256": "e9ac31c61b403152b243e9a7856c95b562128e69084a93ddef68e14aa86909e2",
+      "bytes": 5389,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/propagation/model/propagation-delay-model.h",
+      "module": "propagation",
+      "sha256": "6e0e38dd5a70bbf2f0f91d5868682f6d34ba37d40560c9a819b410b0321cb596",
+      "bytes": 4012,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/propagation/model/three-gpp-propagation-loss-model.cc",
+      "module": "propagation",
+      "sha256": "364134c53767d1faab0b2dff91275dc9cbd9ff7cc741aaa02ca9e1d2db87fc04",
+      "bytes": 34342,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/propagation/model/three-gpp-propagation-loss-model.h",
+      "module": "propagation",
+      "sha256": "0607fd765df55fe87141b475e9f4a763c39a7df98f0802c04dafe5d1c2516895",
+      "bytes": 21239,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/propagation/model/three-gpp-v2v-propagation-loss-model.cc",
+      "module": "propagation",
+      "sha256": "ae651c46f6adc4a4f709a9152d0c7ba4135af8dabda03339ba2b3161ed90e88b",
+      "bytes": 7614,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/propagation/model/three-gpp-v2v-propagation-loss-model.h",
+      "module": "propagation",
+      "sha256": "aa904c82dd134ecf39b9afb9b2b384ceddaafd5c19d51ce7792e38177ce2e0d2",
+      "bytes": 5838,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/spectrum/model/three-gpp-spectrum-propagation-loss-model.cc",
+      "module": "spectrum",
+      "sha256": "7d8af8359f3b735f56b8b650cd76ca16ff34f8086897793def65e7c595ce13b2",
+      "bytes": 15585,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/nr/helper/nr-helper.cc",
+      "module": "nr-configuration",
+      "sha256": "00cb2e87c4d9c791ce4e12576ec7a366f014f1654632c82edd97c44f441c5895",
+      "bytes": 62318,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/propagation/model/channel-condition-model.cc",
+      "module": "propagation",
+      "sha256": "551912f737f980431256993dcf946075960653f979be5a547e0bffcb84789409",
+      "bytes": 20059,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/propagation/model/cni-urbanmicrocell-propagation-loss-model.cc",
+      "module": "propagation",
+      "sha256": "521d3bf09339a93c815d4a0e9b666cfab381eb1125c590f6c4d542acc6810809",
+      "bytes": 5576,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/wifi/model/interference-helper.cc",
+      "module": "wifi-phy",
+      "sha256": "d6f601445333607431cb532453fd81ba812b28a0aca6dd426e35017b6098fa8a",
+      "bytes": 22525,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/wifi/model/wifi-phy.cc",
+      "module": "wifi-phy",
+      "sha256": "293a8d51432ef7113d741ff64b76441c0cb044d4e0b42ac64fe22f3e4f159ead",
+      "bytes": 61747,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/wifi/model/yans-wifi-phy.cc",
+      "module": "wifi-phy",
+      "sha256": "6c3211b26efbf1267d85ff66d992b7aaeaa047a100d58e425de6f14034a5d1b1",
+      "bytes": 2729,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/automotive/model/BTP/btp.cc",
+      "module": "transport",
+      "sha256": "79db891faa6bc46de2103a8d0584d9baee9eccb3d76b621d77e6945b6cb8614c",
+      "bytes": 5362,
+      "matches_formal_patch_manifest": null
+    },
+    {
+      "path": "src/automotive/model/GeoNet/geonet.cc",
+      "module": "transport",
+      "sha256": "e34236a4a8c43d27ab8d9885d19a174d2a004d07fe54a33fbea8975bc233b17d",
+      "bytes": 44247,
+      "matches_formal_patch_manifest": null
+    }
+  ],
+  "requested_but_absent": []
+}

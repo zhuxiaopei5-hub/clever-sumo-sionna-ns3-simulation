@@ -1,0 +1,30 @@
+Start running v2v-simple-cam-exchange-80211p-nrv2x simulation
+Interference mode enabled
+A transmission power of 30 dBm  will be used.
+Starting simulation... 
+Sumo: wait for socket: 1s
+Warning: Environment variable SUMO_HOME is not set, schema resolution will use slow website lookups.
+Vehicle entering in the simulation: veh1 at time 0
+Vehicle entering in the simulation: veh2 at time 10000000
+Vehicle entering in the simulation: veh3 at time 20000000
+Vehicle entering in the simulation: veh4 at time 30000000
+Run terminated...
+
+Total number of packets received: 687
+
+Metric Supervisor statistics for 802.11p
+Average PRR: 0.779817
+Average latency (ms): 0.392281
+RX packet count (from PRR Supervisor): 245
+TX packet count (from PRR Supervisor): 456
+
+Metric Supervisor statistics for NR-V2X
+Average PRR: 1
+Average latency (ms): 12.6616
+RX packet count (from PRR Supervisor): 442
+TX packet count (from PRR Supervisor): 629
+
+Simulation time: 3.17176 seconds
+Error: tcpip::Socket::recvAndCheck @ recv: peer shutdown
+Quitting (on error).
+malloc_consolidate(): unaligned fastbin chunk detected

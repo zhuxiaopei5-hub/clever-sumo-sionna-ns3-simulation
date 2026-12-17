@@ -1,0 +1,9 @@
+already patched propagation/model/propagation-loss-model.cc
+already patched propagation/model/propagation-delay-model.cc
+already patched spectrum/model/three-gpp-spectrum-propagation-loss-model.cc
+patched propagation/model/cni-urbanmicrocell-propagation-loss-model.cc
+[0/2] Re-checking globbed directories...
+[1/2] Building CXX object src/propagation/CMakeFiles/libpropagation-obj.dir/model/cni-urbanmicrocell-propagation-loss-model.cc.o
+[2/2] Linking CXX shared library ../build/lib/libns3-dev-propagation-optimized.so
+Finished executing the following commands:
+cd cmake-cache; cmake --build . -j 8 --target v2v-coexistence-80211p-nrv2x ; cd ..

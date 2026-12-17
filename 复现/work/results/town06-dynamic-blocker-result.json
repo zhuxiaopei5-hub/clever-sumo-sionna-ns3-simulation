@@ -1,0 +1,7 @@
+{
+  "scope": "diagnostic tall proxy only; not a calibrated vehicle model",
+  "baseline_los": true,
+  "blocked_los": false,
+  "restored_los": true,
+  "yaw_degrees": 115.2696937438331
+}
